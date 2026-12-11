@@ -1,0 +1,2432 @@
+{
+ "updatedAt": "2026-12-11T15:34:02.213Z",
+ "mapEvents": [
+  {
+   "id": "war:fighting:YE",
+   "layer": "war",
+   "ko": "예멘 교전",
+   "en": "Yemen: fighting",
+   "coords": [
+    48.5,
+    15.6
+   ],
+   "radius": 150,
+   "date": "2026-10-14",
+   "ongoing": true,
+   "expires": "2027-01-08",
+   "reasonKo": "포위된 타이즈에 대한 후티족의 제한이 강화되면서 예멘에서 전투가 격화되고 있습니다 외 관련 보도 44건. (뉴스 자동 수집 · 2027-01-08까지 표시)",
+   "reasonEn": "Fighting escalates in Yemen as Houthi restrictions on besieged Taiz tighten (+44 related reports). (Auto-collected from news · shown until 2027-01-08)",
+   "link": "https://www.aljazeera.com/news/2026/12/11/fighting-escalates-in-yemen-as-houthi-restrictions-on-besieged-taiz-tighten?traffic_source=rss"
+  },
+  {
+   "id": "war:war:MX",
+   "layer": "war",
+   "ko": "멕시코 전쟁·무력 충돌",
+   "en": "Mexico: armed conflict",
+   "coords": [
+    -99.1,
+    19.4
+   ],
+   "radius": 150,
+   "date": "2026-12-02",
+   "ongoing": true,
+   "expires": "2027-01-12",
+   "reasonKo": "미초아칸과 멕시코의 20년 전쟁 외 관련 보도 2건. (뉴스 자동 수집 · 2027-01-12까지 표시)",
+   "reasonEn": "Michoacán and Mexico’s 20-year war (+2 related reports). (Auto-collected from news · shown until 2027-01-12)",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOVhHS0tTSGlWX3dCU0t4ci14NU9VTDNRRnBiWEw5XzNVNWo2WVk0WU1zWVp5b20xaXdJa1A3Z0J0Q3lZQzVLTU91c2JhVTZrSmo1c3JVN0tyZElUQWV4UWVRX3B1d2FkZHBQSVNvbzdQSUVMSUpGSU5yTjIxcUtBNFl6dVJYTGxzaU5aSUh4TWZhby1L?oc=5"
+  },
+  {
+   "id": "war:strikes:CO",
+   "layer": "war",
+   "ko": "콜롬비아 공습",
+   "en": "Colombia: strikes",
+   "coords": [
+    -74.3,
+    4.6
+   ],
+   "radius": 150,
+   "date": "2026-11-03",
+   "ongoing": true,
+   "expires": "2026-12-25",
+   "reasonKo": "콜롬비아 대통령은 치명적인 드론 공격으로 헬리콥터를 놓쳤다고 말했습니다 외 관련 보도 105건. (뉴스 자동 수집 · 2026-12-25까지 표시)",
+   "reasonEn": "Colombian president says fatal drone attack misses his helicopter (+105 related reports). (Auto-collected from news · shown until 2026-12-25)",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObTQ3WG9ocm92X2EzVlpXNmRKYlZXQ2NRaE14bWlaZS14MTdOMVNlY3pYS21Yc3JsUGNheklKenN0SlIxNzFDWTZpSlRLSk51Sk41U1ktbGN5TjJwNDI5VldPdjhFa1F2NThrTW5XYkJWSE1yQTBpZ1BwbEJhdVpMbndQQ1c1a3FCTTZhUmJBaWFYRWpDckhna29IQVR2VWg1akpmdmtn?oc=5"
+  },
+  {
+   "id": "war:war:SD-Darfur",
+   "layer": "war",
+   "ko": "다르푸르 전쟁·무력 충돌",
+   "en": "Darfur: armed conflict",
+   "coords": [
+    24,
+    13.5
+   ],
+   "radius": 40,
+   "date": "2026-12-11",
+   "ongoing": true,
+   "expires": "2027-01-22",
+   "reasonKo": "서부 다르푸르 전쟁으로 인해 수단인들이 다시 차드에서 피난처를 찾았습니다 외 관련 보도 35건. (뉴스 자동 수집 · 2027-01-22까지 표시)",
+   "reasonEn": "Sudanese find refuge in Chad again as war upturns West Darfur (+35 related reports). (Auto-collected from news · shown until 2027-01-22)",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS0YydHpZMFZJT2N2Rm1LZ0NLMW5uWkhmNTMwOEEyVHBrNVN4VUx0UXpjcUJjZURGNHk1OExnRWkydHRKa1dNdmlhY2NMR1QwNlg4RlNKd2Uxa2lkbGZvTDl1c1dmZTJ5dlc2emUyVDBETHBKVFRPR3FoUlQ1bTVHNmZMblVVTG53RVJKQm9YTVFsV0FLV0dhWlZVTWxYR2F3Vlg3bDdieHlSVnfSAbABQVVfeXFMUEFLZEFxWEpMd0JJOGtFTVprdTE1SXRSNU1pMXRfdmppcXF6aTZUa09KeDI3RWJLbWxnME05cHBSeVBlVjBhdVRabG91bzNUamNadVhFNkQ1amxvbk9aWHZHSi1JeGdUYWw1dWJIQU5QcUI4MlRNZjk0cUZxdk0zeWFpYjBhZmlhdXlnRDRVMW41RXdEY0hWUVItOHNOU0JidHM3cENMdXl5V1hGZVlSUEg?oc=5"
+  },
+  {
+   "id": "war:strikes:RU",
+   "layer": "war",
+   "ko": "러시아 공습",
+   "en": "Russia: strikes",
+   "coords": [
+    37.6,
+    55.75
+   ],
+   "radius": 150,
+   "date": "2026-10-09",
+   "ongoing": true,
+   "expires": "2026-12-25",
+   "reasonKo": "러시아 브랸스크에서 드론 공격으로 5명 부상 외 관련 보도 967건. (뉴스 자동 수집 · 2026-12-25까지 표시)",
+   "reasonEn": "Drone attack injures five in Russia's Bryansk, governor says (+967 related reports). (Auto-collected from news · shown until 2026-12-25)",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYzdfTGJ1NnVmODNvQ0Q3VEJKTXJOMnpRNTB0OWhueHVHS2g5UldnREFkb2JKWllJNjctWkhRX0ltUmlBa3pBQTZEazhPZnR5MUVPTXBtQ1MyV1JiS1JONW5QYnRXbkFmUXczUzhya2J6UnRoZlFxNE9WejFqdlZyYVZBYmJaUGhKd1NjeFMyal9aME8zZVdPTGVjVENsSnZOUG9ha2VkdDJzUzlVOGpTV09qTnozcXZO0gG-AUFVX3lxTFBkUVhCb2ZYbjNzWWl4TnZaQWFENHZSaVo4cEltWnJvWXRNWXg3bERMN3lyeUxuUDJTWXZJdEZJQThfTmwtYXIyWjJhXzdiNlJ0cmxHS1YtTUhqWXg4YjdJOTBSNTluYkJkbGx6LVYzVWJPaFBrdS0zRlhva1gwbHV3dl9OUy1FWW5NWDJYazRXYnZ4V0h1eHdPckREV1Z1VnF3eVVTSXlBZHpBWHE2a1lIaFZDN3JJeFMxYjJBMkE?oc=5"
+  },
+  {
+   "id": "war:strikes:SY",
+   "layer": "war",
+   "ko": "시리아 공습",
+   "en": "Syria: strikes",
+   "coords": [
+    39,
+    34.8
+   ],
+   "radius": 150,
+   "date": "2026-10-22",
+   "ongoing": true,
+   "expires": "2026-12-24",
+   "reasonKo": "이스라엘, 포격과 청소로 남부 시리아 확대 외 관련 보도 19건. (뉴스 자동 수집 · 2026-12-24까지 표시)",
+   "reasonEn": "Israel Escalates in Southern Syria With Shelling and Sweeps (+19 related reports). (Auto-collected from news · shown until 2026-12-24)",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTWhBNDNoWVV0eEQySWRsT0lLM19pdGFQZ2JTdUhuT2FNTkk1dEsxbkN4RW5SSnFuOVhFS2F0T3lUSEFZT21RbUZtSVhndlFwdlNDOVV0S2tzWXJtWU9ia1V2aWNtSXlGVHRaYXZ6SHo2UnY1VEQyNUpGWUs5cHR5Zzd1ZXBZSFJEU0s5Q1ZFd0NXM0x3d3hpQ0h6aUFZVGZGV00xR2tUWnZ2STB40gGyAUFVX3lxTFBibkVqd3R0RmNuNndZemxzY1FtREtBMUpMRXNLVGdKcjYwTDNhbm5nNmNYS2dnbFpYSWN2RU5wdnJMTVNfZWk1Q3BpWnBiVklRTTBrSXZxZnRTUlJmWERrbXdaelJLX09EUkhVYWpTMjB1SWxkS2gtT0tKdjlHUFMxVlVWT3JLQlE1RDhUYlRpcXVJSDNOTmtoekJZRlpuZ0RMYUtOUkswUGliTnctbUlRQ2c?oc=5"
+  },
+  {
+   "id": "war:war:RU",
+   "layer": "war",
+   "ko": "러시아 전쟁·무력 충돌",
+   "en": "Russia: armed conflict",
+   "coords": [
+    37.6,
+    55.75
+   ],
+   "radius": 150,
+   "date": "2026-10-10",
+   "ongoing": true,
+   "expires": "2027-01-21",
+   "reasonKo": "러시아와의 전쟁에서 우크라이나에 대한 폴란드의 지지율은 55%로 하락: 여론조사 외 관련 보도 131건. (뉴스 자동 수집 · 2027-01-21까지 표시)",
+   "reasonEn": "Polish support for Ukraine in war with Russia falls to 55%: Poll (+131 related reports). (Auto-collected from news · shown until 2027-01-21)",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNjRhZXAwWVJWZ0djT2ZoT2NFSXd2TXozYmxmcWpwdWd2TUs5c3RyRHVNNU1RZEQtTDJMVlpBTGFjQU1VSkpZbldNZi1kSzA5RWZIWFJFcU9xVU9vUGd3NWxOY1RUYXRfNTk2ZmFSaDJlOXpaeDZOSTRsT1QyajZDTXdSNXFqOHVyX2pSa29iV3QzVnZXVEMxQVkwTnppWFNEajlsQUxuUU1SMElsYnRiNHRqQ0g?oc=5"
+  },
+  {
+   "id": "war:war:FR",
+   "layer": "war",
+   "ko": "프랑스 전쟁·무력 충돌",
+   "en": "France: armed conflict",
+   "coords": [
+    2.2,
+    46.2
+   ],
+   "radius": 150,
+   "date": "2026-10-20",
+   "ongoing": true,
+   "expires": "2027-01-21",
+   "reasonKo": "프랑스 대통령 \"세계는 AI·로봇공학으로 대표되는 '5차 전쟁시대' 진입\" 외 관련 보도 5건. (뉴스 자동 수집 · 2027-01-21까지 표시)",
+   "reasonEn": "French president says world enters '5th age of war' marked by AI, robotics (+5 related reports). (Auto-collected from news · shown until 2027-01-21)",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeWd1ODU2VDZCRTlhT3V3TlpMcVpOVk9BSFlkdnpRY0QxRjNaZUZkcW16TEFoWlVXLURDc2N4bHZPZjFMUjJCNEtKeXBYaDlhYlE5dzg3RFdGTkJPcDFQM3A3NHM0c3VFdUxBQ0VDSGpiQ01oVlo1bnhGVDB3RmhEbElNLUtYT3g0NkVRSk4yQ2ItdUdBSnVuZWFDOHlBTVotSDZfRDBabzgtdlllYW9Xcw?oc=5"
+  },
+  {
+   "id": "war:war:AE-Abu Dhabi",
+   "layer": "war",
+   "ko": "아부다비 전쟁·무력 충돌",
+   "en": "Abu Dhabi: armed conflict",
+   "coords": [
+    54.38,
+    24.45
+   ],
+   "radius": 40,
+   "date": "2026-11-03",
+   "ongoing": true,
+   "expires": "2027-01-21",
+   "reasonKo": "전쟁이 있든 없든, 아부다비는 수도의 수도가 되고 싶어한다 외 관련 보도 6건. (뉴스 자동 수집 · 2027-01-21까지 표시)",
+   "reasonEn": "War or no war, Abu Dhabi wants to be the capital of capital (+6 related reports). (Auto-collected from news · shown until 2027-01-21)",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNS3NqcG5mY2Y2LXJQellIa0prZzcwclQ2TUVDNGpOVk43N1Y4QUtOaURDdFdyRzZQSVR1eW1KY0Y3NFppMEJPWkpDWGlnQ2p2N3Z3eFdmenlWbHVESjR6ZkxITUVlRW1CbnVtdWc3bTRRRmFmMkcxNzAtV3hNaG93c3VRbkkyUnRkY0pWSGNZTWRwbTdCT0EtLTBCNWJpeUFEWFVVcnU4VWhFeEVRUENpYjBLNmw1YW1q?oc=5"
+  },
+  {
+   "id": "war:war:JP",
+   "layer": "war",
+   "ko": "일본 전쟁·무력 충돌",
+   "en": "Japan: armed conflict",
+   "coords": [
+    138.3,
+    36.2
+   ],
+   "radius": 150,
+   "date": "2026-10-17",
+   "ongoing": true,
+   "expires": "2027-01-21",
+   "reasonKo": "일본의 군사력 증강이 전쟁 망령이 머무는 낙원 섬에 도달하다 외 관련 보도 11건. (뉴스 자동 수집 · 2027-01-21까지 표시)",
+   "reasonEn": "Japan's military buildup reaches an island paradise where war ghosts linger (+11 related reports). (Auto-collected from news · shown until 2027-01-21)",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUXd5ZnNWWUM2OVVra1hCMGtZOE5CT2lZczZWa1pvSlJhU2ZfSENBZ1pvMEVOTmpwWjRsbUhMUzVQaWRQZ0hxMHNqRmJ0dkJtZXBlZVc4bWxaMVVta3Foc3FvRzd1YWZTc1BOSGRHUDVFdFVaaE1STUdGSkZxeGR4N19jVkQwcVA4bVlSeVZfeWJOOGpxUU56S3NsakxzNU5wTnhtM3lDX0gwSC1UN1lIXzMzaERXSkk?oc=5"
+  },
+  {
+   "id": "war:fighting:IE",
+   "layer": "war",
+   "ko": "아일랜드 교전",
+   "en": "Ireland: fighting",
+   "coords": [
+    -8.2,
+    53.4
+   ],
+   "radius": 150,
+   "date": "2026-12-09",
+   "ongoing": true,
+   "expires": "2026-12-23",
+   "reasonKo": "Seven Fighting Irish는 D-II 올오하이오 명예를 획득합니다. 풀러, 올해의 공격수로 선정. (뉴스 자동 수집 · 2026-12-23까지 표시)",
+   "reasonEn": "Seven Fighting Irish Earn D-II All-Ohio Honors; Fuller Named Offensive Player of the Year. (Auto-collected from news · shown until 2026-12-23)",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM2VvdzNxN0xGRWNfM0FqR3diUFkyaE5zUTBVWm4wNjI1QVlCNXB3OEpjYTNNZ1E4MkVGOW5CMVg1cWs2a2doRWNjeG1IbHJXSzlFU0J4dkxvS1M2LVk2aUVSeEtTT1c4ZkhRN0RSRWk2SWVMMVhRWWw3S1dPUlZDd0l2S29NSkhVMG5xX0duRFBORkhEaEl3enB2UmIxU2JOR2lFeG1sNTNtTEJRb1NHbjdrYlBZLTU1SDRKX3ZfQTRuWkU?oc=5"
+  },
+  {
+   "id": "war:strikes:PK-Balochistan",
+   "layer": "war",
+   "ko": "발루치스탄 공습",
+   "en": "Balochistan: strikes",
+   "coords": [
+    65,
+    28.5
+   ],
+   "radius": 40,
+   "date": "2026-12-09",
+   "ongoing": true,
+   "expires": "2026-12-23",
+   "reasonKo": "발루치스탄 당국은 탈레반의 공습 주장을 반박하고 드론이 비활성화됐다고 말했습니다 외 관련 보도 22건. (뉴스 자동 수집 · 2026-12-23까지 표시)",
+   "reasonEn": "Balochistan Authorities Refute Taliban Claim of Airstrike, Say Drone Was Disabled (+22 related reports). (Auto-collected from news · shown until 2026-12-23)",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9WeDBEbmZBMUhiQ0VBbGwxOVNKYl9CWGdjQ0w4LVdXcUs2WWZQRjIySWR2RUp0N3prSUp0bkNpZG1MVkVyeGFzcDVmMjEzcTQ?oc=5"
+  },
+  {
+   "id": "war:war:IQ",
+   "layer": "war",
+   "ko": "이라크 전쟁·무력 충돌",
+   "en": "Iraq: armed conflict",
+   "coords": [
+    43.7,
+    33.2
+   ],
+   "radius": 150,
+   "date": "2026-10-14",
+   "ongoing": true,
+   "expires": "2027-01-20",
+   "reasonKo": "이란 아라그치, 미국 전쟁 중에 이라크 방문: 그것이 중요한 이유 외 관련 보도 6건. (뉴스 자동 수집 · 2027-01-20까지 표시)",
+   "reasonEn": "Iran’s Araghchi visits Iraq amid US war: Why it matters (+6 related reports). (Auto-collected from news · shown until 2027-01-20)",
+   "link": "https://www.aljazeera.com/news/2026/12/9/irans-araghchi-visits-iraq-amid-us-war-why-it-matters?traffic_source=rss"
+  },
+  {
+   "id": "war:strikes:IN",
+   "layer": "war",
+   "ko": "인도 공습",
+   "en": "India: strikes",
+   "coords": [
+    77.2,
+    28.6
+   ],
+   "radius": 150,
+   "date": "2026-12-08",
+   "ongoing": true,
+   "expires": "2026-12-15",
+   "reasonKo": "MEA, 인도를 Nimroz 공습과 허위로 연결하는 악성 게시물에 대해 경고. (뉴스 자동 수집 · 2026-12-15까지 표시)",
+   "reasonEn": "MEA cautions against malicious posts falsely linking India to Nimroz airstrike. (Auto-collected from news · shown until 2026-12-15)",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbnNNdF9ueWQ1S0JYQkpGa1p6WWR2NGIwVUQ0cnhlLWg4Q2M5YWZ5cVlsNVBucC1jV2JsM1JNWU5OOUtYRUNZZnFUX2Z5SGd0ZTgya2hJVWxLc09makdxcTIxT0FWUGNiMlQ1cGpVNjlMSHNDS2hiNE9GMmJkNDA1bE5CT0RKSi00M210UmRwR2NXcnBGTFROZG4tWEhsb3JsMUtTcWFmSXh2NU1XTkNPanJpZ0Q?oc=5"
+  },
+  {
+   "id": "war:strikes:RS",
+   "layer": "war",
+   "ko": "세르비아 공습",
+   "en": "Serbia: strikes",
+   "coords": [
+    21,
+    44
+   ],
+   "radius": 150,
+   "date": "2026-12-08",
+   "ongoing": true,
+   "expires": "2026-12-15",
+   "reasonKo": "라이프치히에서 드론 공격을 시도한 용의자는 세르비아에 회사를 두고 있다. (뉴스 자동 수집 · 2026-12-15까지 표시)",
+   "reasonEn": "Suspect in attempted drone attack in Leipzig has company in Serbia. (Auto-collected from news · shown until 2026-12-15)",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS1RiVjVMUDdWT0x5TWJpWElnRVgzUnRJbU01WUtmNVRUX05qdDNIVWFySDRieXlFUEQtTnBSYzBaQzVWenJOb24zd3daYVFWRHNJejBYM1ZPa3BuaW1HaFAtZVRtUXpPU0ItM2thLWRXZi1JYVI1UVZXaWJGYlNYNmlxRmdhSHFIa1hoWEQyQjdxU0R0RDgzNVVkYUkxYzdicWU0dmlwYnYwRDF4OXNIWldtanJNUmFWaGJjb3VB0gGvAUFVX3lxTFBsV09CRkFOV2dyVnZsOFRvWW5kODNQYUZXNHdOZXVVZGZjcV9FcWlCbGhBMEF3ODBONWtBUlZWeTZjUmlEcHdIa3BjRGJ6LTkwYW9IZ2U0cWRsYWFRVUtiSEc0akxKMTNWdzNNSTBxelV4ZVczWnBjX3BZd2NRUHJwdXFWNXlJclJWQlEtcHdnVkcydDdTQnFzaUVlSktzenhMaHZ5b3FBS3hkajhHdTA?oc=5"
+  },
+  {
+   "id": "war:war:CN",
+   "layer": "war",
+   "ko": "중국 전쟁·무력 충돌",
+   "en": "China: armed conflict",
+   "coords": [
+    116.4,
+    39.9
+   ],
+   "radius": 150,
+   "date": "2026-10-10",
+   "ongoing": true,
+   "expires": "2027-01-19",
+   "reasonKo": "우크라이나 전쟁이 무기 성장을 촉진함에 따라 러시아는 중국 에어쇼에서 무기와 업그레이드된 헬리콥터를 전시했습니다 외 관련 보도 19건. (뉴스 자동 수집 · 2027-01-19까지 표시)",
+   "reasonEn": "Russia displays weapons, upgraded helicopter at China air show as Ukraine war fuels arms growth (+19 related reports). (Auto-collected from news · shown until 2027-01-19)",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPc24tRFJPaDVwY2dBLW5iWXR6bGFEdk9YOUxBUVRVNW9Ud3A5Z1ZMTFNXWnpSWTkwR0RwY1hJQlREd1c0UHRQMjF2dWJCdExUa25QbHJHTjNmQWdIYkpTU2hUdEF4ZXhWSWhvdmhRaWF5Nk53bDJoODl3MnZ5N2IzVlVOTjdlbVlmdlFJdXFTZGhHaHFfd0JQLUFUeDNXNk9XZURydHBJbENsTXRUb1BwTEhzeG5iemxKVUdRRW43SHQ3ZmRReUgxekJ4U3h1WGtOaXlDZDNB?oc=5"
+  },
+  {
+   "id": "war:war:GM",
+   "layer": "war",
+   "ko": "감비아 전쟁·무력 충돌",
+   "en": "Gambia: armed conflict",
+   "coords": [
+    -15.3,
+    13.4
+   ],
+   "radius": 150,
+   "date": "2026-12-01",
+   "ongoing": true,
+   "expires": "2027-01-03",
+   "reasonKo": "감비아 대 미얀마: '대량 학살인가 전쟁인가' 논쟁 외 관련 보도 1건. (뉴스 자동 수집 · 2027-01-03까지 표시)",
+   "reasonEn": "The Gambia v. Myanmar: The ‘Genocide or War’ Debate (+1 related report). (Auto-collected from news · shown until 2027-01-03)",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5HTnA4NVAxRkJkQWp0QzBUTDJqMFZUc0hubXdMMUl4ZlpNLXpIeVRYQ0dNaFJuaXdWOFBuQ2xiX1AxeGg0MTg3aWFyY3JHUHY2VUNQdVRINlM2aDlKVmNUdXA4LUtGV3NDc3ZlTVVZb0ZzbDJkd2xTVzlQTzZSQQ?oc=5"
+  },
+  {
+   "id": "war:war:FI",
+   "layer": "war",
+   "ko": "핀란드 전쟁·무력 충돌",
+   "en": "Finland: armed conflict",
+   "coords": [
+    25.7,
+    61.9
+   ],
+   "radius": 150,
+   "date": "2026-11-22",
+   "ongoing": true,
+   "expires": "2027-01-03",
+   "reasonKo": "우크라이나 전쟁은 리비아부터 핀란드까지 급속히 확산되고 있다 외 관련 보도 1건. (뉴스 자동 수집 · 2027-01-03까지 표시)",
+   "reasonEn": "The Ukraine war is rapidly spreading, from Libya to Finland (+1 related report). (Auto-collected from news · shown until 2027-01-03)",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrUlNERzhoRjI4clMyZ1JOU0xxVkJUWWFmZEt5TlpfUGtWcGFjLWN5aVlTSERkZXFJV01sekEwdWRQakRRdFdPMXVpMTJGWFRXVHlhbzBQamZ4T3NsRkZzaUk1dmVscGJjN1doXw?oc=5"
+  },
+  {
+   "id": "war:war:US-Texas",
+   "layer": "war",
+   "ko": "텍사스 전쟁·무력 충돌",
+   "en": "Texas: armed conflict",
+   "coords": [
+    -99,
+    31
+   ],
+   "radius": 40,
+   "date": "2026-10-12",
+   "ongoing": true,
+   "expires": "2027-01-19",
+   "reasonKo": "앨 그린 텍사스주 하원의원, 이란 전쟁 관련 트럼프 대통령 탄핵 추진 외 관련 보도 28건. (뉴스 자동 수집 · 2027-01-19까지 표시)",
+   "reasonEn": "Texas Rep. Al Green moves to impeach President Trump over Iran war (+28 related reports). (Auto-collected from news · shown until 2027-01-19)",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUnoxYzU2ZGdqcGdTbmNJSHFMeHIyNzZXSEJDbzJtcEZxLVNzdVFVM2I3M2RXbU1qTWxub01CVkVXNjFlUUhBNXpqb3dSV180LVM0SWpleTZJeFcyS0h2dkpoY1VxWEJSQV9UODJvVGtrNVV0aWhwTGp4bmVRckpYWWN4MEZpMlg2LWc1S3YwY1dLelU2Q1VfdFFXQ1E5bjdaWVI1SXVDTQ?oc=5"
+  },
+  {
+   "id": "war:fighting:RU",
+   "layer": "war",
+   "ko": "러시아 교전",
+   "en": "Russia: fighting",
+   "coords": [
+    37.6,
+    55.75
+   ],
+   "radius": 150,
+   "date": "2026-11-18",
+   "ongoing": true,
+   "expires": "2027-01-01",
+   "reasonKo": "젤렌스키-번햄, 러시아에 대한 제재 논의, 최전선 상황 외 관련 보도 3건. (뉴스 자동 수집 · 2027-01-01까지 표시)",
+   "reasonEn": "Zelensky, Burnham discuss sanctions against Russia, frontline situation (+3 related reports). (Auto-collected from news · shown until 2027-01-01)",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRURsOFNkOHdsMW9vYVk3YWVtN2o2bW1pZm45VGE1MFB0VDlWRVZEYWpscGJveHJyMVB2cEhReU1ZclFEY3lCSXRELWJ5SFFEcWJVa19ZMDAtMGQyWXZQMS1oMEF6ZnM5M21fcHl3cW5vQTVOZ0VZOWFYTjJUSW1kTWZTTU83WDRRZzNqa1VEeHVGc09lYktuMFF2MTM2QU9xOTZMNDBuNlJjanpaWm05OHBWR3FlSVQyNy0zd0ZFOVlaUdIBxwFBVV95cUxNS1hhS1FIcjVtdV9ObUZ1b3k1TnhBeF9NS0RPeUgwMWk1cUZyOGZITWViRWIxdFZmcXAwTzU3SFljOWhEZmpZRTRCRlNsTzF0NVBPbWF0T3JXd1BCWklQaF9wd014a2lrOEdpM1JtY0VzU1VEN2xFZF9ZVG9EN2Q3Vl9NZjRuUzVrazZvWDc0QzRTcnVuOS1kQ3JVZXBKa2hPejM2TldPTFJlR19xTWRHWnhwNXRRRC1HQzNlRmdzc0RaZ25JaDBN?oc=5"
+  },
+  {
+   "id": "war:strikes:TH",
+   "layer": "war",
+   "ko": "태국 공습",
+   "en": "Thailand: strikes",
+   "coords": [
+    100.99,
+    15.9
+   ],
+   "radius": 150,
+   "date": "2026-12-07",
+   "ongoing": true,
+   "expires": "2026-12-16",
+   "reasonKo": "오칙대교, 태국 공습 1년 만에 재개통 외 관련 보도 1건. (뉴스 자동 수집 · 2026-12-16까지 표시)",
+   "reasonEn": "O’Chik Bridge reopens a year after Thai airstrike (+1 related report). (Auto-collected from news · shown until 2026-12-16)",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUjZpLV9ndVZXa0hjY3FIUUVHZk1fSk1NWnNoTUdjN2JHNUhNQjdyckFKMEkxaU5vSDJiMHVISWdOajB6ckNpa1VwQnJqaFdYVV9oZDlMaXBwcFRybEFZRDdQVmJFYzJSMFB3aDlRUVRDSFFNTmZwaW9zM015MkF5WXdiajdCVFdTQlpjNUM5Q0RwZw?oc=5"
+  },
+  {
+   "id": "war:strikes:US-Florida",
+   "layer": "war",
+   "ko": "플로리다 공습",
+   "en": "Florida: strikes",
+   "coords": [
+    -81.7,
+    27.8
+   ],
+   "radius": 40,
+   "date": "2026-12-07",
+   "ongoing": true,
+   "expires": "2026-12-21",
+   "reasonKo": "사냥 반대 운동가들은 플로리다 곰 사냥꾼들을 집에 가두기 위해 수천 명을 포격하고 있습니다 외 관련 보도 4건. (뉴스 자동 수집 · 2026-12-21까지 표시)",
+   "reasonEn": "Anti-hunting activists are shelling out thousands to keep Florida bear hunters at home (+4 related reports). (Auto-collected from news · shown until 2026-12-21)",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWmRGWkl5Q1lheFZmYi0tdVdCRkFwMUZpWXhLNDVBS1ZEQjU2QXRuaWRKeFA3emlsUUlOUmV3MkdrRkxGbW9sdjk3WElMcnBKaXBRQnFvMnZXSFp3ZThZbXdCQUhvSU5lOXJ1QjBJUlgtcThsbFhTWmp3N2J1QVhDWnpMSmlIRUw3c2I2VmFpb3cyR0gwLXNaYVhqVVJSTHY5MjZyOTc5VVFLUENUd3lzaw?oc=5"
+  },
+  {
+   "id": "war:strikes:SD-Darfur",
+   "layer": "war",
+   "ko": "다르푸르 공습",
+   "en": "Darfur: strikes",
+   "coords": [
+    24,
+    13.5
+   ],
+   "radius": 40,
+   "date": "2026-12-03",
+   "ongoing": true,
+   "expires": "2026-12-19",
+   "reasonKo": "드론 공격으로 수단 남부 다르푸르의 월드비전 사무소와 직원 숙소가 피해를 입었습니다 외 관련 보도 3건. (뉴스 자동 수집 · 2026-12-19까지 표시)",
+   "reasonEn": "Drone Attack Damages World Vision Office and Staff Residence in Sudan’s South Darfur (+3 related reports). (Auto-collected from news · shown until 2026-12-19)",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTFVDckxFb2luYXVHOGxtLU1IU2pjcGRuYzYtb05XQkRMR2JiaFdNdENPUVRsU0J4ZHBHTi1FZ3NCRmJzbE1rbVhPQlRUUnpydlNBYWN3QWZBOFNPMXd4aEc4aFlsWFZsLVBPbmRvNFE2aVljNWI0VDZpdXkyOTdpcUN6ZWRjVm9YTElMWnBCVmkzdHhVNzdNekpNenN0a3llVkRLZndnRQ?oc=5"
+  },
+  {
+   "id": "war:war:MY",
+   "layer": "war",
+   "ko": "말레이시아 전쟁·무력 충돌",
+   "en": "Malaysia: armed conflict",
+   "coords": [
+    102,
+    4.2
+   ],
+   "radius": 150,
+   "date": "2026-12-07",
+   "ongoing": true,
+   "expires": "2027-01-02",
+   "reasonKo": "말레이시아, 전쟁으로 폐허가 된 미얀마로 이민자들을 돌려보내다 외 관련 보도 1건. (뉴스 자동 수집 · 2027-01-02까지 표시)",
+   "reasonEn": "Malaysia sends migrants back to war-torn Myanmar (+1 related report). (Auto-collected from news · shown until 2027-01-02)",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/malaysia-sends-migrants-back-to-war-torn-myanmar?traffic_source=rss"
+  },
+  {
+   "id": "war:war:GB",
+   "layer": "war",
+   "ko": "영국 전쟁·무력 충돌",
+   "en": "United Kingdom: armed conflict",
+   "coords": [
+    -2,
+    54
+   ],
+   "radius": 150,
+   "date": "2026-10-15",
+   "ongoing": true,
+   "expires": "2027-01-18",
+   "reasonKo": "우크라이나 전쟁 브리핑: 젤렌스키y는 버넘과의 만남에 앞서 영국과의 협력을 '강화'할 것으로 보입니다 외 관련 보도 21건. (뉴스 자동 수집 · 2027-01-18까지 표시)",
+   "reasonEn": "Ukraine war briefing: Zelenskyy looks to ‘strengthen’ cooperation with UK ahead of meeting with Burnham (+21 related reports). (Auto-collected from news · shown until 2027-01-18)",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNMEtfOFp6VlhhT2g2Mkd2S19mcEpZaWFOaWF3Z0FRUzFGX1Jka3dOcmNqTmc1bzdYWUF5VDlwaEthRzNkd0hfOTRsb1BudGw1RWJQcEREWk1vS3hWWmRiNllONGRndHVVY2R2dkVOMndzc2tLcGl4U0pqQl95NnpWbFEtV0RpMnRweXhZZExxLXFHQTVmbUhaTjNHWk8tY0hVWmVOUTBSNlZKS2VWZTVNNjAtdHRJTFNLMTlDM2JYeno5ODFzZk5QZ0ozZTZOUi1wYUJDTzdMdlhNaW80ZlF1WWNfNlhNNUotS3hLS2x4eXktZGs?oc=5"
+  },
+  {
+   "id": "war:fighting:PK",
+   "layer": "war",
+   "ko": "파키스탄 교전",
+   "en": "Pakistan: fighting",
+   "coords": [
+    69.3,
+    30.4
+   ],
+   "radius": 150,
+   "date": "2026-12-06",
+   "ongoing": true,
+   "expires": "2026-12-20",
+   "reasonKo": "파키스탄 광산 공격으로 8명 중 3명 외국인 사망. (뉴스 자동 수집 · 2026-12-20까지 표시)",
+   "reasonEn": "Three foreigners among eight killed in militant attack on Pakistan mine. (Auto-collected from news · shown until 2026-12-20)",
+   "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "war:fighting:CD",
+   "layer": "war",
+   "ko": "콩고-킨샤사 교전",
+   "en": "Congo - Kinshasa: fighting",
+   "coords": [
+    15.3,
+    -4.3
+   ],
+   "radius": 150,
+   "date": "2026-11-23",
+   "ongoing": true,
+   "expires": "2027-01-03",
+   "reasonKo": "Uvira에 가까워지면서 전투가 벌어지면서 DRC에서 또 다른 반군이 장악할 것이라는 두려움이 커지고 있습니다 외 관련 보도 4건. (뉴스 자동 수집 · 2027-01-03까지 표시)",
+   "reasonEn": "Fears of another rebel takeover in DRC grow as fighting nears Uvira (+4 related reports). (Auto-collected from news · shown until 2027-01-03)",
+   "link": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss"
+  },
+  {
+   "id": "war:war:DE",
+   "layer": "war",
+   "ko": "독일 전쟁·무력 충돌",
+   "en": "Germany: armed conflict",
+   "coords": [
+    10.5,
+    51.2
+   ],
+   "radius": 150,
+   "date": "2026-11-21",
+   "ongoing": true,
+   "expires": "2027-01-11",
+   "reasonKo": "7주 전쟁은 프로이센이 독일 통일을 이끄는 데 어떻게 도움이 되었나요? 외 관련 보도 3건. (뉴스 자동 수집 · 2027-01-11까지 표시)",
+   "reasonEn": "How did the Seven Weeks’ War help Prussia lead the unification of Germany? (+3 related reports). (Auto-collected from news · shown until 2027-01-11)",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWDZqWmFuRUNSLVQ4Vk43bjNIQjZRbjR1Zmgtb1EtYVpYa2swbFRna3JJVjJTMzFhblIzMy1zNGVPVld0NWl0eGJfSEFQVjRHRFBHdlpYSXRfUXp5SElvY0NOZDhaRkx6T2tOMl9hX3R3ME5VTkp6eWZxbUE2V0R1Y0YydDJpczB3MjR3ckpia2hyRE9mSC1Ua3RRcXN5QTF6emhIaDZZYXVKQkRTS2c?oc=5"
+  },
+  {
+   "id": "war:war:YE",
+   "layer": "war",
+   "ko": "예멘 전쟁·무력 충돌",
+   "en": "Yemen: armed conflict",
+   "coords": [
+    48.5,
+    15.6
+   ],
+   "radius": 150,
+   "date": "2026-10-10",
+   "ongoing": true,
+   "expires": "2027-01-16",
+   "reasonKo": "예멘: 사우디아라비아와 후티 반군 간의 전쟁으로 인해 약 50만 명의 난민이 발생했습니다 외 관련 보도 42건. (뉴스 자동 수집 · 2027-01-16까지 표시)",
+   "reasonEn": "Yemen: nearly half a million displaced by the war between Saudi Arabia and the Houthis (+42 related reports). (Auto-collected from news · shown until 2027-01-16)",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQeEVzX203bzJYRVAwZnVPeFNVNTl5MHY4VFQwQ2FmNnlqeHVHRXYzcFZUZkpUQVhMY2d5bTFrQkFQd2IzNU4zU3AxalJ6RXZIN1hWcGlKTFFBSXZmM2paYVhaV2tBTDh4cFl6QVRCLTBMSTB1OXNkeUxPU2tFUGoxZENSNVg2UmVRRzJwRDY3VzIzSzR1S25BRmk1NUdBTVZDeUd6WnhFenZqTUZEYjE3TkpYQ0ExZjBBcWplN1RWOUxfRjBxRVRsTWFDcmZCd3lJRzFVaERGMlNYd00zb0dmQUx1ZmhnRU9IM2IyN2ZVUE9FbVZFQ0dubE5XM1pXdw?oc=5"
+  },
+  {
+   "id": "war:strikes:AE",
+   "layer": "war",
+   "ko": "아랍에미리트 공습",
+   "en": "United Arab Emirates: strikes",
+   "coords": [
+    53.8,
+    23.4
+   ],
+   "radius": 150,
+   "date": "2026-12-05",
+   "ongoing": true,
+   "expires": "2026-12-12",
+   "reasonKo": "UAE 원자력 발전소에 대한 드론 공격 이후 유가가 2주 최고치를 기록했습니다. (뉴스 자동 수집 · 2026-12-12까지 표시)",
+   "reasonEn": "Oil Touches Two-Week High After Drone Attack on UAE Nuclear Power Plant. (Auto-collected from news · shown until 2026-12-12)",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOFR4cExqSkJkMUFiVmlJTTFvN3lQeUZKT1ZYRWlGTldSQ19Zc3pjU2pSeXZUZGQwb3JfaFZyWXFteU03aTRtaUY5aVhkLXBiTXdLMU9EaWpZU1Z4ekRLck1QTVRvdE95Ml9ramNEVTlWUW9MVEFtR3BTakRCRzlEd2tRNXJ1LVJtSnBHT05oSUdWeVpuYm1aSFJrc2JTZTJaSUUtcQ?oc=5"
+  },
+  {
+   "id": "economy:trade:VE",
+   "layer": "economy",
+   "ko": "베네수엘라 제재·관세·무역 갈등",
+   "en": "Venezuela: sanctions / tariffs",
+   "coords": [
+    -66.6,
+    6.4
+   ],
+   "radius": 150,
+   "date": "2026-12-11",
+   "ongoing": true,
+   "expires": "2027-01-17",
+   "reasonKo": "EU는 베네수엘라 로드리게스에 대한 제재를 해제할 것으로 예상된다고 소식통은 전했다 외 관련 보도 3건. (뉴스 자동 수집 · 2027-01-17까지 표시)",
+   "reasonEn": "EU expected to lift sanctions on Venezuela’s Rodriguez, sources say By Reuters (+3 related reports). (Auto-collected from news · shown until 2027-01-17)",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObF95ZjhZbk01OV9xLTRSM2hRY3VZZGpjdGZQNGhSVGNEYUlxQ3VfU1hIbUUwV19MR0NPWThydFEyZnB3dEk1V2hLWFZHbEw4cW44TXllc2sySnNlemstYlpZdFZkSE9rYlVoTXdrS0xDbnFHVE1VZzdkeUEyY082SFdOMHJsWklmUHNwZHVrZllVSzJyckpKdVoxeUFfVmhMVkI1cldsM3NmTHdzdlNOUXUydmpPdw?oc=5"
+  },
+  {
+   "id": "economy:supply:IR",
+   "layer": "economy",
+   "ko": "이란 공급 차질",
+   "en": "Iran: supply disruption",
+   "coords": [
+    53.7,
+    32.4
+   ],
+   "radius": 150,
+   "date": "2026-12-09",
+   "ongoing": true,
+   "expires": "2026-12-23",
+   "reasonKo": "이란, 연료 부족과 독감으로 또 휴무일 선포 외 관련 보도 1건. (뉴스 자동 수집 · 2026-12-23까지 표시)",
+   "reasonEn": "Iran declares another non-working day due to fuel shortage and flu (+1 related report). (Auto-collected from news · shown until 2026-12-23)",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTUE1YkFDZVFZekRRd0tsSl9fUzQ3bVdJTVVpTlEtR0ladmhYSDNBME1kTmNBZjdsWnRHNVptS3VyLWI5UGxsTzBldnF1VlBXRThobko4cjRMMzNMVnFQUFdFRGV0MGJOOWxLUnpsMDVuclMwTEJRLXpiSGZmQTdfekJBSnFnSWh1OUl2UHhVZjVvT1F0eFVIT0N4ZUZZeVQ2VmFVWEg2ekR2NnI4cFE?oc=5"
+  },
+  {
+   "id": "economy:trade:GB",
+   "layer": "economy",
+   "ko": "영국 제재·관세·무역 갈등",
+   "en": "United Kingdom: sanctions / tariffs",
+   "coords": [
+    -2,
+    54
+   ],
+   "radius": 150,
+   "date": "2026-10-14",
+   "ongoing": true,
+   "expires": "2027-01-22",
+   "reasonKo": "새로운 영국 및 EU 반도체 및 컴퓨팅 기술 수출 통제: 기업을 위한 5단계 외 관련 보도 16건. (뉴스 자동 수집 · 2027-01-22까지 표시)",
+   "reasonEn": "New UK and EU Semiconductor and Computing Tech Export Controls: Five Steps for Businesses (+16 related reports). (Auto-collected from news · shown until 2027-01-22)",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWXhYbzVLS3RydlEwc1dsX0hob0R0SG45OVFFNzUwbXBnSXVtRWdKNjd0N1dxOVZkTVQ4V3pnQ1c4b2pLcWIzZ3FDalV1YnU3MUxTMVU4aVZLT0J2a3pESFc1UXdJRzdqcjRBb0JvZVlmWEtfenRfLXNMQnlBX3FBdHdkSThQemhkYTlr?oc=5"
+  },
+  {
+   "id": "economy:trade:IR",
+   "layer": "economy",
+   "ko": "이란 제재·관세·무역 갈등",
+   "en": "Iran: sanctions / tariffs",
+   "coords": [
+    53.7,
+    32.4
+   ],
+   "radius": 150,
+   "date": "2026-10-16",
+   "ongoing": true,
+   "expires": "2027-01-22",
+   "reasonKo": "의회는 이란에 대한 제재 시행을 지원해야 합니다 | 한스 노엘드너 외 관련 보도 71건. (뉴스 자동 수집 · 2027-01-22까지 표시)",
+   "reasonEn": "Congress must support enforcement of sanctions on Iran | Hans Noeldner (+71 related reports). (Auto-collected from news · shown until 2027-01-22)",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYl9aZ1Vqc2J2SWlDVHJMTURtMFhUeUE2ZGN2MUNlSjhBanRRdlRtT1R2QjVOQW5rWVFOUDVFUUNMU0hfZDlncW9YZk53Q28tZTJCUXFmckZINjVjTWNXcVZYYk1pVHEtZWUtdXp6bTliWDJhZnc3RkNyeDBBRGdVcFhhZEZUY0MwMnJaOUl3?oc=5"
+  },
+  {
+   "id": "economy:supply:SS",
+   "layer": "economy",
+   "ko": "남수단 공급 차질",
+   "en": "South Sudan: supply disruption",
+   "coords": [
+    31.3,
+    6.9
+   ],
+   "radius": 150,
+   "date": "2026-12-10",
+   "ongoing": true,
+   "expires": "2026-12-20",
+   "reasonKo": "2027년 남수단의 여러 지역이 기근 위험에 직면: 기아 감시. (뉴스 자동 수집 · 2026-12-20까지 표시)",
+   "reasonEn": "Several areas of South Sudan face risk of famine in 2027: Hunger monitor. (Auto-collected from news · shown until 2026-12-20)",
+   "link": "https://www.aljazeera.com/news/2026/12/10/several-areas-of-south-sudan-face-risk-of-famine-in-2027-hunger-monitor?traffic_source=rss"
+  },
+  {
+   "id": "economy:trade:UA",
+   "layer": "economy",
+   "ko": "우크라이나 제재·관세·무역 갈등",
+   "en": "Ukraine: sanctions / tariffs",
+   "coords": [
+    31.2,
+    48.4
+   ],
+   "radius": 150,
+   "date": "2026-10-10",
+   "ongoing": true,
+   "expires": "2027-01-20",
+   "reasonKo": "기업들은 우크라이나 철도가 관세를 다시 인상하면 경제에 부정적인 결과를 가져올 것이라고 경고합니다 외 관련 보도 13건. (뉴스 자동 수집 · 2027-01-20까지 표시)",
+   "reasonEn": "Business warns of negative consequences for the economy if Ukrainian Railways raises tariffs again (+13 related reports). (Auto-collected from news · shown until 2027-01-20)",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTVZTX1VvRkwxYkJuUExoQnBJSmRfSS1oT3pPSjQwMDBBY1pFeUxtbmphUlpnQVdlcjJGQVlXc0RJZjZXUFI1SHVReDN3aXo5Z25sUFU0MHRDY200MVp2Z290WFdRUF9lcVd5THkwemF4eUxwQ2tnYkdnckxkSFBVRFZoWEdwRk95SjhIOS1HM1dvaU0tZWIySTBuMURxTXh3Rm1LSkhkSktNU0xfS20zZTJkdXFIR01RT1Q1Tkk4UllRVl840gHKAUFVX3lxTE5qVUF3MWtYX2x6RzhPLVhpQlNfbGtMWkNWREx5X2pFX09Qb002SkxlNG9td09BcUh1N19PMmdFZHFsQzBpYlF5YkVaN0pVVDItYl9mQ1FTRWloRE1sdjg2RG4xMkRmSkUydTlkTDVmV2EyMDEwNHFiOFVJRVhHTjZLZ0duOXhmX3dGamFJOEFrQ0pDdXVfenQ4SGlJWHZZV1RUZ2MxSG4xc3h5S1hfYXEyUy1sb0xOeVFYYnY5bHVEMGdGa2pEZF9Tdmc?oc=5"
+  },
+  {
+   "id": "economy:trade:KP",
+   "layer": "economy",
+   "ko": "북한 제재·관세·무역 갈등",
+   "en": "North Korea: sanctions / tariffs",
+   "coords": [
+    127.5,
+    40.3
+   ],
+   "radius": 150,
+   "date": "2026-10-12",
+   "ongoing": true,
+   "expires": "2027-01-20",
+   "reasonKo": "외교부 장관 지명자, 비핵화 위한 독자적 대북제재 지지 외 관련 보도 9건. (뉴스 자동 수집 · 2027-01-20까지 표시)",
+   "reasonEn": "South Korea's foreign minister nominee backs independent sanctions on North Korea for denuclearization (+9 related reports). (Auto-collected from news · shown until 2027-01-20)",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOFd3aW5tYVRKcmRNcEU1bHplcUVaM0ZPZDQxbkpkUTIzS05TNTY4dXl4c3hPOF8weFlib3BkNllFQkJISDhnRFFWT1VDOXZodXNtSE5WdHUzVHRMNi10eE9ELW9fTVRGTGkzVVhQU3RsSEc2djFOdUVyaGRPZ0xFQWJlcE1fN3h5ZFFCdk50WUpRWGE2U2N3cXNyM0p5Y0djc3ZpSjloLXBndXNWVXdfSkVubkpqRkpQTEpXRExKeS1UM1hZVzgxbHV4cGJCT01NMkZiVEpnZw?oc=5"
+  },
+  {
+   "id": "economy:recession:AU",
+   "layer": "economy",
+   "ko": "오스트레일리아 경기 침체",
+   "en": "Australia: economic slowdown",
+   "coords": [
+    149.1,
+    -35.3
+   ],
+   "radius": 150,
+   "date": "2026-10-28",
+   "ongoing": true,
+   "expires": "2027-02-06",
+   "reasonKo": "경기 침체 우려로 인해 호주의 사업 여건이 급락한 것으로 조사 결과 나타났습니다 외 관련 보도 4건. (뉴스 자동 수집 · 2027-02-06까지 표시)",
+   "reasonEn": "Australia’s business conditions plummet amid recession fears, survey finds (+4 related reports). (Auto-collected from news · shown until 2027-02-06)",
+   "link": "https://www.aljazeera.com/economy/2026/12/8/australias-business-conditions-plummet-amid-recession-fears-survey-finds?traffic_source=rss"
+  },
+  {
+   "id": "economy:trade:TW",
+   "layer": "economy",
+   "ko": "대만 제재·관세·무역 갈등",
+   "en": "Taiwan: sanctions / tariffs",
+   "coords": [
+    121,
+    23.7
+   ],
+   "radius": 150,
+   "date": "2026-10-12",
+   "ongoing": true,
+   "expires": "2027-01-18",
+   "reasonKo": "엔비디아 밀수 조사로 인해 대만, 칩 수출 통제 검토 외 관련 보도 13건. (뉴스 자동 수집 · 2027-01-18까지 표시)",
+   "reasonEn": "Taiwan Reviews Chip Export Controls Amid Nvidia Smuggling Probe (+13 related reports). (Auto-collected from news · shown until 2027-01-18)",
+   "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNTmlyZklXbklYbF9GRGMtWkNyR282U2NiZ0Z4VmQyTXY0aVdObENua05SRHNma09sSmVTRVVrUXp5Mmo1ZFd5UXdxSXFSMmFXQzc1Unc2bXJESEx0MVFsd3ZYLWZGRkxVdko3Q1dNRHJyb0t1Z09ZX2F3T0otQjg3NVN3Mm92TWxhazlndFBmcEtJUy1uc1ZTR09NeGJuSGttWWs5WUd1dG1PZTFzVUhaZmt4RmlQZENnSS1ibE83OHZKSTRzd2dIaG5xWk9iWUF3ZnNrNE5PaElBOUFnVXkxazJTVzFwd2U4dDBZQVZjbHNydzhTTHdQVUQ4Sm4xV0FHd1FmVFhfTm11Zkk4TTNFbTduZlREenpmZWJHSk1Cb0tGd2Ewa1pYbmhpSzA5Y015SklDVFZHOW5SMk0?oc=5"
+  },
+  {
+   "id": "economy:trade:PS-West Bank",
+   "layer": "economy",
+   "ko": "요르단강 서안 제재·관세·무역 갈등",
+   "en": "West Bank: sanctions / tariffs",
+   "coords": [
+    35.25,
+    32
+   ],
+   "radius": 40,
+   "date": "2026-11-17",
+   "ongoing": true,
+   "expires": "2027-01-17",
+   "reasonKo": "영국, 서안지구 정착촌에 대한 금융 제재가 효과가 없을 것이라고 경고 외 관련 보도 12건. (뉴스 자동 수집 · 2027-01-17까지 표시)",
+   "reasonEn": "UK warned financial sanctions on West Bank settlements will not work (+12 related reports). (Auto-collected from news · shown until 2027-01-17)",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZzZhVEdkU3FCZjF5Vno3bVBBWGxGTVRYUEl1RmVXb1ZLSk1kRGNYM2NweE5TSmU0MFROMUo5T3RhNHg4bXZnMzZ6ZElHYnV1RzNTbFJCRDlLYTcwME95ejdjdFVCUlVDMWZJZy1aT014TkpNVnFKaVBMeDJKaWxQZlJ6cnV3TXBHWTFSX3c0NDl4ZE5NLVF1SWxWeUpHSThmZUluekI1OGNIR2pFdGgzWXVaWQ?oc=5"
+  },
+  {
+   "id": "economy:currency:IR",
+   "layer": "economy",
+   "ko": "이란 통화 불안",
+   "en": "Iran: currency turmoil",
+   "coords": [
+    53.7,
+    32.4
+   ],
+   "radius": 150,
+   "date": "2026-11-28",
+   "ongoing": true,
+   "expires": "2027-01-03",
+   "reasonKo": "이란 중앙은행, 통화 폭락 속에 8개 암호화폐 거래소에서 리알 인출 제한 외 관련 보도 6건. (뉴스 자동 수집 · 2027-01-03까지 표시)",
+   "reasonEn": "Iran’s Central Bank Restricts Rial Withdrawals from Eight Crypto Exchanges Amid Currency Plunge (+6 related reports). (Auto-collected from news · shown until 2027-01-03)",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOWYtMXRQUTQ0WlFhT0UyWHpiU041cnN3Y3BwbUs0MVdkNUYxaFRpeHFSTGI5UVo1RDJab3NCMDFZM1JqeVZkeFI0SjlzeXRnQ01mUU9mdnBZbEg3NGNOeUE0N002cnJIMHlkU3V1N0J0R2pOTnRyd0xlbHpIM044TlA5Zkp3UjR6TnprYlgtUzRrQURPX29EODFfSDBBR1NFdlhwSXBMTFJLNmxncUZNWlB1OXA3YUtvenc?oc=5"
+  },
+  {
+   "id": "economy:trade:AZ",
+   "layer": "economy",
+   "ko": "아제르바이잔 제재·관세·무역 갈등",
+   "en": "Azerbaijan: sanctions / tariffs",
+   "coords": [
+    47.6,
+    40.1
+   ],
+   "radius": 150,
+   "date": "2026-12-02",
+   "ongoing": true,
+   "expires": "2027-01-06",
+   "reasonKo": "트럼프, 미국이 러시아 뒷마당을 주시하자 아제르바이잔에 대한 제재 해제 외 관련 보도 2건. (뉴스 자동 수집 · 2027-01-06까지 표시)",
+   "reasonEn": "Trump lifts sanctions on Azerbaijan as US eyes Russia’s backyard (+2 related reports). (Auto-collected from news · shown until 2027-01-06)",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSUhsSmhycjRrVFVQWUMzSzgzem1MaUFKZU9kZnNFSTVqd2gyOHFFdUdRT2Nxb0JXYW5qS245Zl9hQmo0dHg4Z0cwYkVyZEIwb3lBWGRjN1ptT2RYQzlGRkJ6ZGtXX2pOY0dBVlRRV1pIenZXdVJrbXdoQzJiMFcydXZiVXo5WEhvWmpnNVpIbFVVWEVqY0x3dDJB?oc=5"
+  },
+  {
+   "id": "economy:supply:CU",
+   "layer": "economy",
+   "ko": "쿠바 공급 차질",
+   "en": "Cuba: supply disruption",
+   "coords": [
+    -77.8,
+    21.5
+   ],
+   "radius": 150,
+   "date": "2026-12-05",
+   "ongoing": true,
+   "expires": "2026-12-15",
+   "reasonKo": "쿠바, 순찰선 연료 부족으로 거북이 밀렵 급증. (뉴스 자동 수집 · 2026-12-15까지 표시)",
+   "reasonEn": "Cuba turtle-poaching spikes as fuel shortage grounds patrol boats. (Auto-collected from news · shown until 2026-12-15)",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxON3pZUURnNUdwcTlacnV1RkpfWHVtNGtucmNiallrVDVWS3R5Mk5CMFRUQXAwZzZ4cnBiT19hR3FWaUdsQjlzVlQ5NlNKVFRwc0c2UDY4REVjeTBIQmZaN1hGcG1UbUxzY2VDd0hZRDBrMTNWU0tNVmppYzltQW50Z2tvbVBkZDdu?oc=5"
+  },
+  {
+   "id": "economy:trade:LB",
+   "layer": "economy",
+   "ko": "레바논 제재·관세·무역 갈등",
+   "en": "Lebanon: sanctions / tariffs",
+   "coords": [
+    35.9,
+    33.9
+   ],
+   "radius": 150,
+   "date": "2026-11-19",
+   "ongoing": true,
+   "expires": "2027-01-05",
+   "reasonKo": "미국, 헤즈볼라 군축에 대해 레바논 의장 나비 베리에 대한 제재 위협: 5개 매체가 이를 어떻게 구성했는지 외 관련 보도 2건. (뉴스 자동 수집 · 2027-01-05까지 표시)",
+   "reasonEn": "US Threatens Sanctions on Lebanese Speaker Nabih Berri Over Hezbollah Disarmament: how 5 outlets framed it (+2 related reports). (Auto-collected from news · shown until 2027-01-05)",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNb2Nybm0xZ1NZcTZpOTVrblgycTFVQW1yRENzVzN4RVZiU0lSdUlHaHI3SHp0blNQYllpUzl1RE5QTjdoSUFsbVJxMlJxLWZYdWdfVEVXczBTSmZPOGR2TVlJOWpLYXBUMVhpdW1lR0JkWVluX2pyVnY4X3FEOW9DdjI4NkVORUxqMlhCSjc3cEFTbFlpSXBnVE8zVEFsaFR1UFQ0X0NiQjBiNFViR3A4UUhFV01NZGlpX19nUDNRRWFlUXRfWGJWbmJoM1RNYVdEdk5aTGhzeG1hLTBYeXVVZzY1VFBvb0pDTXc?oc=5"
+  },
+  {
+   "id": "economy:supply:SY",
+   "layer": "economy",
+   "ko": "시리아 공급 차질",
+   "en": "Syria: supply disruption",
+   "coords": [
+    39,
+    34.8
+   ],
+   "radius": 150,
+   "date": "2026-12-04",
+   "ongoing": true,
+   "expires": "2026-12-14",
+   "reasonKo": "Shafaq News..시리아의 코바니 연료 부족으로 4만 명 이상의 학생 위협. (뉴스 자동 수집 · 2026-12-14까지 표시)",
+   "reasonEn": "Shafaq News..Syria’s Kobani fuel shortage threatens 40K+ students. (Auto-collected from news · shown until 2026-12-14)",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeFNZSFVVUTBKaURVVzlWRC1kRU1GeWFNMzNOSTlvcW1HeUlJdWpZQVBULWJmcTYxSTN6Z2tHWGtxZmdtR0NpYk5JVHdZbHhFcGpPd1BVMUZYYmxHQkpDSDY0WV9IZzNqSGJWR1oydmdjTkV3RjVycW80dlZNUF9LOW9TT2s4QQ?oc=5"
+  },
+  {
+   "id": "economy:trade:AE",
+   "layer": "economy",
+   "ko": "아랍에미리트 제재·관세·무역 갈등",
+   "en": "United Arab Emirates: sanctions / tariffs",
+   "coords": [
+    53.8,
+    23.4
+   ],
+   "radius": 150,
+   "date": "2026-11-03",
+   "ongoing": true,
+   "expires": "2027-01-15",
+   "reasonKo": "범죄 및 범죄 - FinCEN은 파키스탄 기반 은행의 UAE 지점에 대한 제재를 제안합니다 외 관련 보도 5건. (뉴스 자동 수집 · 2027-01-15까지 표시)",
+   "reasonEn": "CRIMES AND OFFENSES—FinCEN proposes sanctions against UAE branches of Pakistan based bank (+5 related reports). (Auto-collected from news · shown until 2027-01-15)",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQOTVFQnZUVTNlS2xxakNLTldWU3laYTlNU0hZVU1pMDZGSms3azROZGR4cHgyT1NTaTB0QXA3SHl5ck9SSERTSGpleXQ3dllsMXY5MlQtVUN6Mmp5RVNxXzZPRXg1YU8xV2FZVVpvNndGSmY4OVptQkRwN0FsSmQzMTJLQUtnbHNNTENTcTZLakhIWGhGeWdGdXJaTWg1cjJUZk9VS2ZuTlhPY1p3Wkd6SU03R3pqQ3pMeXFMRzk0SHdZNFBEVDZDNTVUeWtwZ25jeW1JektYRlhjZ1ZiVzFqMDFVSzZ3bVN6dy1uTU5B?oc=5"
+  },
+  {
+   "id": "economy:trade:BR-Sao Paulo",
+   "layer": "economy",
+   "ko": "상파울루 제재·관세·무역 갈등",
+   "en": "Sao Paulo: sanctions / tariffs",
+   "coords": [
+    -46.63,
+    -23.55
+   ],
+   "radius": 40,
+   "date": "2026-12-02",
+   "ongoing": true,
+   "expires": "2027-01-13",
+   "reasonKo": "상파울루 규제 당국은 주정부 기금이 격차를 메우기 위해 1월부터 물 관세를 6.2% 인상하기 위해 Sabesp를 승인했습니다 외 관련 보도 13건. (뉴스 자동 수집 · 2027-01-13까지 표시)",
+   "reasonEn": "São Paulo regulator clears Sabesp to raise water tariffs by 6.2% from January as a state fund helps cover the gap (+13 related reports). (Auto-collected from news · shown until 2027-01-13)",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMWZPdlIzVVlmWWZWQ3dwa01UU1Nid0xYOFhheWtlNjc5X1RQdkhwRVdfWjNFNnRrS1FfSVRGTVdKTG1tbl9xOW9kS0NhZUFHT1dlX2M0WDh2ZmNOd1Z4TGFucTM4ZGZyUWZYekxfWUdueU1zd0RUMWZCWU1NR3MtcWRhUWZHMGpLZEFqUmYwQTlJNFYzbVhxZ0Y4TkZRclZ2VDYyRVlGejFIeDY4OGZhY291Q3I0VHc5Sm1QYmQ0NlY0WWlmVnZ1SjVpbzZLRHNjcEdKSldGalJFQ3RjVFYtcGs3WlEzU05zRFZZcEVn?oc=5"
+  },
+  {
+   "id": "economy:debt:SN",
+   "layer": "economy",
+   "ko": "세네갈 채무·재정 위기",
+   "en": "Senegal: debt / fiscal crisis",
+   "coords": [
+    -14.5,
+    14.5
+   ],
+   "radius": 150,
+   "date": "2026-10-27",
+   "ongoing": true,
+   "expires": "2027-01-22",
+   "reasonKo": "페이, 예산 분쟁과 부채 위기 속에서 세네갈 의회 해산 위협 외 관련 보도 3건. (뉴스 자동 수집 · 2027-01-22까지 표시)",
+   "reasonEn": "Faye threatens to dissolve Senegal’s parliament amid budget dispute and debt crisis (+3 related reports). (Auto-collected from news · shown until 2027-01-22)",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSXlsYmhzQVViQW1hV2h6NkNib0Y1T0JvRGdxRDFpNW9oVUp6VERfNC10cW0wWV9zZG9mY0xmNjJWUUlWQy1XSVpkbXNCaEkyVU5KTDlueENlOV9BZWJ0Tnd6ZUhBMFJRVFoyLU9Jbzc3SUFJOHhvSlhmeTV3bXJvZWtXdE55Z3BiejQ3dVl2SHdRU1hReVRwOGVmWUZ6V2Vhdld5V3J2bzl2LXc?oc=5"
+  },
+  {
+   "id": "economy:trade:RW",
+   "layer": "economy",
+   "ko": "르완다 제재·관세·무역 갈등",
+   "en": "Rwanda: sanctions / tariffs",
+   "coords": [
+    29.9,
+    -1.9
+   ],
+   "radius": 150,
+   "date": "2026-10-28",
+   "ongoing": true,
+   "expires": "2027-01-11",
+   "reasonKo": "DR 콩고는 분쟁으로 인해 동부 광산 지역이 혼란에 빠지면서 르완다에 대한 미국의 더욱 강력한 제재를 환영합니다 외 관련 보도 10건. (뉴스 자동 수집 · 2027-01-11까지 표시)",
+   "reasonEn": "DR Congo welcomes tougher U.S. sanctions on Rwanda as conflict disrupts eastern mining region (+10 related reports). (Auto-collected from news · shown until 2027-01-11)",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWUM4Sk1ReThIc2ZDUVNjbFB6SW9lUkkxMG5OYVJ6U2tOV0hjLUZNWmJPeGVZM0FSYjZLbzMzRjdJZmFmTVphVmhvVU9IeVdGOGYxLW5tbnhnWS1qVUdqLXRncVpHeHI0UVY0Q1pWV09wcGVYemw5UHJoeXRqNGVpMjVfOGVmWDZzVmdFRUtIWnVIelBjd0VGSnd6aWhOZw?oc=5"
+  },
+  {
+   "id": "economy:trade:SG",
+   "layer": "economy",
+   "ko": "싱가포르 제재·관세·무역 갈등",
+   "en": "Singapore: sanctions / tariffs",
+   "coords": [
+    103.8,
+    1.35
+   ],
+   "radius": 150,
+   "date": "2026-11-24",
+   "ongoing": true,
+   "expires": "2026-12-31",
+   "reasonKo": "새로운 미국 관세: 싱가포르는 제안된 미국 관세에 반발 외 관련 보도 2건. (뉴스 자동 수집 · 2026-12-31까지 표시)",
+   "reasonEn": "New US Tariffs: Singapore pushes back against proposed US tariffs (+2 related reports). (Auto-collected from news · shown until 2026-12-31)",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9mMHZyYzZjWldNdU1WYUhzMm5kYm8zX21xUVpsazNERUZGU0FKQkZibVJOQVFZOE9CV2oxN096MFF0YUVFcDVzQVdYMlp6RjFGWDJ6RUJJTE8wOTExakZUdnhaMGNyVzZMMzhnMU1vYnlPdm1JSkdWUQ?oc=5"
+  },
+  {
+   "id": "economy:trade:BD",
+   "layer": "economy",
+   "ko": "방글라데시 제재·관세·무역 갈등",
+   "en": "Bangladesh: sanctions / tariffs",
+   "coords": [
+    90.4,
+    23.7
+   ],
+   "radius": 150,
+   "date": "2026-11-29",
+   "ongoing": true,
+   "expires": "2026-12-26",
+   "reasonKo": "방글라데시 수출에 대한 새로운 미국 관세의 영향 | 미국의 관세 위협은 불공평하고 비합리적이다 외 관련 보도 1건. (뉴스 자동 수집 · 2026-12-26까지 표시)",
+   "reasonEn": "Impact Of New US Tariffs On Bangladesh Exports | US tariff threats are unfair, irrational (+1 related report). (Auto-collected from news · shown until 2026-12-26)",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbHUzY0xaUGF0LS1qYkJsaWstNHpJRGR4dE83d3RGRXB5bDY0RTh3eWhqR0FreERGZDFxRnlMQnladlk3TGluZXBlemVIZHlhX2ZacS1IVlJTcFRMZF9FeExEc2FqN2pDN0N6cjVtcnJRMXhLdGdzQjlRMEs5TmFaYk5zR3o4VEpwZUt0M21WbU85UFRROVlCUW9Qc0dpdzNC?oc=5"
+  },
+  {
+   "id": "economy:trade:CU",
+   "layer": "economy",
+   "ko": "쿠바 제재·관세·무역 갈등",
+   "en": "Cuba: sanctions / tariffs",
+   "coords": [
+    -77.8,
+    21.5
+   ],
+   "radius": 150,
+   "date": "2026-10-15",
+   "ongoing": true,
+   "expires": "2027-01-10",
+   "reasonKo": "WHO 사무총장, 미국에 쿠바 제재 해제 촉구 외 관련 보도 19건. (뉴스 자동 수집 · 2027-01-10까지 표시)",
+   "reasonEn": "WHO chief urges US to lift sanctions on Cuba (+19 related reports). (Auto-collected from news · shown until 2027-01-10)",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMlhlX09UNjBrU2t3aVFPdkhVZzBmbjRtb1FxRGRJNE1Gc09vVFctbDVmdTllNFVjN0I5UGNfc05CdWl4WWZPU3B5bzdCTmtvczlOVXhERXgyVVE3Wmcza2Z5VUh1R21tYUpfRXFTc0tibGY3OEotZ3ZXZ1JiU21MVWlWRGdQMndVaGNTSlhzblFlV1JSUUtQMy1iVjdJYkxiMW5TRldibkFacE9nZlo5d9IBtgFBVV95cUxPajhkQlNCNDR0SVlOZDNxMmRkU0VUQ25KZG0zUDlSQmJkUEd0ZmdUZTRjRmRqMUVYSzkwZkhJREU5VXlqck1VdnQ2bEhVNnQwbHRkd0p5VW53d2t3WFlEeV96WkFqVEI0WDRGY3ZoLXd0RFlRTWNnbU9VNEtNQ1p1Vnp6a3ZIb0YzZHU1c3lUWjlXLUEtbU5Gc2lsN0FjSFgtRmstY0Z2bXBRMTJpWUw4UHJZLTZhUQ?oc=5"
+  },
+  {
+   "id": "economy:trade:CN-Shanghai",
+   "layer": "economy",
+   "ko": "상하이 제재·관세·무역 갈등",
+   "en": "Shanghai: sanctions / tariffs",
+   "coords": [
+    121.47,
+    31.23
+   ],
+   "radius": 40,
+   "date": "2026-11-28",
+   "ongoing": true,
+   "expires": "2027-01-09",
+   "reasonKo": "상하이 데이터센터에서 발견된 엔비디아 블랙웰 칩, 중국 수출 금지에도 불구하고 밀수 의혹 외 관련 보도 187건. (뉴스 자동 수집 · 2027-01-09까지 표시)",
+   "reasonEn": "Nvidia's Blackwell Chip Found in Shanghai Data Center, Suspected Smuggling Despite China Export Ban (+187 related reports). (Auto-collected from news · shown until 2027-01-09)",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJSVZMVS1XZ05Va0hGaWVQemtNOWFQQ194RkNySHROTU5ldnJGVHoxQ3BId3NrMHhrbS1yb1R2bWJtdUNCNmh2X2J4TTZyTkJiRGF4Q0hZcEVuU19BbWhSWmxHRHV4SDF4d2lsUnJqMUJrSmpPeXc?oc=5"
+  },
+  {
+   "id": "economy:trade:CH",
+   "layer": "economy",
+   "ko": "스위스 제재·관세·무역 갈등",
+   "en": "Switzerland: sanctions / tariffs",
+   "coords": [
+    8.2,
+    46.8
+   ],
+   "radius": 150,
+   "date": "2026-11-25",
+   "ongoing": true,
+   "expires": "2026-12-24",
+   "reasonKo": "미국, 스위스산 수입품 관세 15%로 인상 외 관련 보도 1건. (뉴스 자동 수집 · 2026-12-24까지 표시)",
+   "reasonEn": "America to raise tariffs on Swiss imports to 15% (+1 related report). (Auto-collected from news · shown until 2026-12-24)",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRjFQcUoydEU3a29CQm03WU9mYkF3cHlzWHg3MkswZHl3R05jdVJoZDR1aDRxNGhoNzJRanN2TlBPWGRVand3VmlwcTZNUDdWbmU3U3RlR2p2TGlKSUxBSXpCMFZMbTZGdTBoYkpPSXA2eUVtaXpxZDhnUmRlckNhZ05Kdw?oc=5"
+  },
+  {
+   "id": "economy:trade:BY",
+   "layer": "economy",
+   "ko": "벨라루스 제재·관세·무역 갈등",
+   "en": "Belarus: sanctions / tariffs",
+   "coords": [
+    27.9,
+    53.7
+   ],
+   "radius": 150,
+   "date": "2026-10-30",
+   "ongoing": true,
+   "expires": "2026-12-29",
+   "reasonKo": "벨로루시의 Hrodna Azot, 제재 속에서도 새로운 생산에 투자 외 관련 보도 2건. (뉴스 자동 수집 · 2026-12-29까지 표시)",
+   "reasonEn": "Belarus's Hrodna Azot invests in new production amid sanctions (+2 related reports). (Auto-collected from news · shown until 2026-12-29)",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUGU5M1F5UV9XaFU5S3QwRU5IWU9reG1tbHMzQm1SOGdtU1dZaGhfYlYyOVJCUWxDSGVua1B0dDlmeUVPbFBvRDhLNTNBd3p4eDhvRTBZMTNVUjNzWDZvMzVkUmVlbWstdkFjNTF3cjNGZmRfQ1RaNmJCS3NBMGkteHNmcFRRMnpxR1QwVzRUajJXUWphWWc?oc=5"
+  },
+  {
+   "id": "economy:supply:GB",
+   "layer": "economy",
+   "ko": "영국 공급 차질",
+   "en": "United Kingdom: supply disruption",
+   "coords": [
+    -2,
+    54
+   ],
+   "radius": 150,
+   "date": "2026-11-10",
+   "ongoing": true,
+   "expires": "2026-12-14",
+   "reasonKo": "엄청난 알루미늄 압박: 창고 재고가 하락하면서 런던 공급 위기가 심화됩니다 외 관련 보도 3건. (뉴스 자동 수집 · 2026-12-14까지 표시)",
+   "reasonEn": "The great aluminum squeeze: London supply crunch deepens as warehouse stocks slide (+3 related reports). (Auto-collected from news · shown until 2026-12-14)",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE94amxmWHVxTmVPSzNOLUlTQVgtc190LTdZS0FfNkQ3RFJBOTFfTXA3bnpiM2VZem80RU1ITFRtZ2pkMUdyNTVQM2pZN1JYOEFRR3dBOWJRX2hvOWt6VElpaEtEckh1X05SNEY0S3k4MFZ1QdIBd0FVX3lxTE1JbGRtN3FUUXV3cTMzUENleHNac1VyYXNrMzh5cU0xVGRRWVlaY25jV2tqNTR1SVNGY1hkZjc5YklEazVqSThMMlJza1ZVdWtIOUNZRE1lczd1eWZQYmFSSFVvV05wSGRRYjNvdS1jOVVNQjNVVWpN?oc=5"
+  },
+  {
+   "id": "economy:trade:VN",
+   "layer": "economy",
+   "ko": "베트남 제재·관세·무역 갈등",
+   "en": "Vietnam: sanctions / tariffs",
+   "coords": [
+    108.3,
+    14.1
+   ],
+   "radius": 150,
+   "date": "2026-11-01",
+   "ongoing": true,
+   "expires": "2027-01-07",
+   "reasonKo": "트럼프가 새로운 관세를 발표한 후 베트남은 미국 무역 협정에 서명하기 위해 경쟁하고 있습니다 외 관련 보도 11건. (뉴스 자동 수집 · 2027-01-07까지 표시)",
+   "reasonEn": "Vietnam races to sign US trade deal after Trump unveils new tariffs (+11 related reports). (Auto-collected from news · shown until 2027-01-07)",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9CNUpwQktmWFZQVHVfdkFfSXRSM2tIZGpFNnBMZzI0Y3o4eFBUeG1BMGl1RkpDWTZUSmR0LV9ZVlBDMGRJMXh1cktvdVFNbDlCbHhSVU1ubUpHYkV6UklNbUxvZHBtQ0NDMmlacENiOUZFbEpDQzYw?oc=5"
+  },
+  {
+   "id": "economy:trade:GE",
+   "layer": "economy",
+   "ko": "조지아 제재·관세·무역 갈등",
+   "en": "Georgia: sanctions / tariffs",
+   "coords": [
+    43.4,
+    42.3
+   ],
+   "radius": 150,
+   "date": "2026-11-15",
+   "ongoing": true,
+   "expires": "2026-12-21",
+   "reasonKo": "유럽연합 집행위원회, 조지아 쿨레비 정유공장 제재 해제 제안 외 관련 보도 1건. (뉴스 자동 수집 · 2026-12-21까지 표시)",
+   "reasonEn": "European Commission proposes lifting sanctions on Georgia's Kulevi oil refinery (+1 related report). (Auto-collected from news · shown until 2026-12-21)",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE91UlFDSHRGeFVydG9oVGNMVWVDdTc0YUJmMW9SQklPdGEzdVA0dHBZVDdDREY0MnZfdUpHVllNXzlqWk1KQTVFa2h1c1dkTVJOZzV2Wg?oc=5"
+  },
+  {
+   "id": "economy:trade:CD",
+   "layer": "economy",
+   "ko": "콩고-킨샤사 제재·관세·무역 갈등",
+   "en": "Congo - Kinshasa: sanctions / tariffs",
+   "coords": [
+    15.3,
+    -4.3
+   ],
+   "radius": 150,
+   "date": "2026-11-23",
+   "ongoing": true,
+   "expires": "2026-12-26",
+   "reasonKo": "콩고의 코발트 수출 금지로 인해 가격이 인상될 수 있지만 장기적인 시장 안정성은 시험대에 오르게 됩니다 외 관련 보도 2건. (뉴스 자동 수집 · 2026-12-26까지 표시)",
+   "reasonEn": "DRC cobalt export ban may lift prices but tests long-term market stability (+2 related reports). (Auto-collected from news · shown until 2026-12-26)",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQenNKUHVLS3U2UkxTcmU0MEc4SHhFamp6RHFKM09xNGVYdUN0WVJEdTdIUDZIRkdGUHNkMzkwOXpDTFdORzZ6a2tpMDBoazNRYVRRbUFkR1pqX19ZX3lhMTRJTVdxbjRfUUxkZWFFNTQ1a3l2N0hEcXc1bWVraUZ3Y3NBTjJOeEhvQ2E4X0l3U0lWUmZWQ1V1ZVAyMGV3aW1VX2czNVd6T185anNsczl1UHJhNTNRNWh5U2FWQUNYMFk2dndCMGpqUUVXclQ1SWhiX1ptY3RjT1lxdXJKSXl3N3NjYw?oc=5"
+  },
+  {
+   "id": "economy:supply:UA-Crimea",
+   "layer": "economy",
+   "ko": "크림반도 공급 차질",
+   "en": "Crimea: supply disruption",
+   "coords": [
+    34.1,
+    45
+   ],
+   "radius": 40,
+   "date": "2026-10-24",
+   "ongoing": true,
+   "expires": "2026-12-14",
+   "reasonKo": "케르치 교량 도로 파괴, 연료 위기와 크리미아 전체 정전을 촉발할 수 있다 외 관련 보도 6건. (뉴스 자동 수집 · 2026-12-14까지 표시)",
+   "reasonEn": "Destroying Kerch Bridge road could trigger fuel crisis, total blackout in Crimea (+6 related reports). (Auto-collected from news · shown until 2026-12-14)",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVG0xbFF4RUtpUlc4Zk04bkVHclBZQmlpQjg5VmQyQzVleFJWT0Rpbm5FM1NxZlo5X1ZleHh6dEt3T29xMldjM3p3R05vY1RkbkhpQW11ZkFRNlBKcEVQaTRIZjRmaklTYmMwVlJpbGZrVWpWc05FYXB1RExMUkw1WXhSbUJJZHgxTmhBZ0hhMnpfVGxDQm10eTMwckc5VDVOaHlMU3hLSHNXT0RqVjhyOEhIRW12NXIwbDJEZDhRNzBJUdIBtwFBVV95cUxOX3BPM2NkenpNQ2NTYWlaOWFEcWEzZXEwYnBBUjl1aDR5Mmx2ZDFjQlpuV1ZJcWVoeEs0amlQVzZtRHh1QVNwbzBQeXhOeDFiYW4ySnRzemNESXVHeGZmQ3lyZ2tLNmpoRmtpUDFmOHRUYW9ndVBpcmIySU9yNkJJR01mZllUUWRWeWc2UUNsNi1sX0hYVmhoWU9BelNTX0VUT19TVFoxX1otMFc0bnRINHpzZ3dZUW8?oc=5"
+  },
+  {
+   "id": "social:attack:UA-Kyiv",
+   "layer": "social",
+   "ko": "키이우 테러·총격",
+   "en": "Kyiv: attack",
+   "coords": [
+    30.52,
+    50.45
+   ],
+   "radius": 40,
+   "date": "2026-12-11",
+   "ongoing": true,
+   "expires": "2026-12-23",
+   "reasonKo": "키예프 차량 폭탄 테러: 테러 공격으로 의심되는 4명 사망 중 우크라이나 준장 외 관련 보도 3건. (뉴스 자동 수집 · 2026-12-23까지 표시)",
+   "reasonEn": "Kyiv Car Bomb Blast: Ukrainian Brigadier General Among 4 Killed In Suspected Terror Attack (+3 related reports). (Auto-collected from news · shown until 2026-12-23)",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbXhCaTJ3Q29QZUswWDA3VnZqMlRObWQ1VU5ZSmg5Mm96NXB1cDZIYzFWRHNIcVZqakRDZnYzVU5IZWRxVHgwajFaNnRNNEZ0NFJKSmdvelZsNUp3WEV5ZnN1a1NMaUZRUWlJQndzdnB5dzdMRE5MaVdDMFlzTkQ2ejA2M0JqbnQ0MWdrOE14ZTVoY1ByeVV5YXNvZnRhTDQ5SVJfZm5XaU5odGFsa2NGVkJzdjBiUGVCLUxOb0lWOE9ObVJwT0IyaHRYSFfSAdIBQVVfeXFMUGtNMWRHSjJQRUdSWnZaRG5mcFliMXZJUW9MUWI1TUI2dlhhS0h2dEtBTDU0emtsU2lHVzEyWHVreTl2WU1MaW0zWjhONmtUYmxaWnhieEFPcGV4WHRIaEtiUDJwdTdjRlFxSkxvVU5iRVotUzBfMDFQTmltcTZteVFpTVNERFNyUVNCby0wc1RkV0RsSzhZQk5oTmhQZkZkR1FFcHJQSlN6MThnQWlXV2t4MkFzNi1FOGd0NzFiWWNEbVpjRFBuZVRWWXVfa2o3cHNB?oc=5"
+  },
+  {
+   "id": "social:protest:ID",
+   "layer": "social",
+   "ko": "인도네시아 시위·소요",
+   "en": "Indonesia: protests / unrest",
+   "coords": [
+    106.8,
+    -6.2
+   ],
+   "radius": 150,
+   "date": "2026-12-02",
+   "ongoing": true,
+   "expires": "2026-12-20",
+   "reasonKo": "인도네시아에서 수백명의 파푸아인 시위, 독립 국민투표 요구 외 관련 보도 12건. (뉴스 자동 수집 · 2026-12-20까지 표시)",
+   "reasonEn": "Hundreds of Papuans protest in Indonesia, call for independence referendum (+12 related reports). (Auto-collected from news · shown until 2026-12-20)",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZ0ZqRXBmOGh3aGNDX1F3Qk9RMWFtSUNneTBFNnA5UjhBRDBZUUVMQUd2bTJ6THBVQVlhNkdRQnhkMFlZM1I3SGpnLVFCampteDc1MkJsNzhaaDFSWGg3dWVSNm5EeS0tZWxvMGMxdERNRWNqQkVDQkJfMzBKbUZwcTkwRHRyQldYQWhoc3dKN0kzbnNiS29JalZvbHNTM3FBTDRrekpITWpOQmFTdnRFMHN4eUF1QdIBuwFBVV95cUxNMmU3QzEwTGFVTlJFM0JFa1JIX3RoX25RNnZxSG9pN2pRRGp0NHJfTnM4a25uVnd2bDVEVmxBdUNIN1lCTmd6U242QWRhZzNDb2ppRTU5YUY4X2VkT2NUQUJhTUdCRlhTSm1IWC01UGlfYmt3OWQtRk9UQzcyNjdqNUJiWnhna2I1bUFpYWRIbTNKZW9na2t4ckl4Q0dNM1dRUDdPVHh2ZjRoem52Z2tqbld0TVJ5a1UwOC04?oc=5"
+  },
+  {
+   "id": "social:displacement:IN-Manipur",
+   "layer": "social",
+   "ko": "마니푸르 난민·대규모 이주",
+   "en": "Manipur: displacement / migration",
+   "coords": [
+    93.9,
+    24.8
+   ],
+   "radius": 40,
+   "date": "2026-11-30",
+   "ongoing": true,
+   "expires": "2027-01-16",
+   "reasonKo": "아미트 샤가 마니푸르를 방문하여 실향민의 곤경을 검토 외 관련 보도 3건. (뉴스 자동 수집 · 2027-01-16까지 표시)",
+   "reasonEn": "Amit Shah to visit Manipur, review displaced people's plight (+3 related reports). (Auto-collected from news · shown until 2027-01-16)",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVHFsTGN5QXpzWlRyU0pXRElXM1JWUEVYaElFczh2SmFabHE4UWZjSkRlRUQyWEtadUJ0dXBna1h3eG1OcTZ3cFZrYU41cXpTb256aUxXYmQ0cGRjLXAteHNjdjJpM2oyb2EwOGVKTjBxOXZOWi16UUNmYkdmNHA1bXhENHhlQUNyeVRWdjMzTVBld0NFakNRWm9JckdKOTIwdjBKaVE1ZkJJRERsNjZ6NmpPSWhxQkx3TEVYbG56aGs2VVhuS0NIYk1ya1FDMmd4b0lzM01IX0drUQ?oc=5"
+  },
+  {
+   "id": "social:protest:AU-Sydney",
+   "layer": "social",
+   "ko": "시드니 시위·소요",
+   "en": "Sydney: protests / unrest",
+   "coords": [
+    151.21,
+    -33.87
+   ],
+   "radius": 40,
+   "date": "2026-12-05",
+   "ongoing": true,
+   "expires": "2026-12-16",
+   "reasonKo": "8년 후, A$AP Rocky가 시드니에 폭동을 가져왔습니다: 라이브 리뷰 외 관련 보도 1건. (뉴스 자동 수집 · 2026-12-16까지 표시)",
+   "reasonEn": "Eight Years Later, A$AP Rocky Brings a Riot to Sydney: Live Review (+1 related report). (Auto-collected from news · shown until 2026-12-16)",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdFRsaXZzLWdOQ3ZYaVlkY0paNmU0NFVSTGlKa2dRbnFXbnk3V0RTdXNsU3dIRmUwbU1lbEVJVXFRelpSS1NnOFZtZzR4SlZrdUxkSmdPdEkwTGFZZ25ZYmpDUU4yRm1tRHE1dXpEM2hUbEJkWl9WbFJyQ3ZKQ0pmR01POTU2Yi05OUdWaHBiejdmM1JU?oc=5"
+  },
+  {
+   "id": "social:displacement:SD-Kordofan",
+   "layer": "social",
+   "ko": "코르도판 난민·대규모 이주",
+   "en": "Kordofan: displacement / migration",
+   "coords": [
+    29.5,
+    12.5
+   ],
+   "radius": 40,
+   "date": "2026-12-07",
+   "ongoing": true,
+   "expires": "2027-01-20",
+   "reasonKo": "13개월 만에 수단 코르도판에서 약 440,000명의 난민이 발생했습니다: UN 이민국 외 관련 보도 11건. (뉴스 자동 수집 · 2027-01-20까지 표시)",
+   "reasonEn": "Nearly 440,000 displaced from Sudan’s Kordofan in 13 months: UN migration agency (+11 related reports). (Auto-collected from news · shown until 2027-01-20)",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRC1qUUR0UW1RTlM5dmxSVGRoS251SXk2WUpMeDdMY0JWdlNpTk5pOExDWk9vVkNETmhrMUxOWUo3c1RVVUNJQ3o4U09KeC1INHo2UmFCR1Y3cWNIQlZrTnYtR1M2cXF4ZldMdU5TWExDZGhiUkNzaGpaX3Iwc1pvSkNsUG1HZTNyMldxdUwtYkJYX2k2Y3UxZWltVGVOZlMyUU00SFlSa0dQUjk0VjNpNWVVcURTRGlBd3FyeA?oc=5"
+  },
+  {
+   "id": "social:attack:IL",
+   "layer": "social",
+   "ko": "이스라엘 테러·총격",
+   "en": "Israel: attack",
+   "coords": [
+    34.9,
+    31
+   ],
+   "radius": 150,
+   "date": "2026-12-09",
+   "ongoing": true,
+   "expires": "2026-12-16",
+   "reasonKo": "아랍인을 상대로 테러 공격 위협한 이스라엘 남성 기소. (뉴스 자동 수집 · 2026-12-16까지 표시)",
+   "reasonEn": "Israeli man indicted over threats to carry out terror attack against Arabs. (Auto-collected from news · shown until 2026-12-16)",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhelgyM1UzaTkyM0FDVmlhYi1lM28zUGEybGprYl9seldlMy0tUUF3LXAzTXB5NERsc1JIRUFGSHEwMmRDdHpfZ3hGM1JkNGVhdFBvVll3?oc=5"
+  },
+  {
+   "id": "social:labor:GB",
+   "layer": "social",
+   "ko": "영국 파업",
+   "en": "United Kingdom: strike action",
+   "coords": [
+    -2,
+    54
+   ],
+   "radius": 150,
+   "date": "2026-12-08",
+   "ongoing": true,
+   "expires": "2026-12-15",
+   "reasonKo": "국립복권유산기금과 스포츠 잉글랜드를 포함한 기관을 공격할 파업 조치가 취해졌습니다. (뉴스 자동 수집 · 2026-12-15까지 표시)",
+   "reasonEn": "Strike action set to hit bodies including the National Lottery Heritage Fund and Sport England. (Auto-collected from news · shown until 2026-12-15)",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaDZ2R3VXMktoVVhQallEUlRSaDhBb09nb21zZFhXWnBRcHhQdFFXWGRoNTRVUEFBOHRXY1JCaWtQVU5VQUFOR3VydEd2Y0ZCMmJ0RG1vczhLMlhsR25aRVR6V3plVndSdVRmdGo1VnFrYTN2cl9MSmNQUm8zMGtVMlEtZ3o5OFE0ZWVNY3VEdUV5RU81TXpGVzFBOXpTZFNnbUxhZm80b1BpNW14eFE0Mnh3NlRNeWpnNVkzOGJtb0RiZDYwRUlIOGJuUjAzRmdaTXplZFB1VQ?oc=5"
+  },
+  {
+   "id": "social:displacement:GB",
+   "layer": "social",
+   "ko": "영국 난민·대규모 이주",
+   "en": "United Kingdom: displacement / migration",
+   "coords": [
+    -2,
+    54
+   ],
+   "radius": 150,
+   "date": "2026-11-12",
+   "ongoing": true,
+   "expires": "2027-01-09",
+   "reasonKo": "영국: 채널 이민자 보트 사망 후 살인 혐의로 아프가니스탄 용의자 체포 외 관련 보도 2건. (뉴스 자동 수집 · 2027-01-09까지 표시)",
+   "reasonEn": "UK: Afghan suspect arrested on suspicion of manslaughter, after Channel migrant boat deaths (+2 related reports). (Auto-collected from news · shown until 2027-01-09)",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPd21IeVdrUkJXem9URmNlSzdkLWlGSk5WVmRBMmF6MDhyMF9obUgxelRFUHNvU3g2SnFGS2N2dDNsbzZkd3kyeEM0QVoteWR6ZmVxNm9FLWh6dVpEWkFGTkp4RXdiLWRHT0hTZ0hiYkM5U1o2RVQwVVh0MjRJT21ibU9nNG5RQ2ZpMFJVTS1sTXYzOGUyZ29rSl9iMWFQM09xNXJucFItTTVPTkR3X094YmdhMGNIZUxTQkxtMDc5dFU5VklNbFk3ZjltMmk?oc=5"
+  },
+  {
+   "id": "social:attack:BR",
+   "layer": "social",
+   "ko": "브라질 테러·총격",
+   "en": "Brazil: attack",
+   "coords": [
+    -47.9,
+    -15.8
+   ],
+   "radius": 150,
+   "date": "2026-12-08",
+   "ongoing": true,
+   "expires": "2026-12-15",
+   "reasonKo": "브라질 범죄 두목 용의자 구출 위해 무장괴한들이 병원 습격. (뉴스 자동 수집 · 2026-12-15까지 표시)",
+   "reasonEn": "Gunmen storm hospital in bid to free suspected Brazilian crime boss. (Auto-collected from news · shown until 2026-12-15)",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/gunmen-storm-hospital-in-bid-to-free-suspected-brazilian-crime-boss?traffic_source=rss"
+  },
+  {
+   "id": "social:displacement:IQ",
+   "layer": "social",
+   "ko": "이라크 난민·대규모 이주",
+   "en": "Iraq: displacement / migration",
+   "coords": [
+    43.7,
+    33.2
+   ],
+   "radius": 150,
+   "date": "2026-12-05",
+   "ongoing": true,
+   "expires": "2027-01-08",
+   "reasonKo": "샤파크 뉴스..이라크, 학교와 난민 가족의 집에서 군대 퇴출 명령 외 관련 보도 2건. (뉴스 자동 수집 · 2027-01-08까지 표시)",
+   "reasonEn": "Shafaq News..Iraq orders troops out of schools, displaced families’ homes (+2 related reports). (Auto-collected from news · shown until 2027-01-08)",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcmRKOUpEUWtfX3FZVVVONlo5VDhENnJsdWNlVVYtZUNsZ2ZNclROVWNaSE03TXpfNzBPN0JLYnJhMHdidWN4b1RvVVhKdGVhc3JMUm1LajlBcmFBcmRGX1pialVKNzF4enRtbUc3X09qQWVpQ3dOclBWa3h5WThmVEpLOENLa0s1Q2Ywd1VzWWdSWWc?oc=5"
+  },
+  {
+   "id": "social:displacement:TN",
+   "layer": "social",
+   "ko": "튀니지 난민·대규모 이주",
+   "en": "Tunisia: displacement / migration",
+   "coords": [
+    9.5,
+    33.9
+   ],
+   "radius": 150,
+   "date": "2026-12-04",
+   "ongoing": true,
+   "expires": "2027-01-18",
+   "reasonKo": "튀니지: 이민자 보트 전복으로 최소 23명 사망 외 관련 보도 9건. (뉴스 자동 수집 · 2027-01-18까지 표시)",
+   "reasonEn": "Tunisia: At least 23 people dead after migrant boat capsizes (+9 related reports). (Auto-collected from news · shown until 2027-01-18)",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNblI0UjNkaDN3MlVFME1SenBOY0dUSmlVWE1pdV9KTk5yY2dEc0RockN5RUxiUXZrYnhFa3REY1RSQ21qUmpzaEJ6c0xHWjBYWGg0ZzQ4WmI0clp4M3luV2tkMEplZEZvYWdKc2drb1lHSzhQTFJkdW9jWkFPNmppd0pTQmVIOC02VzJKcjd0aGd4RktvUEl2TGFLRE82ZUNRWmQ0OQ?oc=5"
+  },
+  {
+   "id": "social:protest:MX",
+   "layer": "social",
+   "ko": "멕시코 시위·소요",
+   "en": "Mexico: protests / unrest",
+   "coords": [
+    -99.1,
+    19.4
+   ],
+   "radius": 150,
+   "date": "2026-11-23",
+   "ongoing": true,
+   "expires": "2026-12-17",
+   "reasonKo": "모레나당을 지지하는 것으로 추정되는 INE 규칙에 대한 멕시코의 수천 명의 항의: 6개 매장 비교 외 관련 보도 7건. (뉴스 자동 수집 · 2026-12-17까지 표시)",
+   "reasonEn": "Thousands Protest in Mexico Over INE Rules Allegedly Favoring Morena Party: 6 outlets compared (+7 related reports). (Auto-collected from news · shown until 2026-12-17)",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZDdaaGZQYl9RdVRKT1lzS2h2Szc0SThONjhDZlB5dXJQZExSSE9EQ2JxU2kxTjBveGplLXVvcVVFS2xOc2RualZtNEdGZXVPeWthSnQ1b056cnZJQWo4RzhEZXZteWxrZGQydXVMTkwzSm1BNWdjSmswNi1nWHFLbVVMUGF4Z2J1MHB3U0NaNFl6ZnlEZ3p5dlBZaVozVHlJdjFrcjJkNDhBZ0pOYWZBNDFtakdEUzJ2NVlVM0pPMUg0ejZGUk5kT0dIQ1Q3YkFJSlNVc0l3ZlJpQkMxSWF1YmFR?oc=5"
+  },
+  {
+   "id": "social:attack:PK",
+   "layer": "social",
+   "ko": "파키스탄 테러·총격",
+   "en": "Pakistan: attack",
+   "coords": [
+    69.3,
+    30.4
+   ],
+   "radius": 150,
+   "date": "2026-12-07",
+   "ongoing": true,
+   "expires": "2026-12-14",
+   "reasonKo": "파키스탄, 지뢰 공격에 거대한 차량 폭탄 사용, 인도 비난. (뉴스 자동 수집 · 2026-12-14까지 표시)",
+   "reasonEn": "Pakistan says huge car bomb used in mine attack, blames India. (Auto-collected from news · shown until 2026-12-14)",
+   "link": "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india?traffic_source=rss"
+  },
+  {
+   "id": "social:protest:US-New York",
+   "layer": "social",
+   "ko": "뉴욕 시위·소요",
+   "en": "New York: protests / unrest",
+   "coords": [
+    -74.01,
+    40.71
+   ],
+   "radius": 40,
+   "date": "2026-12-06",
+   "ongoing": true,
+   "expires": "2026-12-12",
+   "reasonKo": "뉴욕시에서는 맨해튼 주거용 건물 철거 반대 시위가 진행 중이다 외 관련 보도 1건. (뉴스 자동 수집 · 2026-12-12까지 표시)",
+   "reasonEn": "A protest against the demolition of residential buildings in Manhattan is ongoing in New York City (+1 related report). (Auto-collected from news · shown until 2026-12-12)",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQkkzNUF0UGFDVW4xc2I2R1hRbmpRaDVTVGppY3VHSkFXYUlQX2NLMTA4VW5reF9yRC1PYzAyekctV2hjd3hLQmlMOGJld3UyejRDMlpfcmxBT05yNnBoYzZFSTYzOHRDVG4waENxTjFnZ1BKYTR1Q2w2UUF0SGZ3bXd5c2R3RDBnb05CX2dPTzBXRXljUGc1bF9XU25aS0MxcHNBTG9CUjdEb2NyZmRPOURmOFpSVnU1QXpCdXp30gG8AUFVX3lxTFBaMFN4VzE1UTJuR1owTjFTMzI3a0tfT2JINThDVjVqbm5obF9EZ21wMGYtRkwtWWF3Zi13cGIxWjl0Rkw4eGpxTzJqeEtfRC1hNHhPcFhNVkk0Q0xDU2t0a1o0RXJxUGJkWkdrMDd0THhlR3Vva0xlZ1pZa3g1aEVTSVhoSGhGVFMyUjRoVXJWdU1lNWhJRTFESDZpTXRvam54V1ZCMWJtRG12MEc5TWhGcGJQVDNCUGN6QnUy?oc=5"
+  },
+  {
+   "id": "social:displacement:UA-Dnipro",
+   "layer": "social",
+   "ko": "드니프로 난민·대규모 이주",
+   "en": "Dnipro: displacement / migration",
+   "coords": [
+    35.05,
+    48.46
+   ],
+   "radius": 40,
+   "date": "2026-12-06",
+   "ongoing": true,
+   "expires": "2027-01-17",
+   "reasonKo": "드니프로 미디어에서 국내 실향민에 대한 이야기를 형성하는 방법은 무엇입니까? - E-국제관계 외 관련 보도 4건. (뉴스 자동 수집 · 2027-01-17까지 표시)",
+   "reasonEn": "What Shapes the Narratives on Internally Displaced People in Dnipro Media? - E-International Relations (+4 related reports). (Auto-collected from news · shown until 2027-01-17)",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZeDg5VXhTSkJWa2NVbkN2QXpFaGVQLWxBalFfQ1BDSFpzSHN2b3VVV194eFZmWFRsTzVSci1jVnE3WFBDQ3gxMm91TUlLakdfNjYyNjBEZVdWVXVwMVkzUVlKOHZvZmJSVEZ2TTBPVEE?oc=5"
+  },
+  {
+   "id": "social:attack:AU-Sydney",
+   "layer": "social",
+   "ko": "시드니 테러·총격",
+   "en": "Sydney: attack",
+   "coords": [
+    151.21,
+    -33.87
+   ],
+   "radius": 40,
+   "date": "2026-12-06",
+   "ongoing": true,
+   "expires": "2026-12-13",
+   "reasonKo": "테러 희생자들을 추모하기 위해 시드니 본다이 해변에 군중이 모이기 시작하자 한 남성이 체포됐다. (뉴스 자동 수집 · 2026-12-13까지 표시)",
+   "reasonEn": "Man arrested as crowds begin to gather at Sydney’s Bondi beach to honour victims of terror attack. (Auto-collected from news · shown until 2026-12-13)",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdVNETGpIZ3dLZjlnNDB0eDE1R3ZKTWNQYUJ5cFZ3eDZNN3dyNGlvaXhhNTVTNVlaM0I5akk2cFRhampFdXE1bE5MVWVjamhsS0JHOTY2NHgzejZkdXBqSTB4dmJFV0J6bVpYTWIxYjZMUS02ZUtMbUJrbFRKYlZkY1E3eGdmeUVRWDlfZ3hkWjIyOUZjYmhxdzg5cXB5dWlBNzE5ako0Z3hxMHJFb2t3OC1mcDZNV2c?oc=5"
+  },
+  {
+   "id": "social:protest:US-Florida",
+   "layer": "social",
+   "ko": "플로리다 시위·소요",
+   "en": "Florida: protests / unrest",
+   "coords": [
+    -81.7,
+    27.8
+   ],
+   "radius": 40,
+   "date": "2026-12-04",
+   "ongoing": true,
+   "expires": "2026-12-13",
+   "reasonKo": "마리나 개발 제안에 항의하기 위해 이전 마이애미 해양수족관 밖에 모인 시위대 외 관련 보도 2건. (뉴스 자동 수집 · 2026-12-13까지 표시)",
+   "reasonEn": "Demonstrators gather outside former Miami Seaquarium to protest proposed marina development (+2 related reports). (Auto-collected from news · shown until 2026-12-13)",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOT055WDI2S21tcHRxMm1pV2RXazVkRGx6aU1GTTlRcWtmYnl5anJxb0FrQjJiQUxKZ1I0Rm1TWE5EVjlrZ0RDMVU0cWhtS2wtLVEtX3ZfbUNjOGhfeGJvZUFNeGRXZjNEd0phbTBPdGhVRXFBb2hNVEVKX0FrZXJvN2UyN2lQdkdpcGhFVWtVeFhnVXhPZnBFYURxWkJRYnJBSHctVDBYaWpQOGhKTkMxUVI1MWJlS2NwMERINy1udlY2VkkweWRMNDdBYlpxaGlYR1VCRjdJZExQd9IB4gFBVV95cUxPanY2MGxSeUttQW1PejkycjdZZ2JTR2lrcHd2Ujc0aGJ2MkNBN2IxU2dxUDlXaDBhNU13eHNNbzliOG5xNTRIOS1wYXRUWENEbHdMMXNpT3o3a19zS0FhMmw2Qk1ta20yUmpsQ3JrVUpZYjJWWnZvbVN3c2gzd1hWQnhaRTBPQ0NjMXhIWS1vc0FvV0I4UmVqZUl1UHU5U0dqdDltRVdJOHpoV3ZXNkYzU2g0bzZtV0hXajNBZ0ZkWUR6S3dtSlNZUGFVOC1WekYxZGctR0ZJYVVfVGREbGc3YzFR?oc=5"
+  },
+  {
+   "id": "social:attack:SY",
+   "layer": "social",
+   "ko": "시리아 테러·총격",
+   "en": "Syria: attack",
+   "coords": [
+    39,
+    34.8
+   ],
+   "radius": 150,
+   "date": "2026-12-05",
+   "ongoing": true,
+   "expires": "2026-12-12",
+   "reasonKo": "'대규모 테러 공격 방지': IDF, 시리아에서 살해된 테러리스트의 폭발물 벨트 발견. (뉴스 자동 수집 · 2026-12-12까지 표시)",
+   "reasonEn": "‘Major terror attack prevented’: IDF finds explosive belts on terrorists killed in Syria. (Auto-collected from news · shown until 2026-12-12)",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5xdnJaVU9SdlowR1l3UnAwVVk5ODBZVVY1NENvNFljT1pFQTFQczJEZkc5M01kNm1QdkJoS2MzdEFhYlRZalROdVdrbDFSS0d5bi02M0RMYw?oc=5"
+  },
+  {
+   "id": "social:displacement:SY",
+   "layer": "social",
+   "ko": "시리아 난민·대규모 이주",
+   "en": "Syria: displacement / migration",
+   "coords": [
+    39,
+    34.8
+   ],
+   "radius": 150,
+   "date": "2026-12-05",
+   "ongoing": true,
+   "expires": "2026-12-31",
+   "reasonKo": "300만 명이 넘는 시리아 난민과 국내 실향민이 집으로 돌아왔습니다: 샤라 대통령 외 관련 보도 1건. (뉴스 자동 수집 · 2026-12-31까지 표시)",
+   "reasonEn": "Over 3 million Syrian refugees, internally displaced people have returned home: President Sharaa (+1 related report). (Auto-collected from news · shown until 2026-12-31)",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQ05FT3JhVlA1Y2VUXzBpNHp6WDNvR3JXbVVsRDJEcHhmT1VHeGNjT0o0OWQ2bkN4MkVXa2JwRndmVC1mcndvdE91ZlhHYXpUOFI3eXZKeU1IekZqdVlVNGsyVUF5aDVTbXNXaDB3NlFQQkdzRHp0TktXU1E1Tm4yZFAxQWc2TExBTUd1M0lrY3RadENpUV81OUNfUjNtY2lnQmMtV1hKOHVBRjg2X0pCQko1Nk5RWHMwdGlRSzZCZmk0SGwzdHM4WE9sVVZ4ZXJU?oc=5"
+  },
+  {
+   "id": "social:attack:US-Texas",
+   "layer": "social",
+   "ko": "텍사스 테러·총격",
+   "en": "Texas: attack",
+   "coords": [
+    -99,
+    31
+   ],
+   "radius": 40,
+   "date": "2026-11-25",
+   "ongoing": true,
+   "expires": "2026-12-17",
+   "reasonKo": "텍사스 총격 사건으로 보안관 4명과 어린이 1명 부상, 총격범 사망 외 관련 보도 3건. (뉴스 자동 수집 · 2026-12-17까지 표시)",
+   "reasonEn": "4 sheriff deputies and one child hurt in Texas mass shooting that left gunman dead (+3 related reports). (Auto-collected from news · shown until 2026-12-17)",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOR1c0dDRMeXR1VnZ0NkhHbWQ5cFNFT1VMN0xZRG5udEh3ck1UdUVYWDVINUdDTjItWUE5NFZuX3RzNzdiR0J5c1hFMG9CWE9reTliczBoQ2tVU0NIazJmbjB0eDZ0cWVtVTVYZ01hLVAzRllTT0RudkZlSU90ci1XVU14WXQyV2YwRzQxSHEtZWlTQmMxNktLQ0NfSm1lSXBCNFdEU2RCVHl5d3hKT0ZneUg3WE0tSTN2bW1UbUw5Y1JzM3N6bm9ORW1XV050SkRqN0FxWg?oc=5"
+  },
+  {
+   "id": "social:displacement:NP",
+   "layer": "social",
+   "ko": "네팔 난민·대규모 이주",
+   "en": "Nepal: displacement / migration",
+   "coords": [
+    84.1,
+    28.4
+   ],
+   "radius": 150,
+   "date": "2026-12-04",
+   "ongoing": true,
+   "expires": "2026-12-31",
+   "reasonKo": "겨울 동안 네팔 홍수 발생 후 100일 동안 2,700명 이상의 이재민이 남아 있음: UN 이주 기관 외 관련 보도 1건. (뉴스 자동 수집 · 2026-12-31까지 표시)",
+   "reasonEn": "Over 2,700 people remain displaced 100 days after Nepal floods amid winter: UN migration agency (+1 related report). (Auto-collected from news · shown until 2026-12-31)",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPN1c2MXpqRi1VS3g3ZnZHSTBvRjc2bURWWkh3ZEJVZ0dCOUdFVkVaTjNyM2RhTFlTaGFYQVFFeC1DWjBZUzJpTWtKdnBuWnl0MFVsSlVoSzBxQURUMC0tVjQ4UzBUVl8tQUtyd2NqcVJ2anpZS3FQQWEyYTlaMmlQNTFGMXJNRzQ5UHR4RGhBSnYtdENhaXlBcHVfNmtEZnJycWNGTVFhQV9Bczg5Nm5ualdtb1FtZmtwRHFJRDJad1pxOGJEbEszV0V3?oc=5"
+  },
+  {
+   "id": "social:displacement:MR",
+   "layer": "social",
+   "ko": "모리타니 난민·대규모 이주",
+   "en": "Mauritania: displacement / migration",
+   "coords": [
+    -10.9,
+    21
+   ],
+   "radius": 150,
+   "date": "2026-12-01",
+   "ongoing": true,
+   "expires": "2027-01-14",
+   "reasonKo": "모리타니아 해안에서 이주 보트가 침몰해 220명 이상 사망 외 관련 보도 17건. (뉴스 자동 수집 · 2027-01-14까지 표시)",
+   "reasonEn": "Migrant boat sinks off coast of Mauritania, killing over 220 people (+17 related reports). (Auto-collected from news · shown until 2027-01-14)",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQa2x5MjZwS0Q3dEhPY01VRy1fT21qTFdsSEZGak1vaFJMRUF1QnF5bGMtMnl3dFQ3VmxqSnNaOHFhbUZvVTRTUlpOekRoc2dGTzdrR1pKOW9ORHhEZFlfczVVQUllLVllMTV2d2tuYkNKdDZBNDBQSjNUUUI2WU1sR2ttZkJsMGRwdU9meUgyZEpwVUFF?oc=5"
+  },
+  {
+   "id": "social:displacement:HT",
+   "layer": "social",
+   "ko": "아이티 난민·대규모 이주",
+   "en": "Haiti: displacement / migration",
+   "coords": [
+    -72.3,
+    18.97
+   ],
+   "radius": 150,
+   "date": "2026-11-20",
+   "ongoing": true,
+   "expires": "2027-01-09",
+   "reasonKo": "UN 이민국, 아이티에서 150만 명의 이재민 기록 기록 발표 외 관련 보도 3건. (뉴스 자동 수집 · 2027-01-09까지 표시)",
+   "reasonEn": "UN Migration Agency Says Record 1.5 Million People Displaced In Haiti (+3 related reports). (Auto-collected from news · shown until 2027-01-09)",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZWE4TWFCMXlyb0piZGNmaVp3cktmRmM3V01lNFI2ZGVrcjY1b2IxaHIweU5OYzktY0wtOGg0bXR0VmNiWlFCNFRBR0JCeDVmemhyMF9OMkxucUdhVC1yWFUtSGRfZ3Ric0cyRHFmSGJBeHVOTGlUWkI5S0pFRGpRSU8yNXQ3SGIzRFU1YlpXc0RpZ3JoeFo4Y1NGc2h6dURCQl9qRDMwX1B5TDFpeDVMcEpZZEFzTWRpdmc?oc=5"
+  },
+  {
+   "id": "social:attack:TH",
+   "layer": "social",
+   "ko": "태국 테러·총격",
+   "en": "Thailand: attack",
+   "coords": [
+    100.99,
+    15.9
+   ],
+   "radius": 150,
+   "date": "2026-12-03",
+   "ongoing": true,
+   "expires": "2026-12-14",
+   "reasonKo": "태국 쇼핑몰 총격 사건: 총격범이 임산부를 죽이고 소년을 다치게 함 외 관련 보도 2건. (뉴스 자동 수집 · 2026-12-14까지 표시)",
+   "reasonEn": "Thai mall shooting: gunman kills pregnant woman, injures boy (+2 related reports). (Auto-collected from news · shown until 2026-12-14)",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWHI2eGZtNDQwazI1M2xwTFhadTNZNGpVaHVKSDEtUEdLYnFSd1hfMzhCXzRodmhOaDRFdEJVVm80aGxTUkdpb1g4a0Q3elNBdVFqbldOU3FJMjRLVzJpMXMwT2hhczMyTzZGNjEzU2xSa1h6ZzZxZmp5dEp3S1AzSkdDQmZDUmFvUVJLVkktWjYzdjljeVhUMDlyaFNmd1dDWWZFLTR3LWpEendfTHQ1c1Mwai1nQjlNbHMtUNIBvAFBVV95cUxPQW0wY21vS2pIYkYwQkpuemtUc0hPbTBaQVNhMTFySmdOWmc5NzdCa1VmN1M5enpwLVZkM0dhT01wQ2tJVDR4TDFZRHBaZWVlWWkxUnQ5cWQyZ3Q1dGpoWlZ4ZHN0dlBTdUc1WDVBMDgxdFR6eWNFcUNaYl92ZXA3ZkZ5NVBrOHBOaXZFemdTY2RtS08wV1pCel9jeXFLRFFtVk1aZUFfbHlGLTZyRTAtbnFYazU5NmJfcHVROQ?oc=5"
+  },
+  {
+   "id": "social:displacement:KE",
+   "layer": "social",
+   "ko": "케냐 난민·대규모 이주",
+   "en": "Kenya: displacement / migration",
+   "coords": [
+    37.9,
+    -0.02
+   ],
+   "radius": 150,
+   "date": "2026-11-02",
+   "ongoing": true,
+   "expires": "2027-01-03",
+   "reasonKo": "카쿠마 난민 캠프 내부: 케냐 난민 지원의 긴급한 필요성 외 관련 보도 2건. (뉴스 자동 수집 · 2027-01-03까지 표시)",
+   "reasonEn": "Inside Kakuma Refugee Camp: The Urgent Need to Support Refugees in Kenya (+2 related reports). (Auto-collected from news · shown until 2027-01-03)",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaTdfZ29uWnFHQkhyUy12RHpGVmxUaHNWS1pTQ3dMZ1pfNm1WVlJhT0p1b3I5elZBWm84VVZ4Tm5HTmFEQ0NZRmpUdmFUNUFfZ3E5dHRMUWU4c3lnenBrMDhXeW9nVndKc1lhTjdEM3ZIQlNRZGhwSFdGa2Z4ZEMzMXV6QTBlZ3REajFBMUxhMFVLaVNVSkF2UF9LZkprQXJoU0ItWktjWlluQTVqVEFHNWVB?oc=5"
+  },
+  {
+   "id": "social:displacement:YE",
+   "layer": "social",
+   "ko": "예멘 난민·대규모 이주",
+   "en": "Yemen: displacement / migration",
+   "coords": [
+    48.5,
+    15.6
+   ],
+   "radius": 150,
+   "date": "2026-10-10",
+   "ongoing": true,
+   "expires": "2027-01-10",
+   "reasonKo": "KSrelief는 예멘 라지의 난민, 피해를 입은 사람들, 호스트 지역사회에 식수를 제공합니다 외 관련 보도 15건. (뉴스 자동 수집 · 2027-01-10까지 표시)",
+   "reasonEn": "KSrelief Provides Drinking Water to Displaced People, Affected and Host Communities in Yemen's Lahj (+15 related reports). (Auto-collected from news · shown until 2027-01-10)",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBjOTd1ZDFBWGZxRE5RNG5GSzUzNVR6RUx1UVBSYURzODRsVU9PNGFFQkdBUzJCSHp0VVk1M1k2dFJLNkNUbWVmMG1n?oc=5"
+  },
+  {
+   "id": "social:coup:TR",
+   "layer": "social",
+   "ko": "튀르키예 쿠데타·정정 불안",
+   "en": "Türkiye: coup / political unrest",
+   "coords": [
+    35.2,
+    38.96
+   ],
+   "radius": 150,
+   "date": "2026-11-27",
+   "ongoing": true,
+   "expires": "2026-12-18",
+   "reasonKo": "쿠데타로 부상당한 터키 민간인 사망. (뉴스 자동 수집 · 2026-12-18까지 표시)",
+   "reasonEn": "Turkish civilian wounded in coup bombing dies. (Auto-collected from news · shown until 2026-12-18)",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ2F3MTdhaHBhOTVrVlJmRFcyNk9Yb19PTXJUeXlfcWxXeDlzV0dPTVNQenlyNTNaMjR4TmJyQjhnNzhyRzY2b3JBM3dockJtREZ4R2lSWlZiZ01sNU95NGRWMWNOWkZFUHFDeTZfa25Ibi15MXZmaEx2MnZIWGIxQ3NtdUNFSWpJUnMxQ1lkaw?oc=5"
+  }
+ ],
+ "calendarValues": {
+  "2026-08-26|US|pce|US July PCE Price Index": {
+   "valueKo": "3.7%",
+   "valueEn": "3.7%",
+   "source": "news",
+   "sourceTitle": "US PCE in July higher than expected at 3.7%, but core PCE matches forecast",
+   "agreeing": 6,
+   "prevKo": "이전 3.7%",
+   "prevEn": "Prev 3.7%",
+   "filledAt": "2026-10-10T22:47:49.662Z"
+  },
+  "2026-08-26|US|gdp|US Q2 GDP (Second Estimate)": {
+   "valueKo": "+1.5%",
+   "valueEn": "+1.5%",
+   "source": "news",
+   "sourceTitle": "US Q2 GDP Growth Unchanged at 1.5% in Second Estimate",
+   "agreeing": 11,
+   "prevKo": "이전 +1.5%",
+   "prevEn": "Prev +1.5%",
+   "filledAt": "2026-10-10T22:47:49.662Z"
+  },
+  "2026-08-31|CN|pmi|China August NBS Manufacturing PMI": {
+   "valueKo": "49.8",
+   "valueEn": "49.8",
+   "source": "news",
+   "sourceTitle": "China’s August manufacturing PMI ticks up to 49.8, beats estimates despite second month of contraction",
+   "agreeing": 3,
+   "prevKo": "이전 49.2",
+   "prevEn": "Prev 49.2",
+   "filledAt": "2026-10-10T22:47:49.662Z"
+  },
+  "2026-09-01|US|pmi|US August ISM Manufacturing PMI": {
+   "valueKo": "54.6",
+   "valueEn": "54.6",
+   "source": "news",
+   "sourceTitle": "US ISM Manufacturing Slows to 54.6 as Orders and Hiring Lose Momentum",
+   "agreeing": 2,
+   "prevKo": "이전 55.6",
+   "prevEn": "Prev 55.6",
+   "filledAt": "2026-10-10T22:47:49.662Z"
+  },
+  "2026-09-01|EU|cpi|Eurozone August HICP (Flash)": {
+   "valueKo": "3.3%",
+   "valueEn": "3.3%",
+   "source": "news",
+   "sourceTitle": "Eurozone inflation jumps to 3.3% in August as energy prices surge",
+   "agreeing": 3,
+   "prevKo": "이전 2.9%",
+   "prevEn": "Prev 2.9%",
+   "filledAt": "2026-10-10T22:47:49.662Z"
+  },
+  "2026-09-01|EU|employment|Eurozone July Unemployment Rate": {
+   "valueKo": "6.4%",
+   "valueEn": "6.4%",
+   "source": "news",
+   "sourceTitle": "Eurozone unemployment rate holds steady at 6.4% in July",
+   "agreeing": 4,
+   "filledAt": "2026-10-10T22:47:49.662Z"
+  },
+  "2026-09-01|KR|trade|Korea August Trade Statistics": {
+   "valueKo": "수출 +68.7%",
+   "valueEn": "Exports +68.7% YoY",
+   "source": "news",
+   "sourceTitle": "South Korea's Exports Grow 68.7% in August 2026",
+   "agreeing": 4,
+   "prevKo": "이전 +62.8%, +303.2억달러",
+   "prevEn": "Prev +62.8% YoY, +$30.32bn",
+   "filledAt": "2026-10-10T22:47:49.662Z"
+  },
+  "2026-09-01|CN|pmi|China August Caixin Manufacturing PMI": {
+   "valueKo": "51.5",
+   "valueEn": "51.5",
+   "source": "news",
+   "sourceTitle": "China’s RatingDog Manufacturing PMI climbs to 51.5 in August, beating forecasts",
+   "agreeing": 3,
+   "prevKo": "이전 50.9",
+   "prevEn": "Prev 50.9",
+   "filledAt": "2026-10-10T22:47:49.662Z"
+  },
+  "2026-09-02|KR|cpi|Korea August CPI": {
+   "valueKo": "3.1%",
+   "valueEn": "3.1%",
+   "prevKo": "이전 2.8%",
+   "prevEn": "Prev 2.8%",
+   "source": "official",
+   "filledAt": "2026-10-10T22:47:49.662Z"
+  },
+  "2026-09-04|US|employment|US August Jobs Report": {
+   "valueKo": "+13.3만 명, 4.1%",
+   "valueEn": "+133K, 4.1%",
+   "prevKo": "이전 -1.0만 명, 4.1%",
+   "prevEn": "Prev -10K, 4.1%",
+   "source": "official",
+   "filledAt": "2026-10-10T22:47:49.662Z"
+  },
+  "2026-09-10|US|ppi|US August PPI": {
+   "valueKo": "5.4%",
+   "valueEn": "5.4%",
+   "prevKo": "이전 4.8%",
+   "prevEn": "Prev 4.8%",
+   "source": "official",
+   "filledAt": "2026-10-10T22:47:49.662Z"
+  },
+  "2026-09-10|CN|cpi|China August CPI": {
+   "valueKo": "0.8%",
+   "valueEn": "0.8%",
+   "source": "news",
+   "sourceTitle": "China’s Consumer Inflation Accelerates To 0.8% In August, Factory Gate Prices Rise",
+   "agreeing": 2,
+   "prevKo": "이전 0.5%",
+   "prevEn": "Prev 0.5%",
+   "filledAt": "2026-10-10T22:47:49.662Z"
+  },
+  "2026-09-10|CN|ppi|China August PPI": {
+   "valueKo": "3.8%",
+   "valueEn": "3.8%",
+   "source": "news",
+   "sourceTitle": "China PPI rises 3.8% YoY in August on higher input costs",
+   "agreeing": 2,
+   "filledAt": "2026-10-10T22:47:49.662Z"
+  },
+  "2026-09-11|US|cpi|US August CPI": {
+   "valueKo": "3.4%",
+   "valueEn": "3.4%",
+   "prevKo": "이전 3.4%",
+   "prevEn": "Prev 3.4%",
+   "source": "official",
+   "filledAt": "2026-10-10T22:47:49.662Z"
+  },
+  "2026-09-11|GB|gdp|UK July Monthly GDP": {
+   "valueKo": "+0.4%",
+   "valueEn": "+0.4%",
+   "source": "news",
+   "sourceTitle": "UK GDP Beats Forecast at 0.4% M/M as Services and Manufacturing Drive July Growth",
+   "agreeing": 7,
+   "prevKo": "이전 +0.3%",
+   "prevEn": "Prev +0.3%",
+   "filledAt": "2026-10-10T22:47:49.662Z"
+  },
+  "2026-09-16|US|retail|US August Retail Sales": {
+   "valueKo": "+1.2%",
+   "valueEn": "+1.2%",
+   "source": "news",
+   "sourceTitle": "US' retail sales rise 1.2% in August after July dip",
+   "agreeing": 6,
+   "filledAt": "2026-10-10T22:47:49.662Z"
+  },
+  "2026-09-16|GB|cpi|UK August CPI": {
+   "valueKo": "3.1%",
+   "valueEn": "3.1%",
+   "prevKo": "이전 2.9%",
+   "prevEn": "Prev 2.9%",
+   "source": "official",
+   "filledAt": "2026-10-10T22:47:49.662Z"
+  },
+  "2026-09-18|JP|rate|Bank of Japan September Decision": {
+   "valueKo": "1.25%",
+   "valueEn": "1.25%",
+   "prevKo": "이전 1.00%",
+   "prevEn": "Prev 1.00%",
+   "source": "official",
+   "filledAt": "2026-10-10T22:47:49.662Z"
+  },
+  "2026-09-21|CN|rate|PBOC LPR September": {
+   "valueKo": "3.00% (1년 LPR)",
+   "valueEn": "3.00% (1Y LPR)",
+   "prevKo": "이전 3.00%",
+   "prevEn": "Prev 3.00%",
+   "source": "official",
+   "filledAt": "2026-10-10T22:47:49.662Z"
+  },
+  "2026-09-30|US|gdp|US Q2 GDP (Third Estimate)": {
+   "valueKo": "+2.2%",
+   "valueEn": "+2.2%",
+   "source": "news",
+   "sourceTitle": "US economy grows 2.2% in Q2, up sharply from earlier 1.5% estimate",
+   "agreeing": 7,
+   "prevKo": "이전 +1.5%",
+   "prevEn": "Prev +1.5%",
+   "filledAt": "2026-10-10T22:47:49.662Z"
+  },
+  "2026-09-30|CN|pmi|China September NBS Manufacturing PMI": {
+   "valueKo": "50.1",
+   "valueEn": "50.1",
+   "source": "news",
+   "sourceTitle": "China's manufacturing PMI returns to expansion at 50.1 in September after two months below 50",
+   "agreeing": 5,
+   "prevKo": "이전 49.8",
+   "prevEn": "Prev 49.8",
+   "filledAt": "2026-10-10T22:47:49.662Z"
+  },
+  "2026-10-01|US|pmi|US September ISM Manufacturing PMI": {
+   "valueKo": "54.5",
+   "valueEn": "54.5",
+   "source": "news",
+   "sourceTitle": "US ISM manufacturing PMI eases to 54.5 in September",
+   "agreeing": 4,
+   "prevKo": "이전 54.6",
+   "prevEn": "Prev 54.6",
+   "filledAt": "2026-10-10T22:47:49.662Z"
+  },
+  "2026-10-01|EU|employment|Eurozone August Unemployment Rate": {
+   "valueKo": "6.4%",
+   "valueEn": "6.4%",
+   "source": "news",
+   "sourceTitle": "Euro area unemployment at 6.4%",
+   "agreeing": 6,
+   "prevKo": "이전 6.4%",
+   "prevEn": "Prev 6.4%",
+   "filledAt": "2026-10-10T22:47:49.662Z"
+  },
+  "2026-10-02|US|employment|US September Jobs Report": {
+   "valueKo": "+2.9만 명, 4.2%",
+   "valueEn": "+29K, 4.2%",
+   "prevKo": "이전 +13.3만 명, 4.1%",
+   "prevEn": "Prev +133K, 4.1%",
+   "source": "official",
+   "filledAt": "2026-10-10T22:47:49.662Z"
+  },
+  "2026-10-02|KR|cpi|Korea September CPI": {
+   "valueKo": "2.9%",
+   "valueEn": "2.9%",
+   "prevKo": "이전 3.1%",
+   "prevEn": "Prev 3.1%",
+   "source": "official",
+   "filledAt": "2026-10-10T22:47:49.662Z"
+  },
+  "2026-10-05|US|pmi|US September ISM Services PMI": {
+   "valueKo": "54.9",
+   "valueEn": "54.9",
+   "source": "news",
+   "sourceTitle": "Breaking: US ISM Services PMI declines to 54.9 in September",
+   "agreeing": 5,
+   "filledAt": "2026-10-10T22:47:49.662Z"
+  },
+  "2026-10-02|EU|cpi|Eurozone September HICP (Flash)": {
+   "valueKo": "3.8%",
+   "valueEn": "3.8%",
+   "source": "news",
+   "sourceTitle": "Eurozone Inflation Set to Hit 3.8% in September; Greece’s Inflation Seen at 5.1%",
+   "agreeing": 2,
+   "prevKo": "이전 3.3%",
+   "prevEn": "Prev 3.3%",
+   "filledAt": "2026-10-11T06:10:31.612Z"
+  },
+  "2026-10-14|CN|cpi|China September CPI": {
+   "valueKo": "0.9%",
+   "valueEn": "0.9%",
+   "source": "news",
+   "sourceTitle": "China's September CPI rises 0.9% Y",
+   "agreeing": 4,
+   "prevKo": "이전 0.8%",
+   "prevEn": "Prev 0.8%",
+   "filledAt": "2026-10-14T05:11:58.048Z"
+  },
+  "2026-10-14|CN|trade|China September Trade": {
+   "valueKo": "수출 +36.3%",
+   "valueEn": "Exports +36.3% YoY",
+   "source": "news",
+   "sourceTitle": "China’s exports surge 36.3% in September from a year ago, as pressure ramps up from trading partners to rebalance trade",
+   "agreeing": 3,
+   "filledAt": "2026-10-14T05:11:58.048Z"
+  },
+  "2026-09-18|US|industrial|US August Industrial Production": {
+   "valueKo": "0.0%",
+   "valueEn": "0.0%",
+   "source": "news",
+   "sourceTitle": "US AUGUST INDUSTRIAL PRODUCTION 0.0% VS +0.3% EXPECTED AND +0.2% IN JULY",
+   "agreeing": 2,
+   "filledAt": "2026-10-15T04:59:21.019Z"
+  },
+  "2026-10-14|US|cpi|US September CPI": {
+   "valueKo": "3.7%",
+   "valueEn": "3.7%",
+   "prevKo": "이전 3.4%",
+   "prevEn": "Prev 3.4%",
+   "source": "official",
+   "filledAt": "2026-10-15T04:59:21.019Z"
+  },
+  "2026-10-14|CN|ppi|China September PPI": {
+   "valueKo": "5.0%",
+   "valueEn": "5.0%",
+   "source": "news",
+   "sourceTitle": "China's PPI rises 5% in September",
+   "agreeing": 4,
+   "prevKo": "이전 3.8%",
+   "prevEn": "Prev 3.8%",
+   "filledAt": "2026-10-15T04:59:21.019Z"
+  },
+  "2026-09-16|EU|industrial|Eurozone July Industrial Production": {
+   "valueKo": "-0.3%",
+   "valueEn": "-0.3%",
+   "source": "news",
+   "sourceTitle": "Industrial production in the EU fell by 0.3% m/m in July",
+   "agreeing": 3,
+   "filledAt": "2026-10-16T04:49:10.567Z"
+  },
+  "2026-10-05|EU|ppi|Eurozone August PPI": {
+   "valueKo": "1.9%",
+   "valueEn": "1.9%",
+   "source": "news",
+   "sourceTitle": "Eurozone Producer Price Index (MoM) meets expectations (1.9%) in August",
+   "agreeing": 2,
+   "filledAt": "2026-10-16T04:49:10.567Z"
+  },
+  "2026-10-15|US|retail|US September Retail Sales": {
+   "valueKo": "+0.8%",
+   "valueEn": "+0.8%",
+   "source": "news",
+   "sourceTitle": "Economic buzz: US retail sales up by 0.8% in September",
+   "agreeing": 7,
+   "prevKo": "이전 +1.2%",
+   "prevEn": "Prev +1.2%",
+   "filledAt": "2026-10-16T04:49:10.567Z"
+  },
+  "2026-10-15|US|ppi|US September PPI": {
+   "valueKo": "6.3%",
+   "valueEn": "6.3%",
+   "prevKo": "이전 5.6%",
+   "prevEn": "Prev 5.6%",
+   "source": "official",
+   "filledAt": "2026-10-16T04:49:10.567Z"
+  },
+  "2026-10-15|GB|gdp|UK August Monthly GDP": {
+   "valueKo": "+0.1%",
+   "valueEn": "+0.1%",
+   "source": "news",
+   "sourceTitle": "UK Economy Beats Forecasts Again to Grow 0.1% in August",
+   "agreeing": 9,
+   "prevKo": "이전 +0.4%",
+   "prevEn": "Prev +0.4%",
+   "filledAt": "2026-10-16T04:49:10.567Z"
+  },
+  "2026-09-30|US|pce|US August PCE Price Index": {
+   "valueKo": "3.4%",
+   "valueEn": "3.4%",
+   "source": "news",
+   "sourceTitle": "US PCE inflation rises 3.4% in August, below expectations as economy stays resilient",
+   "agreeing": 2,
+   "prevKo": "이전 3.7%",
+   "prevEn": "Prev 3.7%",
+   "filledAt": "2026-10-17T04:49:17.592Z"
+  },
+  "2026-10-15|EU|industrial|Eurozone August Industrial Production": {
+   "valueKo": "-0.3%",
+   "valueEn": "-0.3%",
+   "source": "news",
+   "sourceTitle": "EU industrial production fell by 0.3% in August, while Romania posted a monthly rebound but remained below last year’s level",
+   "agreeing": 3,
+   "prevKo": "이전 -0.3%",
+   "prevEn": "Prev -0.3%",
+   "filledAt": "2026-10-17T04:49:17.592Z"
+  },
+  "2026-10-16|US|industrial|US September Industrial Production": {
+   "valueKo": "+0.7%",
+   "valueEn": "+0.7%",
+   "source": "news",
+   "sourceTitle": "U.S. industrial production rises 0.7% in September, Federal Reserve says",
+   "agreeing": 4,
+   "prevKo": "이전 0.0%",
+   "prevEn": "Prev 0.0%",
+   "filledAt": "2026-10-17T04:49:17.592Z"
+  },
+  "2026-10-06|EU|retail|Eurozone August Retail Sales": {
+   "valueKo": "+0.1%",
+   "valueEn": "+0.1%",
+   "source": "news",
+   "sourceTitle": "Economic buzz: Eurozone's retail sales up by 0.1% in August",
+   "agreeing": 2,
+   "filledAt": "2026-10-19T05:04:41.500Z"
+  },
+  "2026-10-19|CN|gdp|China Q3 GDP": {
+   "valueKo": "+4.5%",
+   "valueEn": "+4.5%",
+   "source": "news",
+   "sourceTitle": "China Posts 4.5% Q3 Growth, Annual Target Near",
+   "agreeing": 15,
+   "prevKo": "이전 4.3%",
+   "prevEn": "Prev 4.3%",
+   "filledAt": "2026-10-19T05:04:41.500Z"
+  },
+  "2026-10-19|CN|retail|China September Retail Sales": {
+   "valueKo": "+1.1%",
+   "valueEn": "+1.1%",
+   "source": "news",
+   "sourceTitle": "China's economy shows signs of recovery as September retail sales jump 1.1%",
+   "agreeing": 3,
+   "filledAt": "2026-10-20T05:07:10.570Z"
+  },
+  "2026-10-19|CN|industrial|China September Industrial Production": {
+   "valueKo": "+4.5%",
+   "valueEn": "+4.5%",
+   "source": "news",
+   "sourceTitle": "China GDP growth slows to 4.5% in Q3, misses estimates; industrial output, investment disappoint",
+   "agreeing": 2,
+   "filledAt": "2026-10-20T05:07:10.570Z"
+  },
+  "2026-09-03|US|pmi|US August ISM Services PMI": {
+   "valueKo": "55.4",
+   "valueEn": "55.4",
+   "source": "news",
+   "sourceTitle": "Breaking: US ISM Services PMI improves to 55.4 in August",
+   "agreeing": 2,
+   "prevKo": "이전 54.1",
+   "prevEn": "Prev 54.1",
+   "filledAt": "2026-10-21T05:08:07.332Z"
+  },
+  "2026-10-20|GB|employment|UK October Labour Market Report": {
+   "valueKo": "4.7%",
+   "valueEn": "4.7%",
+   "source": "news",
+   "sourceTitle": "UK temp workforce grows to 1.60 million, jobless rate dips to 4.7%",
+   "agreeing": 2,
+   "filledAt": "2026-10-21T05:08:07.332Z"
+  },
+  "2026-10-21|GB|cpi|UK September CPI": {
+   "valueKo": "3.5%",
+   "valueEn": "3.5%",
+   "prevKo": "이전 3.1%",
+   "prevEn": "Prev 3.1%",
+   "source": "official",
+   "filledAt": "2026-10-22T05:10:49.254Z"
+  },
+  "2026-09-04|EU|retail|Eurozone July Retail Sales": {
+   "valueKo": "-0.6%",
+   "valueEn": "-0.6%",
+   "source": "news",
+   "sourceTitle": "Eurozone Retail Sales Slide -0.6% mom as Discretionary Spending Weakens",
+   "agreeing": 2,
+   "filledAt": "2026-10-23T05:11:16.353Z"
+  },
+  "2026-10-23|GB|retail|UK September Retail Sales": {
+   "valueKo": "-0.4%",
+   "valueEn": "-0.4%",
+   "source": "news",
+   "sourceTitle": "UK retail sales fall 0.4% in September, sterling steady",
+   "agreeing": 4,
+   "filledAt": "2026-10-24T04:53:45.821Z"
+  },
+  "2026-10-23|JP|cpi|Japan September CPI": {
+   "valueKo": "2.1%",
+   "valueEn": "2.1%",
+   "source": "news",
+   "sourceTitle": "Japan core inflation in September surges to its highest this year at 2.1%",
+   "agreeing": 2,
+   "prevKo": "이전 1.8%",
+   "prevEn": "Prev 1.8%",
+   "filledAt": "2026-10-26T05:08:25.986Z"
+  },
+  "2026-10-29|US|pce|US September PCE Price Index": {
+   "valueKo": "3.6%",
+   "valueEn": "3.6%",
+   "source": "news",
+   "sourceTitle": "The PCE inflation in the U.S. reaches 3.6% and real disposable income falls in September",
+   "agreeing": 3,
+   "prevKo": "이전 3.4%",
+   "prevEn": "Prev 3.4%",
+   "filledAt": "2026-10-30T06:12:55.756Z"
+  },
+  "2026-10-29|US|gdp|US Q3 GDP (Advance Estimate)": {
+   "valueKo": "+3.4%",
+   "valueEn": "+3.4%",
+   "source": "news",
+   "sourceTitle": "US economy grows at 3.4% in Q3, beating estimates",
+   "agreeing": 18,
+   "prevKo": "이전 +2.2%",
+   "prevEn": "Prev +2.2%",
+   "filledAt": "2026-10-30T06:12:55.756Z"
+  },
+  "2026-10-30|EU|gdp|Eurozone Q3 GDP (Preliminary Flash)": {
+   "valueKo": "+0.4%",
+   "valueEn": "+0.4%",
+   "source": "news",
+   "sourceTitle": "Euro Zone Economy Grows 0.4% in Third Quarter as French Output Contracts",
+   "agreeing": 5,
+   "filledAt": "2026-10-31T06:06:22.292Z"
+  },
+  "2026-10-30|EU|employment|Eurozone September Unemployment Rate": {
+   "valueKo": "6.5%",
+   "valueEn": "6.5%",
+   "source": "news",
+   "sourceTitle": "Unemployment Rate Eurozone September Keluar sebesar 6.5%, di Atas Prakiraan 6.4%",
+   "agreeing": 3,
+   "prevKo": "이전 6.4%",
+   "prevEn": "Prev 6.4%",
+   "filledAt": "2026-10-31T06:06:22.292Z"
+  },
+  "2026-10-31|CN|pmi|China October NBS Manufacturing PMI": {
+   "valueKo": "49.3",
+   "valueEn": "49.3",
+   "source": "news",
+   "sourceTitle": "China: NBS Manufacturing PMI erreichte im Oktober 49.3, verfehlt die Erwartungen 50",
+   "agreeing": 2,
+   "prevKo": "이전 50.1",
+   "prevEn": "Prev 50.1",
+   "filledAt": "2026-10-31T06:06:22.292Z"
+  },
+  "2026-10-22|KR|rate|Bank of Korea October Decision": {
+   "valueKo": "3.00%",
+   "valueEn": "3.00%",
+   "prevKo": "이전 3.00%",
+   "prevEn": "Prev 3.00%",
+   "source": "official",
+   "filledAt": "2026-11-01T06:36:47.790Z"
+  },
+  "2026-11-02|US|pmi|US October ISM Manufacturing PMI": {
+   "valueKo": "55.5",
+   "valueEn": "55.5",
+   "source": "news",
+   "sourceTitle": "US Manufacturing PMI Rises to 55.5 in October, Marks 10th Month of Expansion",
+   "agreeing": 4,
+   "prevKo": "이전 54.5",
+   "prevEn": "Prev 54.5",
+   "filledAt": "2026-11-03T07:06:12.216Z"
+  },
+  "2026-11-03|KR|cpi|Korea October CPI": {
+   "valueKo": "2.8%",
+   "valueEn": "2.8%",
+   "source": "news",
+   "sourceTitle": "Inflation in South Korea slowed to 2.8% in October",
+   "agreeing": 5,
+   "prevKo": "이전 2.9%",
+   "prevEn": "Prev 2.9%",
+   "filledAt": "2026-11-03T07:06:12.216Z"
+  },
+  "2026-10-29|EU|rate|ECB October Policy Meeting": {
+   "valueKo": "2.65%",
+   "valueEn": "2.65%",
+   "prevKo": "이전 2.65%",
+   "prevEn": "Prev 2.65%",
+   "source": "official",
+   "filledAt": "2026-11-05T07:10:27.732Z"
+  },
+  "2026-11-04|US|pmi|US October ISM Services PMI": {
+   "valueKo": "54.5",
+   "valueEn": "54.5",
+   "source": "news",
+   "sourceTitle": "US Services PMI Slips to 54.5 in October as New Orders Cool and Input Prices Remain Elevated",
+   "agreeing": 3,
+   "prevKo": "이전 54.9",
+   "prevEn": "Prev 54.9",
+   "filledAt": "2026-11-05T07:10:27.732Z"
+  },
+  "2026-11-04|EU|cpi|Eurozone October HICP (Flash)": {
+   "valueKo": "4.0%",
+   "valueEn": "4.0%",
+   "source": "news",
+   "sourceTitle": "Eurozone flash HICP grows faster by 4% YoY in October, as expected",
+   "agreeing": 2,
+   "prevKo": "이전 3.8%",
+   "prevEn": "Prev 3.8%",
+   "filledAt": "2026-11-05T07:10:27.732Z"
+  },
+  "2026-10-20|CN|rate|PBOC LPR October": {
+   "valueKo": "3.00% (1년 LPR)",
+   "valueEn": "3.00% (1Y LPR)",
+   "prevKo": "이전 3.00%",
+   "prevEn": "Prev 3.00%",
+   "source": "official",
+   "filledAt": "2026-11-06T07:10:15.758Z"
+  },
+  "2026-11-06|US|employment|US October Jobs Report": {
+   "valueKo": "+16.5만 명, 4.1%",
+   "valueEn": "+165K, 4.1%",
+   "prevKo": "이전 +6.0만 명, 4.2%",
+   "prevEn": "Prev +60K, 4.2%",
+   "source": "official",
+   "filledAt": "2026-11-07T06:22:02.063Z"
+  },
+  "2026-11-06|EU|retail|Eurozone September Retail Sales": {
+   "valueKo": "-0.7%",
+   "valueEn": "-0.7%",
+   "source": "news",
+   "sourceTitle": "Eurozone retail sales fall 0.7% in September",
+   "agreeing": 2,
+   "prevKo": "이전 +0.1%",
+   "prevEn": "Prev +0.1%",
+   "filledAt": "2026-11-07T06:22:02.063Z"
+  },
+  "2026-11-09|CN|cpi|China October CPI": {
+   "valueKo": "0.7%",
+   "valueEn": "0.7%",
+   "source": "news",
+   "sourceTitle": "China's October CPI Rises 0.7% Year-on-Year, Missing Expectations; PPI Jumps to 5.7% on Energy Surge",
+   "agreeing": 4,
+   "prevKo": "이전 0.9%",
+   "prevEn": "Prev 0.9%",
+   "filledAt": "2026-11-09T06:59:53.509Z"
+  },
+  "2026-11-09|CN|ppi|China October PPI": {
+   "valueKo": "5.7%",
+   "valueEn": "5.7%",
+   "source": "news",
+   "sourceTitle": "SunSirs: China’s October PPI Rises 5.7% Year-on-Year, Hitting a 52-Month High",
+   "agreeing": 5,
+   "prevKo": "이전 5.0%",
+   "prevEn": "Prev 5.0%",
+   "filledAt": "2026-11-10T07:36:53.988Z"
+  },
+  "2026-11-10|US|cpi|US October CPI": {
+   "valueKo": "0.4%",
+   "valueEn": "0.4%",
+   "source": "news",
+   "sourceTitle": "US Consumer Prices Rise 0.4% in October, Exceeding Economists’ Forecasts",
+   "agreeing": 6,
+   "prevKo": "이전 3.7%",
+   "prevEn": "Prev 3.7%",
+   "filledAt": "2026-11-11T06:55:06.914Z"
+  },
+  "2026-11-12|GB|gdp|UK September Monthly GDP": {
+   "valueKo": "+0.7%",
+   "valueEn": "+0.7%",
+   "source": "news",
+   "sourceTitle": "UK economic growth speeds up to 0.7% in third quarter amid AI buildout",
+   "agreeing": 4,
+   "prevKo": "이전 +0.1%",
+   "prevEn": "Prev +0.1%",
+   "filledAt": "2026-11-12T07:31:38.754Z"
+  },
+  "2026-10-28|US|rate|October FOMC Rate Decision": {
+   "valueKo": "3.75–4.00%",
+   "valueEn": "3.75–4.00%",
+   "prevKo": "이전 3.75–4.00%",
+   "prevEn": "Prev 3.75–4.00%",
+   "source": "official",
+   "filledAt": "2026-11-13T07:03:00.818Z"
+  },
+  "2026-10-30|JP|rate|Bank of Japan October Decision": {
+   "valueKo": "1.25%",
+   "valueEn": "1.25%",
+   "prevKo": "이전 1.25%",
+   "prevEn": "Prev 1.25%",
+   "source": "official",
+   "filledAt": "2026-11-13T07:03:00.818Z"
+  },
+  "2026-11-12|GB|gdp|UK Q3 GDP (First Estimate)": {
+   "valueKo": "+0.7%",
+   "valueEn": "+0.7%",
+   "source": "news",
+   "sourceTitle": "UK GDP Grows 0.7% in Q3 as Services Outpace Construction",
+   "agreeing": 7,
+   "prevKo": "이전 +0.4%",
+   "prevEn": "Prev +0.4%",
+   "filledAt": "2026-11-13T07:03:00.818Z"
+  },
+  "2026-11-13|US|ppi|US October PPI": {
+   "valueKo": "6.5%",
+   "valueEn": "6.5%",
+   "prevKo": "이전 6.3%",
+   "prevEn": "Prev 6.3%",
+   "source": "official",
+   "filledAt": "2026-11-14T06:52:16.596Z"
+  },
+  "2026-11-13|EU|gdp|Eurozone Q3 GDP (Flash)": {
+   "valueKo": "+0.6%",
+   "valueEn": "+0.6%",
+   "source": "news",
+   "sourceTitle": "Eurozone Q3 GDP growth revised up to 0.6% from 0.4% flash estimate",
+   "agreeing": 3,
+   "prevKo": "이전 +0.4%",
+   "prevEn": "Prev +0.4%",
+   "filledAt": "2026-11-16T07:02:03.063Z"
+  },
+  "2026-11-16|CN|retail|China October Retail Sales": {
+   "valueKo": "+0.4%",
+   "valueEn": "+0.4%",
+   "source": "news",
+   "sourceTitle": "China Retail Sales, October 2026: Up 0.4%—Automobiles Down 21.4% Weigh Down Growth, Communication Equipment Up 6.5%, Service Consumption Expands",
+   "agreeing": 4,
+   "prevKo": "이전 +1.1%",
+   "prevEn": "Prev +1.1%",
+   "filledAt": "2026-11-16T07:02:03.063Z"
+  },
+  "2026-11-16|JP|gdp|Japan Q3 GDP (First Preliminary)": {
+   "valueKo": "-0.1%",
+   "valueEn": "-0.1%",
+   "source": "news",
+   "sourceTitle": "Japan’s Q3 2026 GDP growth falls short of 0.1% forecast at 0% QoQ",
+   "agreeing": 5,
+   "prevKo": "이전 +1.1%",
+   "prevEn": "Prev +1.1%",
+   "filledAt": "2026-11-17T08:18:14.840Z"
+  },
+  "2026-11-16|EU|industrial|Eurozone September Industrial Production": {
+   "valueKo": "+0.2%",
+   "valueEn": "+0.2%",
+   "source": "news",
+   "sourceTitle": "Eurozone Industrial Production Rises 0.2%, but Deeper Annual Decline Clouds Outlook",
+   "agreeing": 2,
+   "prevKo": "이전 -0.3%",
+   "prevEn": "Prev -0.3%",
+   "filledAt": "2026-11-18T07:49:29.555Z"
+  },
+  "2026-11-17|US|retail|US October Retail Sales": {
+   "valueKo": "+0.2%",
+   "valueEn": "+0.2%",
+   "source": "news",
+   "sourceTitle": "US retail sales growth slows to 0.2 percent in October 2026 report",
+   "agreeing": 9,
+   "prevKo": "이전 +0.8%",
+   "prevEn": "Prev +0.8%",
+   "filledAt": "2026-11-18T07:49:29.555Z"
+  },
+  "2026-11-17|US|industrial|US October Industrial Production": {
+   "valueKo": "-0.4%",
+   "valueEn": "-0.4%",
+   "source": "news",
+   "sourceTitle": "Economic buzz: US industrial production down by 0.4% in October",
+   "agreeing": 4,
+   "prevKo": "이전 +0.7%",
+   "prevEn": "Prev +0.7%",
+   "filledAt": "2026-11-18T07:49:29.555Z"
+  },
+  "2026-11-17|GB|employment|UK November Labour Market Report": {
+   "valueKo": "4.6%",
+   "valueEn": "4.6%",
+   "source": "news",
+   "sourceTitle": "UK unemployment unexpectedly eases to 4.6% as government releases Milburn report",
+   "agreeing": 7,
+   "prevKo": "이전 4.7%",
+   "prevEn": "Prev 4.7%",
+   "filledAt": "2026-11-18T07:49:29.555Z"
+  },
+  "2026-11-18|GB|cpi|UK October CPI": {
+   "valueKo": "3.6%",
+   "valueEn": "3.6%",
+   "prevKo": "이전 3.5%",
+   "prevEn": "Prev 3.5%",
+   "source": "official",
+   "filledAt": "2026-11-18T07:49:29.555Z"
+  },
+  "2026-11-05|GB|rate|Bank of England November Decision": {
+   "valueKo": "4.00%",
+   "valueEn": "4.00%",
+   "prevKo": "이전 3.75%",
+   "prevEn": "Prev 3.75%",
+   "source": "official",
+   "filledAt": "2026-11-20T07:38:04.202Z"
+  },
+  "2026-11-16|CN|industrial|China October Industrial Production": {
+   "valueKo": "+4.8%",
+   "valueEn": "+4.8%",
+   "source": "news",
+   "sourceTitle": "China's value-added industrial output up 4.8% in Oct",
+   "agreeing": 2,
+   "prevKo": "이전 +4.5%",
+   "prevEn": "Prev +4.5%",
+   "filledAt": "2026-11-20T07:38:04.202Z"
+  },
+  "2026-11-20|GB|retail|UK October Retail Sales": {
+   "valueKo": "+0.7%",
+   "valueEn": "+0.7%",
+   "source": "news",
+   "sourceTitle": "UK Retail Sales Rebound 0.7% as Emergency Food Purchases Lift Spending",
+   "agreeing": 2,
+   "prevKo": "이전 -0.4%",
+   "prevEn": "Prev -0.4%",
+   "filledAt": "2026-11-20T07:38:04.202Z"
+  },
+  "2026-11-20|JP|cpi|Japan October CPI": {
+   "valueKo": "2.2%",
+   "valueEn": "2.2%",
+   "source": "news",
+   "sourceTitle": "Japan reports cooler-than-expected core inflation in October of 2.2% — but highest this year so far",
+   "agreeing": 4,
+   "prevKo": "이전 2.1%",
+   "prevEn": "Prev 2.1%",
+   "filledAt": "2026-11-20T07:38:04.202Z"
+  },
+  "2026-11-25|US|pce|US October PCE Price Index": {
+   "valueKo": "3.8%",
+   "valueEn": "3.8%",
+   "source": "news",
+   "sourceTitle": "US PCE Inflation Rises to 3.8% in October as Core Inflation Exceeds Expectations",
+   "agreeing": 8,
+   "prevKo": "이전 3.6%",
+   "prevEn": "Prev 3.6%",
+   "filledAt": "2026-11-26T08:44:38.278Z"
+  },
+  "2026-11-25|US|gdp|US Q3 GDP (Second Estimate)": {
+   "valueKo": "+4.3%",
+   "valueEn": "+4.3%",
+   "source": "news",
+   "sourceTitle": "US GDP growth revised sharply upwards to 4.3% in third quarter",
+   "agreeing": 12,
+   "prevKo": "이전 +3.4%",
+   "prevEn": "Prev +3.4%",
+   "filledAt": "2026-11-26T08:44:38.278Z"
+  },
+  "2026-11-30|CN|pmi|China November NBS Manufacturing PMI": {
+   "valueKo": "49.4",
+   "valueEn": "49.4",
+   "source": "news",
+   "sourceTitle": "China's manufacturing PMI edges up to 49.4 in November, production returns to expansion",
+   "agreeing": 4,
+   "prevKo": "이전 49.3",
+   "prevEn": "Prev 49.3",
+   "filledAt": "2026-11-30T08:51:03.200Z"
+  },
+  "2026-12-01|US|pmi|US November ISM Manufacturing PMI": {
+   "valueKo": "55.4",
+   "valueEn": "55.4",
+   "source": "news",
+   "sourceTitle": "Breaking: US ISM Manufacturing PMI came in at 55.4 in November",
+   "agreeing": 3,
+   "prevKo": "이전 55.5",
+   "prevEn": "Prev 55.5",
+   "filledAt": "2026-12-01T16:27:12.201Z"
+  },
+  "2026-12-01|EU|cpi|Eurozone November HICP (Flash)": {
+   "valueKo": "3.7%",
+   "valueEn": "3.7%",
+   "source": "news",
+   "sourceTitle": "Eurozone flash HICP: November growth of 3.7% YoY remains below expectations",
+   "agreeing": 4,
+   "prevKo": "이전 4.0%",
+   "prevEn": "Prev 4.0%",
+   "filledAt": "2026-12-01T16:27:12.201Z"
+  },
+  "2026-12-01|CN|pmi|China November Caixin Manufacturing PMI": {
+   "valueKo": "51.6",
+   "valueEn": "51.6",
+   "source": "news",
+   "sourceTitle": "51.6: China’s RatingDog Manufacturing PMI eases in November, but beats market expectations",
+   "agreeing": 4,
+   "filledAt": "2026-12-01T16:27:12.201Z"
+  },
+  "2026-12-02|EU|employment|Eurozone October Unemployment Rate": {
+   "valueKo": "6.6%",
+   "valueEn": "6.6%",
+   "source": "news",
+   "sourceTitle": "Eurozone Unemployment Rises to 6.6%",
+   "agreeing": 12,
+   "prevKo": "이전 6.5%",
+   "prevEn": "Prev 6.5%",
+   "filledAt": "2026-12-02T21:52:27.069Z"
+  },
+  "2026-12-02|KR|cpi|Korea November CPI": {
+   "valueKo": "2.7%",
+   "valueEn": "2.7%",
+   "source": "news",
+   "sourceTitle": "South Korea inflation eases to 2.7% in November, hits seven-month low",
+   "agreeing": 3,
+   "prevKo": "이전 2.8%",
+   "prevEn": "Prev 2.8%",
+   "filledAt": "2026-12-02T21:52:27.069Z"
+  },
+  "2026-11-20|CN|rate|PBOC LPR November": {
+   "valueKo": "3.00% (1년 LPR)",
+   "valueEn": "3.00% (1Y LPR)",
+   "prevKo": "이전 3.00%",
+   "prevEn": "Prev 3.00%",
+   "source": "official",
+   "filledAt": "2026-12-04T01:20:19.348Z"
+  },
+  "2026-12-03|US|pmi|US November ISM Services PMI": {
+   "valueKo": "55.8",
+   "valueEn": "55.8",
+   "source": "news",
+   "sourceTitle": "The US ISM services PMI rises to 55.8 in November from 54.5, while the employment index falls to 48.9 and prices paid ease to 68.5",
+   "agreeing": 3,
+   "prevKo": "이전 54.5",
+   "prevEn": "Prev 54.5",
+   "filledAt": "2026-12-04T01:20:19.348Z"
+  },
+  "2026-11-26|KR|rate|Bank of Korea November Decision": {
+   "valueKo": "3.25%",
+   "valueEn": "3.25%",
+   "prevKo": "이전 3.00%",
+   "prevEn": "Prev 3.00%",
+   "source": "official",
+   "filledAt": "2026-12-05T08:13:42.444Z"
+  },
+  "2026-12-04|US|employment|US November Jobs Report": {
+   "valueKo": "-0.6만 명, 4.0%",
+   "valueEn": "-6K, 4.0%",
+   "prevKo": "이전 +14.4만 명, 4.1%",
+   "prevEn": "Prev +144K, 4.1%",
+   "source": "official",
+   "filledAt": "2026-12-05T08:13:42.444Z"
+  },
+  "2026-12-04|EU|retail|Eurozone October Retail Sales": {
+   "valueKo": "+0.4%",
+   "valueEn": "+0.4%",
+   "source": "news",
+   "sourceTitle": "Eurozone retail sales rise 0.4% in October",
+   "agreeing": 4,
+   "prevKo": "이전 -0.7%",
+   "prevEn": "Prev -0.7%",
+   "filledAt": "2026-12-05T08:13:42.444Z"
+  },
+  "2026-12-03|EU|ppi|Eurozone October PPI": {
+   "valueKo": "13.1%",
+   "valueEn": "13.1%",
+   "source": "news",
+   "sourceTitle": "Eurozone PPI Jumps to 13.1% as Non-Energy Price Pressures Continue to Build",
+   "agreeing": 2,
+   "filledAt": "2026-12-06T07:58:31.172Z"
+  },
+  "2026-12-08|JP|gdp|Japan Q3 GDP (Second Preliminary)": {
+   "valueKo": "-0.8%",
+   "valueEn": "-0.8%",
+   "source": "news",
+   "sourceTitle": "Japan economy shrinks 0.8% in Q3 as weaker exports and inventories weigh on growth",
+   "agreeing": 4,
+   "prevKo": "이전 -0.1%",
+   "prevEn": "Prev -0.1%",
+   "filledAt": "2026-12-08T11:07:41.744Z"
+  },
+  "2026-12-09|CN|cpi|China November CPI": {
+   "valueKo": "0.6%",
+   "valueEn": "0.6%",
+   "source": "news",
+   "sourceTitle": "Gold jewellery prices fall for the first time since 2022 as China's CPI settles at 0.6%",
+   "agreeing": 7,
+   "prevKo": "이전 0.7%",
+   "prevEn": "Prev 0.7%",
+   "filledAt": "2026-12-09T11:50:25.116Z"
+  },
+  "2026-12-09|CN|ppi|China November PPI": {
+   "valueKo": "0.6%",
+   "valueEn": "0.6%",
+   "source": "news",
+   "sourceTitle": "China’s Consumer Inflation Eases To 0.6% In November As Factory-Gate Prices Rise",
+   "agreeing": 4,
+   "prevKo": "이전 5.7%",
+   "prevEn": "Prev 5.7%",
+   "filledAt": "2026-12-09T11:50:25.116Z"
+  },
+  "2026-12-10|US|cpi|US November CPI": {
+   "valueKo": "3.7%",
+   "valueEn": "3.7%",
+   "source": "official",
+   "prevKo": "이전 0.4%",
+   "prevEn": "Prev 0.4%",
+   "filledAt": "2026-12-10T14:43:39.140Z"
+  },
+  "2026-12-11|GB|gdp|UK October Monthly GDP": {
+   "valueKo": "+0.6%",
+   "valueEn": "+0.6%",
+   "source": "news",
+   "sourceTitle": "UK economy stalls in October but three-month growth reaches 0.6%",
+   "agreeing": 3,
+   "prevKo": "이전 +0.7%",
+   "prevEn": "Prev +0.7%",
+   "filledAt": "2026-12-11T15:34:02.213Z"
+  }
+ }
+}
