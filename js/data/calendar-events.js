@@ -198,8 +198,8 @@ const WAR_EVENTS = [
       reasonEn: "Gunmen attacked Binnari village in Taraba State's Karim-Lamido area, killing at least 62 people and wounding 52 others; homes and shops were burned and thousands were displaced." },
     { ko: "나이지리아 코기주 아군벨레오 학교 납치 사건", en: "Nigeria: Agunbelewo school attack and kidnapping, Kogi State", coords: [5.75, 8.15], radius: 120,
       date: "2026-12-08", ongoing: true,
-      reasonKo: "12월 8일 나이지리아 코기주 야그바웨스트 지역 오가 마을의 아군벨레오 중등학교를 괴한들이 공격해 교사 1명을 살해하고 학생 19~25명을 납치했습니다. 경찰은 12월 10일 인질 중 여학생 2명과 남학생 1명을 구출했다고 밝혔으나, 나머지 학생들을 구하기 위한 합동 보안 작전이 계속되고 있으며 아직 범행을 자처한 단체는 없습니다.",
-      reasonEn: "Gunmen attacked Agunbelewo Secondary School in Ogga, in the Yagba West area of Nigeria's Kogi State, on December 8, killing a teacher and abducting between 19 and 25 students, police said. Officers said on December 10 that three of the captives — two girls and a boy — had been rescued, but a joint security operation to free the rest was continuing, and no group had claimed responsibility." }
+      reasonKo: "12월 8일 나이지리아 코기주 야그바웨스트 지역 오가 마을의 아군벨레오 중등학교를 괴한들이 공격해 교사 1명을 살해하고 학생 19~25명을 납치했습니다. 경찰은 12월 10일 인질 중 여학생 2명과 남학생 1명을 구출했다고 밝힌 데 이어, 12월 11~12일에는 구조된 인질이 12명으로 늘었다고 밝혔습니다. 나머지 학생 13명을 구하기 위한 합동 보안 작전이 계속되고 있으며 아직 범행을 자처한 단체는 없습니다.",
+      reasonEn: "Gunmen attacked Agunbelewo Secondary School in Ogga, in the Yagba West area of Nigeria's Kogi State, on December 8, killing a teacher and abducting between 19 and 25 students, police said. Officers said on December 10 that three of the captives had been rescued, and by December 11-12 the Kogi police commissioner said the number freed had risen to 12. A joint security operation to free the remaining 13 students was continuing, and no group had claimed responsibility." }
 ];
 
 // Structural or breaking economic risks — things that move markets, supply chains or
@@ -356,8 +356,8 @@ const DISASTER_EVENTS = [
       reasonEn: "Drought, conflict and El Niño are combining to deepen Somalia's hunger emergency." },
     { ko: "에콰도르 전국 홍수 (엘니뇨)", en: "Ecuador: nationwide floods (El Niño)", coords: [-78.5, -1.8], radius: 300,
       date: "2026-08-29", ongoing: true,
-      reasonKo: "8월 29일 국가 적색경보 발령 이후 이어진 폭우로 11월 16일까지 최소 14명이 숨지고(일부 집계로는 15명 사망, 2명 실종) 약 7만 7,510명이 피해를 입었으며 주택 1만 3,700여 채가 파손됐습니다. 11월 12~14일에는 과야스주 과야킬·밀라그로 일대에 폭우가 집중돼 과야킬에서 2명이 추가로 숨졌습니다.",
-      reasonEn: "Rains since the August 29 national red alert have killed at least 14 people as of November 16 (some tallies put the toll at 15, with two more missing) and affected roughly 77,510 people, damaging more than 13,700 homes, Ecuador's disaster relief agency says. Heavy rain concentrated on Guayaquil and Milagro in Guayas province on November 12-14 killed two more people in Guayaquil." },
+      reasonKo: "8월 29일 국가 적색경보 발령 이후 이어진 폭우로 피해가 전국 24개 주 전역으로 번지며 국가재난관리청(SNGR)의 12월 9일 상황보고 기준 사망자가 55명으로 늘었고, 피해자 약 19만 7,674명, 이재민 8만 8,508명으로 집계됐습니다. 12월 6일에는 마나비주 산비센테에서 산사태가 발생해 한 가족의 어린이 5명이 숨졌습니다.",
+      reasonEn: "Rains since the August 29 national red alert have spread damage across all 24 provinces, and Ecuador's disaster-management agency (SNGR) put the nationwide death toll at 55 in its December 9 situation report, with about 197,674 people affected and 88,508 displaced. A December 6 landslide in San Vicente, Manabí province, killed five children from one family." },
     { ko: "미국 플로리다 브라워드 카운티·포트로더데일 기록적 폭우·홍수", en: "Record flooding, Broward County/Fort Lauderdale, Florida, US", coords: [-80.14, 26.12], radius: 120,
       date: "2026-11-17", ongoing: false, endDate: "2026-11-20",
       reasonKo: "11월 17~20일 플로리다 남동부에 폭우가 이어지며 포트로더데일은 11월 18일 하루 4.18인치(약 106mm)의 비가 내려 1959년 이후 해당 날짜 최고 기록을 세웠고, 브라워드 카운티는 비상사태를 선포했습니다. 세인트존스강 수위는 1953년 기록을 넘어섰지만 사망자는 보고되지 않았습니다.",
