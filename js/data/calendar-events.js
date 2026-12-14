@@ -126,8 +126,8 @@ const WAR_EVENTS = [
       reasonEn: "The junta carried out three days of heavy airstrikes around Kawkareik in Karen State and has bombed shelters in Rakhine. On November 10, the junta launched a major offensive in the Tanintharyi region, claiming to have seized a key resistance headquarters and ten opposition camps, while fighting near Launglon Township forced villagers to flee." },
     { ko: "콩고민주공화국 동부 (북키부·남키부)", en: "Eastern DR Congo (North and South Kivu)", coords: [29.2, -1.5], radius: 200,
       date: "2024-10-01", ongoing: true,
-      reasonKo: "반군과의 교전이 계속되는 가운데, 에릭 프린스가 이끄는 용병 부대가 매복 공격을 받아 사상자를 냈습니다. 11월 6일에는 이슬람국가(IS) 연계 반군 ADF가 북키부 캉틴알로야 마을을 야간에 급습해 최소 33명을 살해하고 보건소에 불을 질러 에볼라 확진·의심 환자들까지 대피시켰습니다.",
-      reasonEn: "Fighting with rebels continues, and mercenary forces led by Erik Prince suffered casualties in a deadly ambush. On November 6, Islamic State-linked ADF rebels raided the North Kivu village of Cantine-Aloya overnight, killing at least 33 people and setting fire to a health post, forcing confirmed and suspected Ebola patients to flee." },
+      reasonKo: "반군과의 교전이 계속되는 가운데, 에릭 프린스가 이끄는 용병 부대가 매복 공격을 받아 사상자를 냈습니다. 11월 6일에는 이슬람국가(IS) 연계 반군 ADF가 북키부 캉틴알로야 마을을 야간에 급습해 최소 33명을 살해하고 보건소에 불을 질러 에볼라 확진·의심 환자들까지 대피시켰습니다. 12월 초에는 AFC·M23 연계 'FRN' 무장세력이 남키부 우비라에서 북쪽으로 약 65km 떨어진 루붕기를 장악하고 우비라 쪽으로 진격하면서 주민들이 우비라와 부룬디 쪽으로 대거 피란했으며, 휴먼라이츠워치는 12월 11일 보고서에서 '와잘렌도' 민병대의 민간인 학대 위험을 경고했습니다.",
+      reasonEn: "Fighting with rebels continues, and mercenary forces led by Erik Prince suffered casualties in a deadly ambush. On November 6, Islamic State-linked ADF rebels raided the North Kivu village of Cantine-Aloya overnight, killing at least 33 people and setting fire to a health post, forcing confirmed and suspected Ebola patients to flee. In early December, AFC/M23-aligned 'FRN' fighters captured Luvungi, about 65km north of Uvira in South Kivu, and advanced toward Uvira itself, triggering a new wave of displacement toward the city and across the border into Burundi; Human Rights Watch warned in a December 11 report of renewed risk to civilians from abuses by Wazalendo militias." },
     { ko: "소말리아 알샤바브", en: "Somalia: al-Shabaab", coords: [45.3, 3.5], radius: 280,
       date: "2025-02-01", ongoing: true,
       reasonKo: "알샤바브의 사제폭탄 공격이 케냐 국경 지역까지 이어지고 있으며, 푼틀란드에서는 UAE 드론 공격으로 일가족 4명이 숨졌다는 보도가 나왔습니다.",
@@ -322,7 +322,11 @@ const ECONOMY_EVENTS = [
     { ko: "미 연준, 2026년 두 번째 기준금리 인상", en: "US Fed delivers its second 2026 rate hike", coords: [-77.04, 38.89],
       date: "2026-12-09", ongoing: true,
       reasonKo: "연방준비제도(Fed)가 12월 9일 연방공개시장위원회(FOMC) 회의에서 기준금리를 0.25%포인트 올려 4.00~4.25%로 인상했습니다. 올해 두 번째 인상으로 새 의장 케빈 워시 체제에서 12대 0 전원 찬성으로 결정됐으며, 점도표는 2027년에도 추가로 두 차례 인상할 수 있음을 예고했습니다. 트럼프 대통령은 금리 인하를 거듭 압박했으나, 워시 의장은 트럼프 측이 보냈다는 이메일을 받은 적이 없다고 밝혔습니다.",
-      reasonEn: "The Federal Reserve raised its benchmark interest rate by 25 basis points to a range of 4.00%-4.25% at its December 9 FOMC meeting, its second hike of 2026. The decision passed 12-0 under new Fed Chair Kevin Warsh, and the updated dot plot points to two more rate increases in 2027; President Trump had renewed pressure on the Fed to cut rates, but Warsh said he had not received an email Trump reportedly sent urging cuts." }
+      reasonEn: "The Federal Reserve raised its benchmark interest rate by 25 basis points to a range of 4.00%-4.25% at its December 9 FOMC meeting, its second hike of 2026. The decision passed 12-0 under new Fed Chair Kevin Warsh, and the updated dot plot points to two more rate increases in 2027; President Trump had renewed pressure on the Fed to cut rates, but Warsh said he had not received an email Trump reportedly sent urging cuts." },
+    { ko: "EU, 22차 대러 제재 패키지 잠정 합의", en: "EU agrees 22nd Russia sanctions package", coords: [4.37, 50.84], radius: 1200,
+      date: "2026-12-11", ongoing: true,
+      reasonKo: "EU 대사급 회의가 12월 11일 러시아 은행·금융기관 약 60곳과 '그림자 선단' 선박 약 71척(암호화폐 관련 기관 포함)을 겨냥한 22차 제재 패키지에 잠정 합의했으며, 기존 부문별 제재는 매년 갱신 대신 36개월로 연장하기로 했습니다. 불가리아가 러시아 선수의 국제대회 출전 제한 조항에 대한 반대를 철회하면서 합의가 성사됐고, 12월 14일 외교장관 이사회에서 공식 승인될 예정입니다.",
+      reasonEn: "EU ambassadors reached tentative agreement on December 11 on a 22nd sanctions package targeting roughly 60 Russian banks and financial institutions and about 71 'shadow fleet' vessels, including crypto-linked entities, while extending existing sectoral sanctions for 36 months instead of annual renewal. The deal came after Bulgaria dropped objections over provisions restricting Russian athletes from international competitions; formal approval by EU foreign ministers was expected on December 14." }
 ];
 
 // Major natural disasters and public-health emergencies, source-checked 2026-10-10 —
@@ -389,7 +393,11 @@ const DISASTER_EVENTS = [
     { ko: "중국 간쑤성 후이닝 지진", en: "Gansu earthquake, Huining County, China", coords: [105.05, 35.69], radius: 100,
       date: "2026-12-13", ongoing: true,
       reasonKo: "12월 13일 오전 5시 13분 간쑤성 후이닝현 인근에서 지진이 발생해(중국 당국 집계 규모 5.8, 미국 지질조사국 집계 5.4) 간쑤성에서 59명, 인접 닝샤자치구에서 2명 등 최소 61명이 숨지고 116명이 다쳤습니다. 진원 깊이는 약 10km로 얕았으며, 영하에 가까운 추위 속에 구조대가 매몰이 의심되는 41명을 수색하고 있고 주택 6,380채가 파손되거나 무너졌습니다. 마침 G20 정상회의 참석차 미국을 방문 중이던 시진핑 주석은 총력을 다한 구조·재난 대응을 지시했습니다.",
-      reasonEn: "An earthquake struck near Huining County, Gansu province, at 5:13 a.m. on December 13 (magnitude 5.8 per Chinese authorities, 5.4 per the US Geological Survey), killing at least 61 people — 59 in Gansu and two in neighboring Ningxia — and injuring 116. The quake was shallow, at a depth of about 10km, and rescuers were searching for 41 people believed trapped in near-freezing temperatures as 6,380 housing units were damaged or destroyed. President Xi Jinping, in the US for the G20 summit at the time, called for an all-out rescue and disaster-relief effort." }
+      reasonEn: "An earthquake struck near Huining County, Gansu province, at 5:13 a.m. on December 13 (magnitude 5.8 per Chinese authorities, 5.4 per the US Geological Survey), killing at least 61 people — 59 in Gansu and two in neighboring Ningxia — and injuring 116. The quake was shallow, at a depth of about 10km, and rescuers were searching for 41 people believed trapped in near-freezing temperatures as 6,380 housing units were damaged or destroyed. President Xi Jinping, in the US for the G20 summit at the time, called for an all-out rescue and disaster-relief effort." },
+    { ko: "파라과이 아순시온 강풍·폭풍 피해", en: "Paraguay: Asunción storm disaster", coords: [-57.64, -25.28], radius: 300,
+      date: "2026-12-08", ongoing: true,
+      reasonKo: "12월 8일 밤 파라과이 수도 아순시온과 중부·코르디예라주를 강타한 폭풍으로 나무가 쓰러지고 건물이 붕괴하면서 최소 11~12명이 숨졌으며, 수도권 전력의 80%가 끊기고 식수 공급도 끊겨 80만 명이 영향을 받았습니다. 페드로 알리아나 대통령은 바티칸 방문 일정을 취소하고 아순시온과 인근 5개 주에 30일간 비상사태를 선포했으며, 추가 폭풍이 이번 주 예보돼 있습니다.",
+      reasonEn: "A storm that tore through Paraguay's capital Asunción and the Central and Cordillera departments on the night of December 8 killed at least 11-12 people as falling trees and collapsing structures struck homes and vehicles, while knocking out power to 80% of the metro area and cutting water supply to about 800,000 people. President Pedro Alliana canceled a planned Vatican trip and declared a 30-day state of emergency across Asunción and five departments, with more storms forecast through the week." }
 ];
 
 // Major social-impact situations — protests and unrest, terrorism, mass shootings,
@@ -461,10 +469,6 @@ const SOCIAL_EVENTS = [
       date: "2025-07-05", ongoing: true,
       reasonKo: "2025년 7월 팔레스타인 액션이 테러방지법상 테러단체로 지정된 뒤 지지 표명을 이유로 3,500명 넘게 체포됐으며, 10월 31일 런던·에든버러 시위에서도 139명이 추가로 연행됐습니다. 영국 대법원은 11월 4~5일 대표 후다 아모리가 제기한 지정 처분의 적법성 항소를 심리했으나 아직 판결을 내리지 않았습니다.",
       reasonEn: "More than 3,500 people have been arrested on suspicion of expressing support for Palestine Action since it was proscribed as a terrorist organization under the Terrorism Act 2000 in July 2025, including 139 more detained at London and Edinburgh protests on October 31. The UK Supreme Court heard campaigner Huda Ammori's appeal against the ban's lawfulness on November 4-5 but has not yet issued a ruling." },
-    { ko: "칠레 연료가 인상 반대 화물차 파업·전국 시위", en: "Chile: truckers' strike and nationwide protests over fuel price hikes", coords: [-70.65, -33.45], radius: 400,
-      date: "2026-11-10", ongoing: false, endDate: "2026-11-13",
-      reasonKo: "11월 10일 칠레 전역의 화물차·버스 운전자들이 연료가 인상에 항의해 도로를 부분 봉쇄하며 파업에 나섰고, 같은 날 밤 산티아고 곳곳에서는 카스트 정부를 겨냥한 '카세롤라소'(냄비 시위)가 벌어졌습니다. 운송노조는 유류세 폐지와 가격안정기금(MEPCO) 복원, 통행료 계약 개혁을 요구하며 정부가 제시한 '주당 20페소 인상 상한' 90일안을 거부했고, 교통부와의 협상도 11월 10일 합의 없이 끝났습니다. 국영석유공사(ENAP)는 11월 12일 리터당 휘발유 약 38.7페소, 경유 41.9페소를 추가로 올렸으나, 11월 13일 정부와 운송노조가 협상을 타결해 파업과 도로 봉쇄가 종료됐습니다.",
-      reasonEn: "Truckers and bus operators staged partial road blockades across Chile on November 10 in protest at fuel price hikes, while Santiago saw neighbourhood 'cacerolazo' pot-banging protests against the Kast government the same night. Transport unions are demanding the fuel tax be scrapped, the MEPCO price-stabilization fund restored, and highway-toll contracts reformed, rejecting the government's proposed 90-day cap limiting weekly increases to 20 pesos; talks with the transport ministry ended on November 10 without agreement. State oil company ENAP raised pump prices again on November 12, by about 38.7 pesos a litre for petrol and 41.9 pesos for diesel, but the government and transport unions reached a deal on November 13, ending the strike and road blockades." },
     { ko: "프랑스 슈퍼마켓 냉동고 사이버공격 (이란 혁명수비대 지목)", en: "France: cyberattack on supermarket refrigeration systems (Iran's IRGC blamed)", coords: [2.35, 48.86], radius: 550,
       date: "2026-10-11", ongoing: true,
       reasonKo: "10월 11~12일 밤 사이 프랑스 전역 주요 유통매장 약 700곳의 냉동·냉장 제어장치가 해킹당해 온도 설정이 조작되면서 최소 15건의 화재가 발생했습니다. 프랑스 외교장관 장노엘 바로는 11월 초 이란 혁명수비대(IRGC) 산하 사이버부대 '샤히드 카베'를 공격 주체로 지목하며 이란 대사를 초치했고, 파리 검찰은 수사에 착수했습니다. 바로 장관은 유럽연합(EU) 차원의 추가 제재를 추진하는 동시에 '모든 대응 수단을 배제하지 않겠다'고 밝혔으며, 이란 측은 관련성을 부인하고 있습니다.",
@@ -516,7 +520,11 @@ const SOCIAL_EVENTS = [
     { ko: "미국 밀워키 이슬람 다와 센터 총격 테러", en: "US: shooting attack on Milwaukee's Islamic Dawah Center", coords: [-87.91, 43.04],
       date: "2026-12-11", ongoing: false,
       reasonKo: "12월 11일 금요 예배 중 밀워키 북쪽의 이슬람 다와 센터에서 스와스티카 문양이 그려진 방탄복을 입은 19세 남성 케이든 피터러가 총기를 난사해 신도 1명이 숨지고 1명이 다쳤으며, 현장에 있던 무장 행인의 총에 맞은 범인도 사망했습니다. 경찰은 이를 '무슬림 공동체를 겨냥한 표적 공격'으로 규정했고, 범인은 범행 장면을 생중계한 것으로 알려졌습니다.",
-      reasonEn: "A 19-year-old gunman, Kaiden Fitterer, wearing body armor marked with a swastika, opened fire at the Islamic Dawah Center on Milwaukee's North Side during Friday prayers on December 11, killing one worshipper and wounding another before an armed bystander shot and killed him; police called it a targeted attack on the Muslim community, and the gunman reportedly livestreamed the assault." }
+      reasonEn: "A 19-year-old gunman, Kaiden Fitterer, wearing body armor marked with a swastika, opened fire at the Islamic Dawah Center on Milwaukee's North Side during Friday prayers on December 11, killing one worshipper and wounding another before an armed bystander shot and killed him; police called it a targeted attack on the Muslim community, and the gunman reportedly livestreamed the assault." },
+    { ko: "튀니지 셰바 해역 이주민 보트 침몰", en: "Migrant boat sinks off Chebba, Tunisia", coords: [11.12, 35.24],
+      date: "2026-12-04", ongoing: false,
+      reasonKo: "12월 4일 튀니지 동부 셰바·마흐디아 인근 해상에서 유럽행 이주민을 태운 보트가 침몰해 어린이 4명을 포함해 최소 23명이 숨졌고, 생존자 14~15명이 구조됐습니다. 침몰 원인과 전체 탑승 인원은 아직 확인되지 않았습니다.",
+      reasonEn: "A boat carrying Europe-bound migrants sank off Chebba/Mahdia on Tunisia's eastern coast on December 4, killing at least 23 people, including four children; 14-15 survivors were rescued. The cause of the sinking and the total number aboard remain unconfirmed." }
 ];
 
 // ============================ MARKET DATA ============================
