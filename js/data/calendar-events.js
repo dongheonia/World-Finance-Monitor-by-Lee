@@ -227,7 +227,11 @@ const WAR_EVENTS = [
     { ko: "러시아 드론, 몰도바 영공 반복 침범", en: "Russian drones repeatedly violate Moldovan airspace", coords: [27.08, 48.37], radius: 150,
       date: "2026-12-09", ongoing: true,
       reasonKo: "러시아가 우크라이나를 공습하는 과정에서 몰도바 영공을 반복적으로 침범하는 사고가 이어지고 있습니다. 12월 9일에는 드론 2기가 영공을 침범했고 15일에는 드론 한 대가 12분간 체류했으며, 26~27일 밤에는 브리체니주 미하일레니 마을 인근에 러시아제 '게란' 드론이 추락·폭발했습니다. 이는 하루 동안 발생한 네 번째 영공 침범(마지막은 제트추진 드론)으로, 몰도바 외교부는 러시아 대사를 초치해 항의했고 국방부는 2026년 들어 누적 영공 관련 사건이 90건에 이른다고 집계했습니다.",
-      reasonEn: "Drones have repeatedly crossed into Moldovan airspace during Russian attacks on Ukraine. Two drones violated the airspace on December 9 and another lingered for 12 minutes on December 15; overnight on December 26-27, a Russian-made Geran drone crashed and exploded near the village of Mihăileni in Briceni district. It was the fourth airspace violation recorded that single day (the last involving a jet-powered drone), prompting Moldova's foreign ministry to summon Russia's ambassador in protest; the defense ministry has tallied 90 airspace-related incidents since the start of 2026." }
+      reasonEn: "Drones have repeatedly crossed into Moldovan airspace during Russian attacks on Ukraine. Two drones violated the airspace on December 9 and another lingered for 12 minutes on December 15; overnight on December 26-27, a Russian-made Geran drone crashed and exploded near the village of Mihăileni in Briceni district. It was the fourth airspace violation recorded that single day (the last involving a jet-powered drone), prompting Moldova's foreign ministry to summon Russia's ambassador in protest; the defense ministry has tallied 90 airspace-related incidents since the start of 2026." },
+    { ko: "사우디 연합군, 예멘 모카 항구 공습", en: "Saudi-led coalition airstrikes on Yemen's Mokha port city", coords: [43.25, 13.32], radius: 45,
+      date: "2026-12-28", ongoing: true,
+      reasonKo: "사우디 주도 연합군이 12월 28일부터 후티 반군이 장악한 홍해 항구도시 모카를 잇따라 공습했으며, 후티 측 보건당국은 최소 15~37명이 숨졌다고 주장했으나(독립적으로 확인되지 않음) 사우디 지원 예멘 정부는 후티 전투원과 증원 병력을 겨냥했다고만 밝혔습니다. 정부군은 인근 타이즈주에서도 후티 진지에 수십 차례 추가 공습을 가했다고 전해, 내전 남부 전선의 확전 양상을 보이고 있습니다.",
+      reasonEn: "Saudi-led coalition airstrikes on the Houthi-held Red Sea port city of Mokha beginning December 28 have killed at least 15-37 people, according to the Houthi-run health authorities (not independently verified), while Yemen's Saudi-backed government said only that it was targeting Houthi fighters and reinforcements. Government forces also reported dozens of further airstrikes on Houthi positions in neighboring Taiz province, pointing to a wider escalation on the civil war's southern front." }
 ];
 
 // Structural or breaking economic risks — things that move markets, supply chains or
@@ -592,7 +596,11 @@ const SOCIAL_EVENTS = [
     { ko: "카메룬 야운데 콘서트 압사 사고", en: "Crowd crush before a concert in Yaoundé, Cameroon", coords: [11.50, 3.85],
       date: "2026-12-26", ongoing: false,
       reasonKo: "12월 26일 카메룬 야운데 응고아에켈레 군경기장에서 프랑스계 래퍼 티아콜라의 콘서트를 보려던 관중 수천 명이 좁은 출입구로 한꺼번에 몰리면서 압사 사고가 발생해 최소 21명이 숨지고 31명이 다쳤습니다. 티아콜라 소속사는 남은 아프리카 투어 일정을 취소했으며, 그는 끝내 무대에 오르지 못했습니다.",
-      reasonEn: "A crowd crush at Yaoundé's Ngoa-Ekelle Military Stadium on December 26 killed at least 21 people and injured 31 after thousands of concertgoers tried to force their way through narrow entrances ahead of a show by French-Congolese rapper Tiakola. His label canceled the remaining dates of his African tour, and Tiakola never took the stage." }
+      reasonEn: "A crowd crush at Yaoundé's Ngoa-Ekelle Military Stadium on December 26 killed at least 21 people and injured 31 after thousands of concertgoers tried to force their way through narrow entrances ahead of a show by French-Congolese rapper Tiakola. His label canceled the remaining dates of his African tour, and Tiakola never took the stage." },
+    { ko: "구글 제미나이 AI 코드 탈취 사이버공격", en: "Cyberattack steals Google Gemini AI model code", coords: [-122.08, 37.42],
+      date: "2026-12-24", ongoing: false,
+      reasonKo: "구글은 해커가 탈취한 직원 자격증명을 이용해 12월 24~25일 클라우드 테스트 환경에 침입, 아직 공개되지 않은 제미나이 AI 모델 2종(제미나이4 하이드로젠·제미나이4 카본)의 소스코드를 빼냈다고 밝혔습니다. 구글은 보안팀이 침입을 차단했으며 고객·이용자·학습 데이터 접근이나 모델 조작의 증거는 발견되지 않았다고 설명했습니다.",
+      reasonEn: "Google disclosed that a hacker used stolen employee credentials to breach a cloud testing environment on December 24-25 and copy source code from two unreleased Gemini AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. Google said its security team blocked the intrusion and found no evidence that customer, user or training data were accessed, or that any model was tampered with." }
 ];
 
 // ============================ MARKET DATA ============================
