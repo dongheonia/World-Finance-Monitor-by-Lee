@@ -132,6 +132,13 @@ const CALENDAR_EVENTS = [
     { date: '2027-06-16', time: '09:15', country: 'US', category: 'industrial', titleKo: '미국 5월 산업생산', titleEn: 'US May Industrial Production', detailKo: '전월 대비', detailEn: 'Month-on-month' },
     { date: '2027-06-25', time: '08:30', country: 'US', category: 'gdp', titleKo: '미국 1분기 GDP (확정치)', titleEn: 'US Q1 GDP (Third Estimate)', detailKo: '연율 환산 성장률', detailEn: 'Annualized Growth Rate' },
     { date: '2027-06-25', time: '08:30', country: 'US', category: 'pce', titleKo: '미국 5월 PCE 물가지수', titleEn: 'US May PCE Price Index', detailKo: '헤드라인 PCE (YoY)', detailEn: 'Headline PCE (YoY)' },
+    { date: '2027-07-01', time: '10:00', country: 'US', category: 'pmi', titleKo: '미국 6월 ISM 제조업 PMI', titleEn: 'US June ISM Manufacturing PMI', detailKo: 'ISM 제조업 지수', detailEn: 'ISM Manufacturing Index' },
+    { date: '2027-07-05', time: '10:00', country: 'US', category: 'pmi', titleKo: '미국 6월 ISM 비제조업 PMI', titleEn: 'US June ISM Services PMI', detailKo: 'ISM 서비스업 지수', detailEn: 'ISM Services Index' },
+    { date: '2027-07-16', time: '08:30', country: 'US', category: 'retail', titleKo: '미국 6월 소매판매', titleEn: 'US June Retail Sales', detailKo: '전월 대비', detailEn: 'Month-on-month' },
+    { date: '2027-07-16', time: '09:15', country: 'US', category: 'industrial', titleKo: '미국 6월 산업생산', titleEn: 'US June Industrial Production', detailKo: '전월 대비', detailEn: 'Month-on-month' },
+    { date: '2027-07-28', country: 'US', category: 'rate', titleKo: '7월 FOMC 기준금리 결정', titleEn: 'July FOMC Rate Decision', detailKo: '정책금리 목표범위', detailEn: 'Target Range' },
+    { date: '2027-07-29', time: '08:30', country: 'US', category: 'gdp', titleKo: '미국 2분기 GDP (속보치)', titleEn: 'US Q2 GDP (Advance Estimate)', detailKo: '연율 환산 성장률', detailEn: 'Annualized Growth Rate' },
+    { date: '2027-07-29', time: '08:30', country: 'US', category: 'pce', titleKo: '미국 6월 PCE 물가지수', titleEn: 'US June PCE Price Index', detailKo: '헤드라인 PCE (YoY)', detailEn: 'Headline PCE (YoY)' },
 
     // ---- United Kingdom ----
     { date: '2026-05-14', time: '07:00', country: 'GB', category: 'gdp', titleKo: '영국 3월 월간 GDP', titleEn: 'UK March Monthly GDP', detailKo: '전월 대비', detailEn: 'Month-on-month', valueKo: '+0.3%', valueEn: '+0.3%', prevKo: '이전 +0.4%', prevEn: 'Prev +0.4%' },
@@ -196,6 +203,11 @@ const CALENDAR_EVENTS = [
     { date: '2027-06-17', time: '07:00', country: 'GB', category: 'gdp', titleKo: '영국 4월 월간 GDP', titleEn: 'UK April Monthly GDP', detailKo: '전월 대비', detailEn: 'Month-on-month' },
     { date: '2027-06-17', time: '12:00', country: 'GB', category: 'rate', titleKo: '영란은행 6월 통화정책회의', titleEn: 'Bank of England June Decision', detailKo: '기준금리', detailEn: 'Bank Rate' },
     { date: '2027-06-18', time: '07:00', country: 'GB', category: 'retail', titleKo: '영국 5월 소매판매', titleEn: 'UK May Retail Sales', detailKo: '전월 대비', detailEn: 'Month-on-month' },
+    { date: '2027-07-14', time: '07:00', country: 'GB', category: 'gdp', titleKo: '영국 5월 월간 GDP', titleEn: 'UK May Monthly GDP', detailKo: '전월 대비', detailEn: 'Month-on-month' },
+    { date: '2027-07-20', time: '07:00', country: 'GB', category: 'employment', titleKo: '영국 7월 노동시장 보고서', titleEn: 'UK July Labour Market Report', detailKo: '실업률 (ILO, 3개월)', detailEn: 'Unemployment Rate (ILO, 3-month)' },
+    { date: '2027-07-21', time: '07:00', country: 'GB', category: 'cpi', titleKo: '영국 6월 CPI', titleEn: 'UK June CPI', detailKo: '소비자물가 (YoY)', detailEn: 'Consumer Price Index (YoY)' },
+    { date: '2027-07-23', time: '07:00', country: 'GB', category: 'retail', titleKo: '영국 6월 소매판매', titleEn: 'UK June Retail Sales', detailKo: '전월 대비', detailEn: 'Month-on-month' },
+    { date: '2027-07-29', time: '12:00', country: 'GB', category: 'rate', titleKo: '영란은행 7월 통화정책회의', titleEn: 'Bank of England July Decision', detailKo: '기준금리', detailEn: 'Bank Rate' },
 
     // ---- Eurozone ----
     { date: '2026-05-13', country: 'EU', category: 'gdp', titleKo: '유로존 1분기 GDP (수정치)', titleEn: 'Eurozone Q1 GDP (t+45 Estimate)', detailKo: '전분기 대비', detailEn: 'Quarter-on-quarter', valueKo: '+0.1%', valueEn: '+0.1%', prevKo: '이전 +0.3%', prevEn: 'Prev +0.3%' },
@@ -273,6 +285,14 @@ const CALENDAR_EVENTS = [
     { date: '2027-06-04', time: '11:00', country: 'EU', category: 'retail', titleKo: '유로존 4월 소매판매', titleEn: 'Eurozone April Retail Sales', detailKo: '전월 대비', detailEn: 'Month-on-month' },
     { date: '2027-06-10', country: 'EU', category: 'rate', titleKo: 'ECB 6월 통화정책회의', titleEn: 'ECB June Policy Meeting', detailKo: '주요 재융자금리', detailEn: 'Main Refinancing Rate' },
     { date: '2027-06-15', time: '11:00', country: 'EU', category: 'industrial', titleKo: '유로존 4월 산업생산', titleEn: 'Eurozone April Industrial Production', detailKo: '전월 대비', detailEn: 'Month-on-month' },
+    { date: '2027-07-01', time: '11:00', country: 'EU', category: 'cpi', titleKo: '유로존 6월 HICP (속보치)', titleEn: 'Eurozone June HICP (Flash)', detailKo: '소비자물가 (YoY)', detailEn: 'Consumer Price Index (YoY)' },
+    { date: '2027-07-01', time: '11:00', country: 'EU', category: 'employment', titleKo: '유로존 5월 실업률', titleEn: 'Eurozone May Unemployment Rate', detailKo: '실업률', detailEn: 'Unemployment Rate' },
+    { date: '2027-07-06', time: '11:00', country: 'EU', category: 'ppi', titleKo: '유로존 5월 생산자물가(PPI)', titleEn: 'Eurozone May PPI', detailKo: '생산자물가 (YoY)', detailEn: 'Producer Prices (YoY)' },
+    { date: '2027-07-06', time: '11:00', country: 'EU', category: 'retail', titleKo: '유로존 5월 소매판매', titleEn: 'Eurozone May Retail Sales', detailKo: '전월 대비', detailEn: 'Month-on-month' },
+    { date: '2027-07-15', time: '11:00', country: 'EU', category: 'industrial', titleKo: '유로존 5월 산업생산', titleEn: 'Eurozone May Industrial Production', detailKo: '전월 대비', detailEn: 'Month-on-month' },
+    { date: '2027-07-22', country: 'EU', category: 'rate', titleKo: 'ECB 7월 통화정책회의', titleEn: 'ECB July Policy Meeting', detailKo: '주요 재융자금리', detailEn: 'Main Refinancing Rate' },
+    { date: '2027-07-30', time: '11:00', country: 'EU', category: 'gdp', titleKo: '유로존 2분기 GDP (예비 속보치)', titleEn: 'Eurozone Q2 GDP (Preliminary Flash)', detailKo: '전분기 대비', detailEn: 'Quarter-on-quarter' },
+    { date: '2027-07-30', time: '11:00', country: 'EU', category: 'employment', titleKo: '유로존 6월 실업률', titleEn: 'Eurozone June Unemployment Rate', detailKo: '실업률', detailEn: 'Unemployment Rate' },
 
     // ---- Korea ----
     { date: '2026-05-01', country: 'KR', category: 'trade', titleKo: '한국 4월 수출입동향', titleEn: 'Korea April Trade Statistics', detailKo: '수출 증가율 / 무역수지', detailEn: 'Export Growth / Trade Balance', valueKo: '+48.0%, +237.7억달러', valueEn: '+48.0% YoY, +$23.77bn' },
@@ -301,6 +321,7 @@ const CALENDAR_EVENTS = [
     { date: '2027-04-01', time: '09:00', country: 'KR', category: 'trade', titleKo: '한국 3월 수출입동향', titleEn: 'Korea March Trade Statistics', detailKo: '수출 증가율 / 무역수지', detailEn: 'Export Growth / Trade Balance' },
     { date: '2027-05-01', time: '09:00', country: 'KR', category: 'trade', titleKo: '한국 4월 수출입동향', titleEn: 'Korea April Trade Statistics', detailKo: '수출 증가율 / 무역수지', detailEn: 'Export Growth / Trade Balance' },
     { date: '2027-06-01', time: '09:00', country: 'KR', category: 'trade', titleKo: '한국 5월 수출입동향', titleEn: 'Korea May Trade Statistics', detailKo: '수출 증가율 / 무역수지', detailEn: 'Export Growth / Trade Balance' },
+    { date: '2027-07-01', time: '09:00', country: 'KR', category: 'trade', titleKo: '한국 6월 수출입동향', titleEn: 'Korea June Trade Statistics', detailKo: '수출 증가율 / 무역수지', detailEn: 'Export Growth / Trade Balance' },
 
     // ---- China ----
     { date: '2026-05-01', country: 'CN', category: 'pmi', titleKo: '중국 4월 차이신 제조업 PMI', titleEn: 'China April Caixin Manufacturing PMI', detailKo: '차이신(Caixin) 지수', detailEn: 'Caixin Index', valueKo: '52.2', valueEn: '52.2', prevKo: '이전 50.8', prevEn: 'Prev 50.8' },
@@ -359,6 +380,8 @@ const CALENDAR_EVENTS = [
     { date: '2027-05-31', time: '09:30', country: 'CN', category: 'pmi', titleKo: '중국 5월 국가통계국 제조업 PMI', titleEn: 'China May NBS Manufacturing PMI', detailKo: '국가통계국(NBS) 지수', detailEn: 'NBS Index' },
     { date: '2027-06-21', country: 'CN', category: 'rate', titleKo: '중국 대출우대금리(LPR) 6월', titleEn: 'PBOC LPR June', detailKo: '1년 LPR / 5년+ LPR (날짜 추정)', detailEn: '1Y LPR / 5Y+ LPR (date approximate)' },
     { date: '2027-06-30', time: '09:30', country: 'CN', category: 'pmi', titleKo: '중국 6월 국가통계국 제조업 PMI', titleEn: 'China June NBS Manufacturing PMI', detailKo: '국가통계국(NBS) 지수', detailEn: 'NBS Index' },
+    { date: '2027-07-20', country: 'CN', category: 'rate', titleKo: '중국 대출우대금리(LPR) 7월', titleEn: 'PBOC LPR July', detailKo: '1년 LPR / 5년+ LPR (날짜 추정)', detailEn: '1Y LPR / 5Y+ LPR (date approximate)' },
+    { date: '2027-07-31', time: '09:30', country: 'CN', category: 'pmi', titleKo: '중국 7월 국가통계국 제조업 PMI', titleEn: 'China July NBS Manufacturing PMI', detailKo: '국가통계국(NBS) 지수', detailEn: 'NBS Index' },
 
     // ---- Japan ----
     { date: '2026-05-07', time: '08:50', country: 'JP', category: 'minutes', titleKo: '일본은행 의사록 공개 (3월 회의)', titleEn: 'BOJ Minutes (March Meeting)', detailKo: '금융정책결정회의 의사록', detailEn: 'Monetary Policy Meeting Minutes' },
@@ -391,7 +414,8 @@ const CALENDAR_EVENTS = [
     { date: '2027-01-22', country: 'JP', category: 'rate', titleKo: '일본은행 1월 금융정책결정회의', titleEn: 'Bank of Japan January Decision', detailKo: '정책금리', detailEn: 'Policy Rate' },
     { date: '2027-03-18', country: 'JP', category: 'rate', titleKo: '일본은행 3월 금융정책결정회의', titleEn: 'Bank of Japan March Decision', detailKo: '정책금리', detailEn: 'Policy Rate' },
     { date: '2027-04-28', country: 'JP', category: 'rate', titleKo: '일본은행 4월 금융정책결정회의', titleEn: 'Bank of Japan April Decision', detailKo: '정책금리', detailEn: 'Policy Rate' },
-    { date: '2027-06-11', country: 'JP', category: 'rate', titleKo: '일본은행 6월 금융정책결정회의', titleEn: 'Bank of Japan June Decision', detailKo: '정책금리', detailEn: 'Policy Rate' }
+    { date: '2027-06-11', country: 'JP', category: 'rate', titleKo: '일본은행 6월 금융정책결정회의', titleEn: 'Bank of Japan June Decision', detailKo: '정책금리', detailEn: 'Policy Rate' },
+    { date: '2027-07-22', country: 'JP', category: 'rate', titleKo: '일본은행 7월 금융정책결정회의', titleEn: 'Bank of Japan July Decision', detailKo: '정책금리', detailEn: 'Policy Rate' }
 ];
 const CALENDAR_COUNTRY_FLAGS = { US: '🇺🇸', GB: '🇬🇧', EU: '🇪🇺', KR: '🇰🇷', CN: '🇨🇳', JP: '🇯🇵' };
 // Display code shown in brackets next to the flag — GB shows as "UK" (matches how the
