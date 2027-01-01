@@ -453,7 +453,15 @@ const DISASTER_EVENTS = [
     { ko: "콩고민주공화국 킨샤사 폭우·홍수", en: "DR Congo: Kinshasa floods", coords: [15.27, -4.44], radius: 60,
       date: "2026-12-21", ongoing: true,
       reasonKo: "12월 21~24일 콩고민주공화국 수도 킨샤사에 쏟아진 폭우로 하천 범람과 산사태, 담장 붕괴가 잇따르며 최소 115명이 숨지고 12명이 실종됐으며, 5,600가구가 피해를 입었습니다. 다니엘 붐바 주지사는 사망자가 더 늘어날 수 있다고 밝혔고, 콩고 기상당국은 2027년 2월까지 평년보다 많은 비가 내릴 것으로 예보해 추가 홍수 위험이 남아 있습니다.",
-      reasonEn: "Torrential rain over December 21-24 triggered river overflows, landslides and collapsing walls across Kinshasa, the capital of the Democratic Republic of Congo, killing at least 115 people and leaving 12 missing, with 5,600 households affected. Governor Daniel Bumba warned the toll could still rise, and the national weather agency has forecast above-normal rainfall through February 2027, leaving the risk of further flooding in place." }
+      reasonEn: "Torrential rain over December 21-24 triggered river overflows, landslides and collapsing walls across Kinshasa, the capital of the Democratic Republic of Congo, killing at least 115 people and leaving 12 missing, with 5,600 households affected. Governor Daniel Bumba warned the toll could still rise, and the national weather agency has forecast above-normal rainfall through February 2027, leaving the risk of further flooding in place." },
+    { ko: "미국 북동부 겨울 폭풍 (노이스터)", en: "Nor'easter winter storm, Northeastern US", coords: [-75.5, 40.5], radius: 700,
+      date: "2026-12-28", ongoing: false, endDate: "2026-12-29",
+      reasonKo: "12월 28~29일 강력한 노이스터(nor'easter) 겨울 폭풍이 미국 북동부를 강타해 뉴욕주·버지니아주 등에서 최소 5~6명이 숨졌습니다. 정전 피해는 한때 60만 가구를 넘어섰으며 버지니아(18만5천여 가구)가 가장 컸고 메인(11만2천여 가구)·매사추세츠(약 10만7천 가구)가 뒤를 이었습니다. 버지니아 주지사 애비게일 스팬버거는 폭풍 피해 복구 지원을 위해 비상사태를 선포했습니다.",
+      reasonEn: "A powerful nor'easter battered the Northeastern US on December 28-29, killing at least 5-6 people in New York and Virginia. Power outages peaked at more than 600,000 customers, with Virginia hit hardest (about 185,000 without power), followed by Maine (112,000+) and Massachusetts (about 107,000). Virginia Governor Abigail Spanberger declared a state of emergency to support storm recovery." },
+    { ko: "미국 캘리포니아 신정 연휴 폭풍·대규모 홍수 경보", en: "California: New Year's storms and major flood threat", coords: [-118.2, 34.05], radius: 250,
+      date: "2026-12-24", ongoing: true,
+      reasonKo: "개빈 뉴섬 캘리포니아 주지사가 12월 24일 샌디에이고·임페리얼 카운티까지 비상사태 선포를 확대한 데 이어, 28일에는 잇따른 강력한 폭풍에 대비해 24시간 비상대응 체제를 지시했고, 30일에는 신정 연휴를 앞두고 비상대응 인력 12,020명과 도로·제설·안전 장비 1,989대를 배치했습니다. 1월 1일에는 로스앤젤레스 일대를 중심으로 남부 캘리포니아에 '4단계 중 4단계'(Level 4)의 이례적인 생명을 위협하는 홍수 경보가 발령돼 시미밸리·사우전드오크스 등 산불 피해지역 주민들에게 대피령이 내려졌습니다.",
+      reasonEn: "California Governor Gavin Newsom expanded his storm emergency declaration to San Diego and Imperial counties on December 24, directed a 24/7 state emergency response ahead of a new wave of powerful storms on December 28, and mobilized 12,020 emergency personnel and 1,989 pieces of road, snow and safety equipment on December 30 ahead of the New Year's holiday. On January 1, a rare 'Level 4 of 4' life-threatening flood warning was issued across Southern California, centered on the Los Angeles area, prompting evacuation orders in burn-scar communities including Simi Valley and Thousand Oaks." }
 ];
 
 // Major social-impact situations — protests and unrest, terrorism, mass shootings,
